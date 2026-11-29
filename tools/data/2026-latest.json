@@ -2,7 +2,7 @@
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-11-28T16:37:46+00:00",
+  "generated_at": "2026-11-29T01:01:50+00:00",
   "current_week": 12,
   "standings": [
     {
@@ -2617,7 +2617,7 @@
           "games_played": 10,
           "preseason_proj_total": 275.6,
           "starter": false,
-          "injury": "OUT"
+          "injury": "INJURY_RESERVE"
         },
         {
           "player_id": 16800,
@@ -5892,7 +5892,7 @@
           "games_played": 10,
           "preseason_proj_total": 235.3,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4428331,
@@ -6057,7 +6057,7 @@
           "games_played": 10,
           "preseason_proj_total": 171.4,
           "starter": false,
-          "injury": "SUSPENSION"
+          "injury": null
         },
         {
           "player_id": 4428850,
@@ -7665,7 +7665,7 @@
           "slot": "FLEX",
           "pos": "RB",
           "pro": "BAL",
-          "proj": 14.5,
+          "proj": 14.6,
           "actual": 0.0,
           "season_ppg": 16.4,
           "season_total": 180.4,
@@ -7755,7 +7755,7 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "TB",
-          "proj": 10.3,
+          "proj": 10.4,
           "actual": 0.0,
           "season_ppg": 8.2,
           "season_total": 81.8,
@@ -15305,7 +15305,7 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "TEN",
-          "proj": 11.8,
+          "proj": 11.7,
           "actual": 0.0,
           "season_ppg": 9.1,
           "season_total": 91.1,
@@ -16881,7 +16881,7 @@
           "slot": "RB",
           "pos": "RB",
           "pro": "LV",
-          "proj": 15.3,
+          "proj": 15.4,
           "actual": 0.0,
           "season_ppg": 16.1,
           "season_total": 177.6,

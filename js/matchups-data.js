@@ -1913,7 +1913,7 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "LV",
-              "proj": 15.3,
+              "proj": 15.4,
               "actual": 0.0,
               "injury": null
             },
@@ -2225,14 +2225,14 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Biewen",
           "record": "6-5",
           "actual": 65.1,
-          "projected": 136.0,
+          "projected": 136.1,
           "starters": [
             {
               "name": "Derrick Henry",
               "slot": "FLEX",
               "pos": "RB",
               "pro": "BAL",
-              "proj": 14.5,
+              "proj": 14.6,
               "actual": 0.0,
               "injury": null
             },
@@ -2309,7 +2309,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 69.2,
+          "bench_proj": 69.3,
           "injuries": []
         },
         "away": {
@@ -2552,7 +2552,7 @@ window.MATCHUPS_DATA = {
               "pro": "CAR",
               "proj": 13.4,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Ladd McConkey",
@@ -2611,15 +2611,6 @@ window.MATCHUPS_DATA = {
           ],
           "bench_proj": 47.4,
           "injuries": [
-            {
-              "name": "Tetairoa McMillan",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "CAR",
-              "proj": 13.4,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
             {
               "name": "Bhayshul Tuten",
               "slot": "RB",
@@ -2834,7 +2825,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 51.0,
+          "bench_proj": 50.9,
           "injuries": [
             {
               "name": "DeVonta Smith",
