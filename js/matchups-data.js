@@ -2775,7 +2775,7 @@ window.MATCHUPS_DATA = {
               "pro": "CHI",
               "proj": 10.5,
               "actual": -0.5,
-              "injury": "DOUBTFUL"
+              "injury": "OUT"
             },
             {
               "name": "Jaylen Warren",
@@ -2811,7 +2811,7 @@ window.MATCHUPS_DATA = {
               "pro": "CLE",
               "proj": 19.0,
               "actual": 17.4,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Commanders D/ST",
@@ -2841,7 +2841,7 @@ window.MATCHUPS_DATA = {
               "pro": "CHI",
               "proj": 10.5,
               "actual": -0.5,
-              "injury": "DOUBTFUL"
+              "injury": "OUT"
             },
             {
               "name": "Deshaun Watson",
@@ -2850,7 +2850,7 @@ window.MATCHUPS_DATA = {
               "pro": "CLE",
               "proj": 19.0,
               "actual": 17.4,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             }
           ]
         },
