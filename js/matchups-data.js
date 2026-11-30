@@ -1792,8 +1792,8 @@ window.MATCHUPS_DATA = {
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
           "record": "5-6",
-          "actual": 89.6,
-          "projected": 111.4,
+          "actual": 110.1,
+          "projected": 114.1,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -1810,7 +1810,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "CLE",
               "proj": 15.7,
-              "actual": 0.0,
+              "actual": 8.3,
               "injury": null
             },
             {
@@ -1837,7 +1837,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "SF",
               "proj": 9.9,
-              "actual": 4.7,
+              "actual": 16.9,
               "injury": null
             },
             {
@@ -1905,8 +1905,8 @@ window.MATCHUPS_DATA = {
           "team": "Team Wieker",
           "owner": "Evan Wieker",
           "record": "4-7",
-          "actual": 91.7,
-          "projected": 125.0,
+          "actual": 123.2,
+          "projected": 127.1,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -1914,7 +1914,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "SEA",
               "proj": 21.1,
-              "actual": 7.2,
+              "actual": 26.8,
               "injury": null
             },
             {
@@ -1923,7 +1923,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "LV",
               "proj": 15.7,
-              "actual": 0.0,
+              "actual": 8.9,
               "injury": null
             },
             {
@@ -1959,7 +1959,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "LAC",
               "proj": 9.0,
-              "actual": 1.0,
+              "actual": 4.0,
               "injury": null
             },
             {
@@ -1995,10 +1995,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 2.1,
+        "margin": 13.1,
         "winner": "Evan Wieker",
         "phase": "recap",
-        "blurb": "Final: Evan Wieker 91.7 - Brady Kienitz 89.6. Evan Wieker won by 2.1. Top scorers for Evan Wieker: Rome Odunze (26.7), Ollie Gordon II (18.3)."
+        "blurb": "Final: Evan Wieker 123.2 - Brady Kienitz 110.1. Evan Wieker won by 13.1. Top scorers for Evan Wieker: Jaxon Smith-Njigba (26.8), Rome Odunze (26.7)."
       },
       {
         "home": {
@@ -2007,8 +2007,8 @@ window.MATCHUPS_DATA = {
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
           "record": "9-2",
-          "actual": 136.1,
-          "projected": 144.3,
+          "actual": 142.0,
+          "projected": 142.0,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2034,7 +2034,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "SF",
               "proj": 13.3,
-              "actual": 0.0,
+              "actual": 5.9,
               "injury": null
             },
             {
@@ -2201,10 +2201,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 10.1,
+        "margin": 4.2,
         "winner": "Isaac Douglas",
         "phase": "recap",
-        "blurb": "Final: Isaac Douglas 146.2 - Nolan Malo 136.1. Isaac Douglas won by 10.1. Top scorers for Isaac Douglas: D'Andre Swift (29.2), Caleb Williams (25.3)."
+        "blurb": "Final: Isaac Douglas 146.2 - Nolan Malo 142.0. Isaac Douglas won by 4.2. Top scorers for Isaac Douglas: D'Andre Swift (29.2), Caleb Williams (25.3)."
       },
       {
         "home": {
@@ -2213,8 +2213,8 @@ window.MATCHUPS_DATA = {
           "team": "Queen Henry",
           "owner": "Adam Biewen",
           "record": "6-5",
-          "actual": 102.7,
-          "projected": 114.9,
+          "actual": 108.0,
+          "projected": 108.0,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -2240,7 +2240,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "WSH",
               "proj": 21.9,
-              "actual": 1.8,
+              "actual": 7.1,
               "injury": null
             },
             {
@@ -2307,8 +2307,8 @@ window.MATCHUPS_DATA = {
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
           "record": "8-3",
-          "actual": 88.9,
-          "projected": 118.9,
+          "actual": 100.2,
+          "projected": 120.9,
           "starters": [
             {
               "name": "CeeDee Lamb",
@@ -2379,7 +2379,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "CLE",
               "proj": 12.4,
-              "actual": 0.0,
+              "actual": 11.3,
               "injury": null
             },
             {
@@ -2407,10 +2407,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 13.8,
+        "margin": 7.8,
         "winner": "Adam Biewen",
         "phase": "recap",
-        "blurb": "Final: Austin Carter 88.9 - Adam Biewen 102.7. Adam Biewen won by 13.8. Top scorers for Adam Biewen: Blake Corum (28.5), Emmett Johnson (19.6)."
+        "blurb": "Final: Austin Carter 100.2 - Adam Biewen 108.0. Adam Biewen won by 7.8. Top scorers for Adam Biewen: Blake Corum (28.5), Emmett Johnson (19.6)."
       },
       {
         "home": {
@@ -2419,8 +2419,8 @@ window.MATCHUPS_DATA = {
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
           "record": "5-6",
-          "actual": 56.2,
-          "projected": 88.6,
+          "actual": 61.3,
+          "projected": 85.1,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -2456,7 +2456,7 @@ window.MATCHUPS_DATA = {
               "pro": "NYG",
               "proj": 17.4,
               "actual": 7.3,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Bucky Irving",
@@ -2473,7 +2473,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "CLE",
               "proj": 11.5,
-              "actual": 0.0,
+              "actual": 5.1,
               "injury": null
             },
             {
@@ -2505,7 +2505,17 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 67.8,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Cam Skattebo",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "NYG",
+              "proj": 17.4,
+              "actual": 7.3,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "away": {
           "teamId": 5,
@@ -2513,8 +2523,8 @@ window.MATCHUPS_DATA = {
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
           "record": "4-7",
-          "actual": 73.3,
-          "projected": 100.3,
+          "actual": 90.0,
+          "projected": 103.4,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -2549,7 +2559,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "LAC",
               "proj": 11.8,
-              "actual": 2.6,
+              "actual": 5.8,
               "injury": null
             },
             {
@@ -2567,7 +2577,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "SF",
               "proj": 12.3,
-              "actual": 0.0,
+              "actual": 13.5,
               "injury": null
             },
             {
@@ -2613,10 +2623,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 17.1,
+        "margin": 28.7,
         "winner": "Jordan Schommer",
         "phase": "recap",
-        "blurb": "Final: Jordan Schommer 73.3 - logan rezac 56.2. Jordan Schommer won by 17.1. Top scorers for Jordan Schommer: Bijan Robinson (26.3), Dak Prescott (25.5)."
+        "blurb": "Final: Jordan Schommer 90.0 - logan rezac 61.3. Jordan Schommer won by 28.7. Top scorers for Jordan Schommer: Bijan Robinson (26.3), Dak Prescott (25.5)."
       },
       {
         "home": {
@@ -2625,8 +2635,8 @@ window.MATCHUPS_DATA = {
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
           "record": "5-6",
-          "actual": 76.3,
-          "projected": 102.2,
+          "actual": 125.6,
+          "projected": 125.6,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2634,7 +2644,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "SF",
               "proj": 18.1,
-              "actual": 7.2,
+              "actual": 19.1,
               "injury": null
             },
             {
@@ -2643,7 +2653,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "ARI",
               "proj": 14.4,
-              "actual": 1.9,
+              "actual": 18.7,
               "injury": null
             },
             {
@@ -2661,7 +2671,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "NE",
               "proj": 13.1,
-              "actual": 21.4,
+              "actual": 42.0,
               "injury": null
             },
             {
@@ -2719,8 +2729,8 @@ window.MATCHUPS_DATA = {
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
           "record": "4-7",
-          "actual": 136.0,
-          "projected": 152.8,
+          "actual": 157.9,
+          "projected": 162.6,
           "starters": [
             {
               "name": "Jonathan Taylor",
@@ -2791,7 +2801,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "CLE",
               "proj": 19.0,
-              "actual": 0.0,
+              "actual": 13.9,
               "injury": null
             },
             {
@@ -2800,7 +2810,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "WSH",
               "proj": 8.0,
-              "actual": 12.0,
+              "actual": 20.0,
               "injury": null
             }
           ],
@@ -2828,10 +2838,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 59.7,
+        "margin": 32.3,
         "winner": "Peter Lundquist",
         "phase": "recap",
-        "blurb": "Final: Peter Lundquist 136.0 - Adam Schumacher 76.3. Peter Lundquist won by 59.7. Top scorers for Peter Lundquist: DeVonta Smith (43.0), Jonathan Taylor (32.9)."
+        "blurb": "Final: Peter Lundquist 157.9 - Adam Schumacher 125.6. Peter Lundquist won by 32.3. Top scorers for Peter Lundquist: DeVonta Smith (43.0), Jonathan Taylor (32.9)."
       }
     ],
     "13": [
@@ -2869,8 +2879,8 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 129.3,
-          "recent_avg": 126.8,
+          "season_avg": 129.8,
+          "recent_avg": 128.8,
           "streak": 1,
           "streak_type": "L",
           "trend": "steady"
@@ -2878,8 +2888,8 @@ window.MATCHUPS_DATA = {
         "away_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
-          "season_avg": 125.9,
-          "recent_avg": 118.8,
+          "season_avg": 126.8,
+          "recent_avg": 122.5,
           "streak": 1,
           "streak_type": "L",
           "trend": "down"
@@ -2930,17 +2940,17 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 118.2,
-          "recent_avg": 111.9,
+          "season_avg": 119.9,
+          "recent_avg": 118.8,
           "streak": 2,
           "streak_type": "L",
-          "trend": "down"
+          "trend": "steady"
         },
         "away_form": {
           "record_last_n": "0-3",
           "games_considered": 3,
-          "season_avg": 115.6,
-          "recent_avg": 97.4,
+          "season_avg": 116.0,
+          "recent_avg": 99.1,
           "streak": 3,
           "streak_type": "L",
           "trend": "down"
@@ -2997,17 +3007,17 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 114.0,
-          "recent_avg": 108.7,
+          "season_avg": 115.8,
+          "recent_avg": 116.0,
           "streak": 1,
           "streak_type": "W",
-          "trend": "down"
+          "trend": "steady"
         },
         "away_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 123.9,
-          "recent_avg": 101.7,
+          "season_avg": 126.5,
+          "recent_avg": 112.2,
           "streak": 1,
           "streak_type": "W",
           "trend": "down"
@@ -3073,8 +3083,8 @@ window.MATCHUPS_DATA = {
         "away_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
-          "season_avg": 108.0,
-          "recent_avg": 111.5,
+          "season_avg": 109.4,
+          "recent_avg": 117.1,
           "streak": 2,
           "streak_type": "W",
           "trend": "up"
@@ -3131,17 +3141,17 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
-          "season_avg": 119.4,
-          "recent_avg": 113.6,
+          "season_avg": 123.5,
+          "recent_avg": 130.1,
           "streak": 1,
           "streak_type": "L",
-          "trend": "down"
+          "trend": "up"
         },
         "away_form": {
           "record_last_n": "3-0",
           "games_considered": 3,
-          "season_avg": 121.5,
-          "recent_avg": 136.4,
+          "season_avg": 122.0,
+          "recent_avg": 138.2,
           "streak": 4,
           "streak_type": "W",
           "trend": "up"
@@ -3200,17 +3210,17 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 114.0,
-          "recent_avg": 108.7,
+          "season_avg": 115.8,
+          "recent_avg": 116.0,
           "streak": 1,
           "streak_type": "W",
-          "trend": "down"
+          "trend": "steady"
         },
         "away_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
-          "season_avg": 108.0,
-          "recent_avg": 111.5,
+          "season_avg": 109.4,
+          "recent_avg": 117.1,
           "streak": 2,
           "streak_type": "W",
           "trend": "up"
@@ -3267,11 +3277,11 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
-          "season_avg": 119.4,
-          "recent_avg": 113.6,
+          "season_avg": 123.5,
+          "recent_avg": 130.1,
           "streak": 1,
           "streak_type": "L",
-          "trend": "down"
+          "trend": "up"
         },
         "away_form": {
           "record_last_n": "2-1",
@@ -3334,8 +3344,8 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "3-0",
           "games_considered": 3,
-          "season_avg": 121.5,
-          "recent_avg": 136.4,
+          "season_avg": 122.0,
+          "recent_avg": 138.2,
           "streak": 4,
           "streak_type": "W",
           "trend": "up"
@@ -3343,11 +3353,11 @@ window.MATCHUPS_DATA = {
         "away_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 118.2,
-          "recent_avg": 111.9,
+          "season_avg": 119.9,
+          "recent_avg": 118.8,
           "streak": 2,
           "streak_type": "L",
-          "trend": "down"
+          "trend": "steady"
         },
         "players_to_watch": [],
         "positional_edges": [],
@@ -3401,8 +3411,8 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 123.9,
-          "recent_avg": 101.7,
+          "season_avg": 126.5,
+          "recent_avg": 112.2,
           "streak": 1,
           "streak_type": "W",
           "trend": "down"
@@ -3410,8 +3420,8 @@ window.MATCHUPS_DATA = {
         "away_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 129.3,
-          "recent_avg": 126.8,
+          "season_avg": 129.8,
+          "recent_avg": 128.8,
           "streak": 1,
           "streak_type": "L",
           "trend": "steady"
@@ -3468,8 +3478,8 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
-          "season_avg": 125.9,
-          "recent_avg": 118.8,
+          "season_avg": 126.8,
+          "recent_avg": 122.5,
           "streak": 1,
           "streak_type": "L",
           "trend": "down"
@@ -3477,8 +3487,8 @@ window.MATCHUPS_DATA = {
         "away_form": {
           "record_last_n": "0-3",
           "games_considered": 3,
-          "season_avg": 115.6,
-          "recent_avg": 97.4,
+          "season_avg": 116.0,
+          "recent_avg": 99.1,
           "streak": 3,
           "streak_type": "L",
           "trend": "down"
