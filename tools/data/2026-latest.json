@@ -2,7 +2,7 @@
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-11-30T03:39:30+00:00",
+  "generated_at": "2026-11-30T06:07:06+00:00",
   "current_week": 12,
   "standings": [
     {
@@ -2467,7 +2467,7 @@
           "games_played": 10,
           "preseason_proj_total": 203.1,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 3116365,
@@ -2491,7 +2491,7 @@
           "pos": "RB",
           "pro": "CLE",
           "proj": 15.7,
-          "actual": 8.3,
+          "actual": 8.6,
           "season_ppg": 10.8,
           "season_total": 108.2,
           "games_played": 10,
@@ -9476,7 +9476,7 @@
           "pos": "WR",
           "pro": "LV",
           "proj": 8.2,
-          "actual": 0.0,
+          "actual": 3.4,
           "season_ppg": 10.7,
           "season_total": 118.2,
           "games_played": 11,
@@ -11441,7 +11441,7 @@
           "pos": "TE",
           "pro": "CLE",
           "proj": 11.5,
-          "actual": 5.1,
+          "actual": 10.9,
           "season_ppg": 11.8,
           "season_total": 118.4,
           "games_played": 10,
@@ -15156,13 +15156,13 @@
           "pos": "QB",
           "pro": "CLE",
           "proj": 19.0,
-          "actual": 13.9,
+          "actual": 17.4,
           "season_ppg": 0.0,
           "season_total": 0.0,
           "games_played": 11,
           "preseason_proj_total": 0.0,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4362238,
@@ -16882,7 +16882,7 @@
           "pos": "RB",
           "pro": "LV",
           "proj": 15.7,
-          "actual": 8.9,
+          "actual": 13.8,
           "season_ppg": 16.1,
           "season_total": 177.6,
           "games_played": 11,

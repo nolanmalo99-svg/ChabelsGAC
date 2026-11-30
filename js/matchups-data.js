@@ -1792,8 +1792,8 @@ window.MATCHUPS_DATA = {
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
           "record": "5-6",
-          "actual": 110.1,
-          "projected": 114.1,
+          "actual": 110.4,
+          "projected": 110.4,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -1810,7 +1810,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "CLE",
               "proj": 15.7,
-              "actual": 8.3,
+              "actual": 8.6,
               "injury": null
             },
             {
@@ -1838,7 +1838,7 @@ window.MATCHUPS_DATA = {
               "pro": "SF",
               "proj": 9.9,
               "actual": 16.9,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Mark Andrews",
@@ -1889,6 +1889,15 @@ window.MATCHUPS_DATA = {
               "injury": "QUESTIONABLE"
             },
             {
+              "name": "Deebo Samuel Sr.",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "SF",
+              "proj": 9.9,
+              "actual": 16.9,
+              "injury": "QUESTIONABLE"
+            },
+            {
               "name": "Saquon Barkley",
               "slot": "RB",
               "pos": "RB",
@@ -1905,8 +1914,8 @@ window.MATCHUPS_DATA = {
           "team": "Team Wieker",
           "owner": "Evan Wieker",
           "record": "4-7",
-          "actual": 123.2,
-          "projected": 127.1,
+          "actual": 128.1,
+          "projected": 128.1,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -1923,7 +1932,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "LV",
               "proj": 15.7,
-              "actual": 8.9,
+              "actual": 13.8,
               "injury": null
             },
             {
@@ -1995,10 +2004,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 13.1,
+        "margin": 17.7,
         "winner": "Evan Wieker",
         "phase": "recap",
-        "blurb": "Final: Evan Wieker 123.2 - Brady Kienitz 110.1. Evan Wieker won by 13.1. Top scorers for Evan Wieker: Jaxon Smith-Njigba (26.8), Rome Odunze (26.7)."
+        "blurb": "Final: Evan Wieker 128.1 - Brady Kienitz 110.4. Evan Wieker won by 17.7. Top scorers for Evan Wieker: Jaxon Smith-Njigba (26.8), Rome Odunze (26.7)."
       },
       {
         "home": {
@@ -2308,7 +2317,7 @@ window.MATCHUPS_DATA = {
           "owner": "Austin Carter",
           "record": "8-3",
           "actual": 100.2,
-          "projected": 120.9,
+          "projected": 117.8,
           "starters": [
             {
               "name": "CeeDee Lamb",
@@ -2419,8 +2428,8 @@ window.MATCHUPS_DATA = {
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
           "record": "5-6",
-          "actual": 61.3,
-          "projected": 85.1,
+          "actual": 67.1,
+          "projected": 88.0,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -2473,7 +2482,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "CLE",
               "proj": 11.5,
-              "actual": 5.1,
+              "actual": 10.9,
               "injury": null
             },
             {
@@ -2623,10 +2632,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 28.7,
+        "margin": 22.9,
         "winner": "Jordan Schommer",
         "phase": "recap",
-        "blurb": "Final: Jordan Schommer 90.0 - logan rezac 61.3. Jordan Schommer won by 28.7. Top scorers for Jordan Schommer: Bijan Robinson (26.3), Dak Prescott (25.5)."
+        "blurb": "Final: Jordan Schommer 90.0 - logan rezac 67.1. Jordan Schommer won by 22.9. Top scorers for Jordan Schommer: Bijan Robinson (26.3), Dak Prescott (25.5)."
       },
       {
         "home": {
@@ -2729,8 +2738,8 @@ window.MATCHUPS_DATA = {
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
           "record": "4-7",
-          "actual": 157.9,
-          "projected": 162.6,
+          "actual": 161.4,
+          "projected": 161.4,
           "starters": [
             {
               "name": "Jonathan Taylor",
@@ -2801,8 +2810,8 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "CLE",
               "proj": 19.0,
-              "actual": 13.9,
-              "injury": null
+              "actual": 17.4,
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Commanders D/ST",
@@ -2833,15 +2842,24 @@ window.MATCHUPS_DATA = {
               "proj": 10.5,
               "actual": -0.5,
               "injury": "DOUBTFUL"
+            },
+            {
+              "name": "Deshaun Watson",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "CLE",
+              "proj": 19.0,
+              "actual": 17.4,
+              "injury": "QUESTIONABLE"
             }
           ]
         },
         "played": true,
         "playoff": false,
-        "margin": 32.3,
+        "margin": 35.8,
         "winner": "Peter Lundquist",
         "phase": "recap",
-        "blurb": "Final: Peter Lundquist 157.9 - Adam Schumacher 125.6. Peter Lundquist won by 32.3. Top scorers for Peter Lundquist: DeVonta Smith (43.0), Jonathan Taylor (32.9)."
+        "blurb": "Final: Peter Lundquist 161.4 - Adam Schumacher 125.6. Peter Lundquist won by 35.8. Top scorers for Peter Lundquist: DeVonta Smith (43.0), Jonathan Taylor (32.9)."
       }
     ],
     "13": [
@@ -2940,8 +2958,8 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 119.9,
-          "recent_avg": 118.8,
+          "season_avg": 120.0,
+          "recent_avg": 118.9,
           "streak": 2,
           "streak_type": "L",
           "trend": "steady"
@@ -2949,8 +2967,8 @@ window.MATCHUPS_DATA = {
         "away_form": {
           "record_last_n": "0-3",
           "games_considered": 3,
-          "season_avg": 116.0,
-          "recent_avg": 99.1,
+          "season_avg": 116.5,
+          "recent_avg": 101.1,
           "streak": 3,
           "streak_type": "L",
           "trend": "down"
@@ -3007,8 +3025,8 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 115.8,
-          "recent_avg": 116.0,
+          "season_avg": 116.1,
+          "recent_avg": 117.2,
           "streak": 1,
           "streak_type": "W",
           "trend": "steady"
@@ -3016,8 +3034,8 @@ window.MATCHUPS_DATA = {
         "away_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 126.5,
-          "recent_avg": 112.2,
+          "season_avg": 126.9,
+          "recent_avg": 113.8,
           "streak": 1,
           "streak_type": "W",
           "trend": "down"
@@ -3210,8 +3228,8 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 115.8,
-          "recent_avg": 116.0,
+          "season_avg": 116.1,
+          "recent_avg": 117.2,
           "streak": 1,
           "streak_type": "W",
           "trend": "steady"
@@ -3353,8 +3371,8 @@ window.MATCHUPS_DATA = {
         "away_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 119.9,
-          "recent_avg": 118.8,
+          "season_avg": 120.0,
+          "recent_avg": 118.9,
           "streak": 2,
           "streak_type": "L",
           "trend": "steady"
@@ -3411,8 +3429,8 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 126.5,
-          "recent_avg": 112.2,
+          "season_avg": 126.9,
+          "recent_avg": 113.8,
           "streak": 1,
           "streak_type": "W",
           "trend": "down"
@@ -3487,8 +3505,8 @@ window.MATCHUPS_DATA = {
         "away_form": {
           "record_last_n": "0-3",
           "games_considered": 3,
-          "season_avg": 116.0,
-          "recent_avg": 99.1,
+          "season_avg": 116.5,
+          "recent_avg": 101.1,
           "streak": 3,
           "streak_type": "L",
           "trend": "down"
