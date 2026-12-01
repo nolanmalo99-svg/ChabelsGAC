@@ -1955,7 +1955,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "9-3",
           "actual": 0.0,
-          "projected": 120.9,
+          "projected": 124.8,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -1967,20 +1967,20 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
+              "name": "Kenneth Walker III",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "KC",
+              "proj": 18.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
               "name": "Javonte Williams",
               "slot": "RB",
               "pos": "RB",
               "pro": "DAL",
               "proj": 14.8,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Mike Evans",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "SF",
-              "proj": 14.5,
               "actual": 0.0,
               "injury": null
             },
@@ -2022,7 +2022,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Jonah Coleman",
-              "slot": "RB",
+              "slot": "FLEX",
               "pos": "RB",
               "pro": "DEN",
               "proj": 15.3,
@@ -2039,7 +2039,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 75.9,
+          "bench_proj": 72.0,
           "injuries": []
         },
         "away": {
@@ -2151,7 +2151,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Austin Carter (9-3) at Nolan Malo (9-3). Projected: Austin Carter 117.4 - Nolan Malo 120.9. Nolan Malo favored by 3.5.",
+        "blurb": "Austin Carter (9-3) at Nolan Malo (9-3). Projected: Austin Carter 117.4 - Nolan Malo 124.8. Nolan Malo favored by 7.4.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -2233,9 +2233,9 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "RB",
-            "home_proj": 30.1,
+            "home_proj": 48.5,
             "away_proj": 35.3,
-            "edge": "away"
+            "edge": "home"
           },
           {
             "pos": "TE",
@@ -2245,9 +2245,9 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "WR",
-            "home_proj": 48.0,
+            "home_proj": 33.5,
             "away_proj": 44.6,
-            "edge": "home"
+            "edge": "away"
           }
         ],
         "revenge": null,
@@ -2612,7 +2612,7 @@ window.MATCHUPS_DATA = {
           "owner": "Peter Lundquist",
           "record": "5-7",
           "actual": 0.0,
-          "projected": 81.3,
+          "projected": 92.2,
           "starters": [
             {
               "name": "Chase Brown",
@@ -2666,7 +2666,7 @@ window.MATCHUPS_DATA = {
               "pro": "CLE",
               "proj": 10.9,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Tucker Kraft",
@@ -2705,7 +2705,7 @@ window.MATCHUPS_DATA = {
               "pro": "CLE",
               "proj": 10.9,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             }
           ]
         },
@@ -2808,7 +2808,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Evan Wieker (5-7) at Peter Lundquist (5-7). Projected: Evan Wieker 103.7 - Peter Lundquist 81.3. Evan Wieker favored by 22.4.",
+        "blurb": "Evan Wieker (5-7) at Peter Lundquist (5-7). Projected: Evan Wieker 103.7 - Peter Lundquist 92.2. Evan Wieker favored by 11.5.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -2914,8 +2914,7 @@ window.MATCHUPS_DATA = {
           "away_pts": 130.8
         },
         "fun_facts": [
-          "This is their 2nd meeting this season.",
-          "If the projection holds, this would be Peter Lundquist's worst week of the season."
+          "This is their 2nd meeting this season."
         ],
         "head_to_head": {
           "home_w": 5,
@@ -3034,7 +3033,7 @@ window.MATCHUPS_DATA = {
           "owner": "Jordan Schommer",
           "record": "5-7",
           "actual": 0.0,
-          "projected": 103.7,
+          "projected": 120.4,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -3079,7 +3078,7 @@ window.MATCHUPS_DATA = {
               "pro": "JAX",
               "proj": 16.7,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "George Kittle",
@@ -3127,7 +3126,7 @@ window.MATCHUPS_DATA = {
               "pro": "JAX",
               "proj": 16.7,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             }
           ]
         },
@@ -3136,7 +3135,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Jordan Schommer (5-7) at Isaac Douglas (6-6). Projected: Jordan Schommer 103.7 - Isaac Douglas 122.1. Isaac Douglas favored by 18.4.",
+        "blurb": "Jordan Schommer (5-7) at Isaac Douglas (6-6). Projected: Jordan Schommer 120.4 - Isaac Douglas 122.1. Isaac Douglas favored by 1.7.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3257,7 +3256,7 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Schumacher",
           "record": "5-7",
           "actual": 0.0,
-          "projected": 79.0,
+          "projected": 113.3,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3284,7 +3283,7 @@ window.MATCHUPS_DATA = {
               "pro": "CIN",
               "proj": 13.9,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "DJ Moore",
@@ -3311,7 +3310,7 @@ window.MATCHUPS_DATA = {
               "pro": "SF",
               "proj": 20.4,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Will Reichard",
@@ -3350,7 +3349,7 @@ window.MATCHUPS_DATA = {
               "pro": "CIN",
               "proj": 13.9,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Brock Purdy",
@@ -3359,7 +3358,7 @@ window.MATCHUPS_DATA = {
               "pro": "SF",
               "proj": 20.4,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             }
           ]
         },
@@ -3370,23 +3369,23 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Biewen",
           "record": "6-6",
           "actual": 0.0,
-          "projected": 93.5,
+          "projected": 106.7,
           "starters": [
-            {
-              "name": "Derrick Henry",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "BAL",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": null
-            },
             {
               "name": "Nico Collins",
               "slot": "WR",
               "pos": "WR",
               "pro": "HOU",
               "proj": 13.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Travis Etienne Jr.",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "NO",
+              "proj": 13.3,
               "actual": 0.0,
               "injury": null
             },
@@ -3454,7 +3453,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 56.9,
+          "bench_proj": 43.6,
           "injuries": []
         },
         "played": false,
@@ -3462,7 +3461,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Adam Biewen (6-6) at Adam Schumacher (5-7). Projected: Adam Biewen 93.5 - Adam Schumacher 79.0. Adam Biewen favored by 14.5.",
+        "blurb": "Adam Biewen (6-6) at Adam Schumacher (5-7). Projected: Adam Biewen 106.7 - Adam Schumacher 113.3. Adam Schumacher favored by 6.6.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3499,7 +3498,7 @@ window.MATCHUPS_DATA = {
             "pro": "SF",
             "proj": 20.4,
             "actual": 0.0,
-            "injury": "OUT",
+            "injury": "QUESTIONABLE",
             "owner": "Adam Schumacher"
           },
           {
@@ -3545,8 +3544,8 @@ window.MATCHUPS_DATA = {
           {
             "pos": "RB",
             "home_proj": 33.9,
-            "away_proj": 22.3,
-            "edge": "home"
+            "away_proj": 35.6,
+            "edge": "away"
           },
           {
             "pos": "TE",
@@ -3568,8 +3567,7 @@ window.MATCHUPS_DATA = {
           "away_pts": 162.0
         },
         "fun_facts": [
-          "This is their 2nd meeting this season.",
-          "If the projection holds, this would be Adam Schumacher's worst week of the season."
+          "This is their 2nd meeting this season."
         ],
         "head_to_head": {
           "home_w": 3,
