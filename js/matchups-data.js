@@ -2389,7 +2389,7 @@ window.MATCHUPS_DATA = {
           "owner": "logan rezac",
           "record": "5-7",
           "actual": 0.0,
-          "projected": 111.1,
+          "projected": 123.7,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -2402,19 +2402,10 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Drake London",
-              "slot": "FLEX",
+              "slot": "WR",
               "pos": "WR",
               "pro": "ATL",
               "proj": 15.1,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Garrett Wilson",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "NYJ",
-              "proj": 0.0,
               "actual": 0.0,
               "injury": null
             },
@@ -2446,6 +2437,15 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
+              "name": "Jacory Croskey-Merritt",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "WSH",
+              "proj": 12.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
               "name": "Patrick Mahomes",
               "slot": "QB",
               "pos": "QB",
@@ -2455,11 +2455,11 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Texans D/ST",
+              "name": "Steelers D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
-              "pro": "HOU",
-              "proj": 5.7,
+              "pro": "PIT",
+              "proj": 5.8,
               "actual": 0.0,
               "injury": null
             },
@@ -2473,7 +2473,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 53.7,
+          "bench_proj": 41.0,
           "injuries": [
             {
               "name": "Cam Skattebo",
@@ -2491,7 +2491,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "logan rezac (5-7) at Brady Kienitz (5-7). Projected: logan rezac 111.1 - Brady Kienitz 116.0. Brady Kienitz favored by 4.9.",
+        "blurb": "logan rezac (5-7) at Brady Kienitz (5-7). Projected: logan rezac 123.7 - Brady Kienitz 116.0. logan rezac favored by 7.7.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -2556,7 +2556,7 @@ window.MATCHUPS_DATA = {
           {
             "pos": "D/ST",
             "home_proj": 4.9,
-            "away_proj": 5.7,
+            "away_proj": 5.8,
             "edge": "even"
           },
           {
@@ -2574,7 +2574,7 @@ window.MATCHUPS_DATA = {
           {
             "pos": "RB",
             "home_proj": 52.7,
-            "away_proj": 34.3,
+            "away_proj": 46.9,
             "edge": "home"
           },
           {
