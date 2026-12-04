@@ -1955,7 +1955,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "9-3",
           "actual": 19.0,
-          "projected": 124.7,
+          "projected": 124.6,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2007,7 +2007,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "MIN",
-              "proj": 6.0,
+              "proj": 5.9,
               "actual": 0.0,
               "injury": null
             },
@@ -2039,7 +2039,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 63.0,
+          "bench_proj": 63.5,
           "injuries": []
         },
         "away": {
@@ -2074,7 +2074,7 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "BUF",
-              "proj": 20.4,
+              "proj": 20.3,
               "actual": 0.0,
               "injury": null
             },
@@ -2092,7 +2092,7 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "TEN",
-              "proj": 17.1,
+              "proj": 17.2,
               "actual": 0.0,
               "injury": null
             },
@@ -2170,7 +2170,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Kienitz",
           "record": "5-7",
           "actual": 0.0,
-          "projected": 129.7,
+          "projected": 130.3,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2188,7 +2188,7 @@ window.MATCHUPS_DATA = {
               "pro": "CIN",
               "proj": 20.5,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Matthew Golden",
@@ -2240,7 +2240,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "DET",
-              "proj": 5.1,
+              "proj": 5.7,
               "actual": 0.0,
               "injury": null
             },
@@ -2256,6 +2256,15 @@ window.MATCHUPS_DATA = {
           ],
           "bench_proj": 45.9,
           "injuries": [
+            {
+              "name": "Joe Burrow",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "CIN",
+              "proj": 20.5,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
             {
               "name": "Matthew Golden",
               "slot": "WR",
@@ -2292,14 +2301,14 @@ window.MATCHUPS_DATA = {
           "owner": "logan rezac",
           "record": "5-7",
           "actual": 13.2,
-          "projected": 123.2,
+          "projected": 122.0,
           "starters": [
             {
               "name": "Ja'Marr Chase",
               "slot": "WR",
               "pos": "WR",
               "pro": "CIN",
-              "proj": 22.1,
+              "proj": 21.2,
               "actual": 0.0,
               "injury": null
             },
@@ -2317,7 +2326,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "ATL",
-              "proj": 15.1,
+              "proj": 14.9,
               "actual": 0.0,
               "injury": null
             },
@@ -2376,7 +2385,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 50.8,
+          "bench_proj": 51.2,
           "injuries": [
             {
               "name": "Harold Fannin Jr.",
@@ -2411,7 +2420,7 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "CIN",
-              "proj": 13.5,
+              "proj": 13.4,
               "actual": 0.0,
               "injury": null
             },
@@ -2488,7 +2497,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 4.8,
+          "bench_proj": 4.7,
           "injuries": [
             {
               "name": "DeVonta Smith",
@@ -2517,7 +2526,7 @@ window.MATCHUPS_DATA = {
           "owner": "Evan Wieker",
           "record": "5-7",
           "actual": 2.5,
-          "projected": 107.8,
+          "projected": 106.3,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2596,7 +2605,7 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "CIN",
-              "proj": 8.3,
+              "proj": 6.8,
               "actual": 0.0,
               "injury": null
             }
@@ -2629,7 +2638,7 @@ window.MATCHUPS_DATA = {
           "owner": "Isaac Douglas",
           "record": "6-6",
           "actual": 0.0,
-          "projected": 122.1,
+          "projected": 106.0,
           "starters": [
             {
               "name": "James Cook III",
@@ -2638,7 +2647,7 @@ window.MATCHUPS_DATA = {
               "pro": "BUF",
               "proj": 18.2,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Justin Jefferson",
@@ -2663,7 +2672,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "NYG",
-              "proj": 16.1,
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
@@ -2716,20 +2725,11 @@ window.MATCHUPS_DATA = {
           "bench_proj": 50.7,
           "injuries": [
             {
-              "name": "James Cook III",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "BUF",
-              "proj": 18.2,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
-            {
               "name": "Malik Nabers",
               "slot": "WR",
               "pos": "WR",
               "pro": "NYG",
-              "proj": 16.1,
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
@@ -2742,14 +2742,14 @@ window.MATCHUPS_DATA = {
           "owner": "Jordan Schommer",
           "record": "5-7",
           "actual": 9.2,
-          "projected": 115.6,
+          "projected": 116.0,
           "starters": [
             {
               "name": "Bijan Robinson",
               "slot": "RB",
               "pos": "RB",
               "pro": "ATL",
-              "proj": 20.9,
+              "proj": 21.2,
               "actual": 0.0,
               "injury": null
             },
@@ -2826,7 +2826,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 44.5,
+          "bench_proj": 45.7,
           "injuries": []
         },
         "played": true,
@@ -2869,7 +2869,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "BUF",
-              "proj": 13.3,
+              "proj": 13.4,
               "actual": 0.0,
               "injury": null
             },
@@ -2928,7 +2928,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 17.2,
+          "bench_proj": 31.0,
           "injuries": [
             {
               "name": "Brock Purdy",
@@ -2957,7 +2957,7 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Biewen",
           "record": "6-6",
           "actual": 13.0,
-          "projected": 112.9,
+          "projected": 113.7,
           "starters": [
             {
               "name": "Nico Collins",
@@ -2991,7 +2991,7 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "NYG",
-              "proj": 10.7,
+              "proj": 11.5,
               "actual": 0.0,
               "injury": null
             },
@@ -3036,7 +3036,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "TB",
-              "proj": 7.4,
+              "proj": 7.3,
               "actual": 0.0,
               "injury": null
             }

@@ -2,7 +2,7 @@
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-04T12:38:35+00:00",
+  "generated_at": "2026-12-04T20:18:58+00:00",
   "current_week": 13,
   "standings": [
     {
@@ -465,7 +465,7 @@
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "MIN",
-          "proj": 6.0,
+          "proj": 5.9,
           "actual": 0.0,
           "season_ppg": 11.3,
           "season_total": 102.0,
@@ -555,7 +555,7 @@
           "slot": "BE",
           "pos": "RB",
           "pro": "HOU",
-          "proj": 8.9,
+          "proj": 9.4,
           "actual": 0.0,
           "season_ppg": 6.2,
           "season_total": 67.8,
@@ -2407,7 +2407,7 @@
           "games_played": 11,
           "preseason_proj_total": 330.5,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4429795,
@@ -2505,7 +2505,7 @@
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "DET",
-          "proj": 5.1,
+          "proj": 5.7,
           "actual": 0.0,
           "season_ppg": 2.9,
           "season_total": 20.0,
@@ -4165,7 +4165,7 @@
           "slot": "WR",
           "pos": "WR",
           "pro": "BUF",
-          "proj": 13.3,
+          "proj": 13.4,
           "actual": 0.0,
           "season_ppg": 9.6,
           "season_total": 105.5,
@@ -4250,6 +4250,21 @@
           "injury": null
         },
         {
+          "player_id": 4239993,
+          "name": "Tee Higgins",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "CIN",
+          "proj": 13.8,
+          "actual": 0.0,
+          "season_ppg": 16.7,
+          "season_total": 183.7,
+          "games_played": 11,
+          "preseason_proj_total": 265.4,
+          "starter": false,
+          "injury": "QUESTIONABLE"
+        },
+        {
           "player_id": 4869645,
           "name": "Caleb Douglas",
           "slot": "BE",
@@ -4278,21 +4293,6 @@
           "preseason_proj_total": 141.7,
           "starter": false,
           "injury": null
-        },
-        {
-          "player_id": 4239993,
-          "name": "Tee Higgins",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "CIN",
-          "proj": 0.0,
-          "actual": 0.0,
-          "season_ppg": 16.7,
-          "season_total": 183.7,
-          "games_played": 11,
-          "preseason_proj_total": 265.4,
-          "starter": false,
-          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4427366,
@@ -5855,7 +5855,7 @@
           "slot": "RB",
           "pos": "RB",
           "pro": "ATL",
-          "proj": 20.9,
+          "proj": 21.2,
           "actual": 0.0,
           "season_ppg": 20.4,
           "season_total": 224.0,
@@ -6000,6 +6000,21 @@
           "injury": null
         },
         {
+          "player_id": 4366031,
+          "name": "Tank Dell",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "HOU",
+          "proj": 9.8,
+          "actual": 0.0,
+          "season_ppg": 4.3,
+          "season_total": 47.2,
+          "games_played": 11,
+          "preseason_proj_total": 0.0,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 3068267,
           "name": "Austin Ekeler",
           "slot": "BE",
@@ -6013,21 +6028,6 @@
           "preseason_proj_total": 207.8,
           "starter": false,
           "injury": "QUESTIONABLE"
-        },
-        {
-          "player_id": 4366031,
-          "name": "Tank Dell",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "HOU",
-          "proj": 8.6,
-          "actual": 0.0,
-          "season_ppg": 4.3,
-          "season_total": 47.2,
-          "games_played": 11,
-          "preseason_proj_total": 0.0,
-          "starter": false,
-          "injury": null
         },
         {
           "player_id": 4870808,
@@ -7650,7 +7650,7 @@
           "slot": "TE",
           "pos": "TE",
           "pro": "NYG",
-          "proj": 10.7,
+          "proj": 11.5,
           "actual": 0.0,
           "season_ppg": 15.0,
           "season_total": 165.0,
@@ -7680,7 +7680,7 @@
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "TB",
-          "proj": 7.4,
+          "proj": 7.3,
           "actual": 0.0,
           "season_ppg": 4.0,
           "season_total": 4.0,
@@ -9332,7 +9332,7 @@
           "games_played": 11,
           "preseason_proj_total": 269.9,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4259545,
@@ -9370,7 +9370,7 @@
           "slot": "WR",
           "pos": "WR",
           "pro": "NYG",
-          "proj": 16.1,
+          "proj": 0.0,
           "actual": 0.0,
           "season_ppg": 15.2,
           "season_total": 167.4,
@@ -11410,7 +11410,7 @@
           "slot": "WR",
           "pos": "WR",
           "pro": "CIN",
-          "proj": 22.1,
+          "proj": 21.2,
           "actual": 0.0,
           "season_ppg": 18.6,
           "season_total": 204.4,
@@ -11425,7 +11425,7 @@
           "slot": "WR",
           "pos": "WR",
           "pro": "ATL",
-          "proj": 15.1,
+          "proj": 14.9,
           "actual": 0.0,
           "season_ppg": 14.1,
           "season_total": 155.3,
@@ -11545,7 +11545,7 @@
           "slot": "BE",
           "pos": "RB",
           "pro": "HOU",
-          "proj": 7.1,
+          "proj": 7.5,
           "actual": 0.0,
           "season_ppg": 7.2,
           "season_total": 57.4,
@@ -13100,7 +13100,7 @@
           "slot": "QB",
           "pos": "QB",
           "pro": "BUF",
-          "proj": 20.4,
+          "proj": 20.3,
           "actual": 0.0,
           "season_ppg": 21.7,
           "season_total": 238.8,
@@ -13130,7 +13130,7 @@
           "slot": "RB",
           "pos": "RB",
           "pro": "TEN",
-          "proj": 17.1,
+          "proj": 17.2,
           "actual": 0.0,
           "season_ppg": 15.1,
           "season_total": 165.6,
@@ -13272,7 +13272,7 @@
           "games_played": 9,
           "preseason_proj_total": 161.3,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 5081397,
@@ -15185,7 +15185,7 @@
           "slot": "RB",
           "pos": "RB",
           "pro": "CIN",
-          "proj": 13.5,
+          "proj": 13.4,
           "actual": 0.0,
           "season_ppg": 12.9,
           "season_total": 142.3,
@@ -15290,7 +15290,7 @@
           "slot": "BE",
           "pos": "D/ST",
           "pro": "KC",
-          "proj": 4.8,
+          "proj": 4.7,
           "actual": 8.0,
           "season_ppg": 11.0,
           "season_total": 33.0,
@@ -16926,7 +16926,7 @@
           "slot": "TE",
           "pos": "TE",
           "pro": "CIN",
-          "proj": 8.3,
+          "proj": 6.8,
           "actual": 0.0,
           "season_ppg": 2.1,
           "season_total": 2.1,
@@ -17023,7 +17023,7 @@
           "games_played": 11,
           "preseason_proj_total": 240.5,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4038815,
