@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-03T17:49:50+00:00",
+  "generated_at": "2026-12-04T10:05:59+00:00",
   "current_week": 13,
   "standings": [
     {
@@ -376,7 +376,7 @@ window.SITE_DATA = {
           "pos": "RB",
           "pro": "KC",
           "proj": 18.4,
-          "actual": 0.0,
+          "actual": 19.0,
           "season_ppg": 17.9,
           "season_total": 196.4,
           "games_played": 11,
@@ -550,21 +550,6 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4430539,
-          "name": "Brenton Strange",
-          "slot": "BE",
-          "pos": "TE",
-          "pro": "JAX",
-          "proj": 9.0,
-          "actual": 0.0,
-          "season_ppg": 7.6,
-          "season_total": 45.4,
-          "games_played": 6,
-          "preseason_proj_total": 139.5,
-          "starter": false,
-          "injury": "QUESTIONABLE"
-        },
-        {
           "player_id": 4035538,
           "name": "David Montgomery",
           "slot": "BE",
@@ -593,6 +578,21 @@ window.SITE_DATA = {
           "preseason_proj_total": 94.2,
           "starter": false,
           "injury": null
+        },
+        {
+          "player_id": 4430539,
+          "name": "Brenton Strange",
+          "slot": "BE",
+          "pos": "TE",
+          "pro": "JAX",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 7.6,
+          "season_total": 45.4,
+          "games_played": 6,
+          "preseason_proj_total": 139.5,
+          "starter": false,
+          "injury": "QUESTIONABLE"
         }
       ],
       "draft": {
@@ -622,7 +622,7 @@ window.SITE_DATA = {
           "overall_pick": 53,
           "bid_amount": null,
           "points": 6.2,
-          "value_diff": -51,
+          "value_diff": -50,
           "dropped": false
         },
         "picks": [
@@ -695,7 +695,7 @@ window.SITE_DATA = {
             "overall_pick": 53,
             "bid_amount": null,
             "points": 6.2,
-            "value_diff": -51,
+            "value_diff": -50,
             "dropped": false
           },
           {
@@ -731,7 +731,7 @@ window.SITE_DATA = {
             "overall_pick": 88,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -47,
+            "value_diff": -45,
             "dropped": true
           },
           {
@@ -743,7 +743,7 @@ window.SITE_DATA = {
             "overall_pick": 93,
             "bid_amount": null,
             "points": 5.6,
-            "value_diff": -15,
+            "value_diff": -12,
             "dropped": false
           },
           {
@@ -784,15 +784,15 @@ window.SITE_DATA = {
           },
           {
             "name": "Chris Rodriguez Jr.",
-            "pos": "?",
-            "pro": "?",
+            "pos": "RB",
+            "pro": "JAX",
             "round": 14,
             "pick_in_round": 3,
             "overall_pick": 133,
             "bid_amount": null,
-            "points": 0.0,
-            "value_diff": -17,
-            "dropped": true
+            "points": 1.8,
+            "value_diff": 13,
+            "dropped": false
           },
           {
             "name": "Ravens D/ST",
@@ -1752,7 +1752,7 @@ window.SITE_DATA = {
             "overall_pick": 53,
             "bid_amount": null,
             "points": 6.2,
-            "value_diff": -51,
+            "value_diff": -50,
             "dropped": false
           },
           "picks": [
@@ -1825,7 +1825,7 @@ window.SITE_DATA = {
               "overall_pick": 53,
               "bid_amount": null,
               "points": 6.2,
-              "value_diff": -51,
+              "value_diff": -50,
               "dropped": false
             },
             {
@@ -1861,7 +1861,7 @@ window.SITE_DATA = {
               "overall_pick": 88,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -47,
+              "value_diff": -45,
               "dropped": true
             },
             {
@@ -1873,7 +1873,7 @@ window.SITE_DATA = {
               "overall_pick": 93,
               "bid_amount": null,
               "points": 5.6,
-              "value_diff": -15,
+              "value_diff": -12,
               "dropped": false
             },
             {
@@ -1914,15 +1914,15 @@ window.SITE_DATA = {
             },
             {
               "name": "Chris Rodriguez Jr.",
-              "pos": "?",
-              "pro": "?",
+              "pos": "RB",
+              "pro": "JAX",
               "round": 14,
               "pick_in_round": 3,
               "overall_pick": 133,
               "bid_amount": null,
-              "points": 0.0,
-              "value_diff": -17,
-              "dropped": true
+              "points": 1.8,
+              "value_diff": 13,
+              "dropped": false
             },
             {
               "name": "Ravens D/ST",
@@ -2407,7 +2407,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 330.5,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4429795,
@@ -2470,32 +2470,32 @@ window.SITE_DATA = {
           "injury": "QUESTIONABLE"
         },
         {
-          "player_id": 3116365,
-          "name": "Mark Andrews",
+          "player_id": 4576297,
+          "name": "AJ Barner",
           "slot": "TE",
           "pos": "TE",
-          "pro": "BAL",
-          "proj": 0.0,
+          "pro": "SEA",
+          "proj": 9.5,
           "actual": 0.0,
-          "season_ppg": 6.9,
-          "season_total": 82.3,
-          "games_played": 12,
-          "preseason_proj_total": 173.4,
+          "season_ppg": 5.6,
+          "season_total": 5.6,
+          "games_played": 1,
+          "preseason_proj_total": 81.8,
           "starter": true,
           "injury": null
         },
         {
-          "player_id": 4685702,
-          "name": "Quinshon Judkins",
+          "player_id": 4426385,
+          "name": "Zach Charbonnet",
           "slot": "FLEX",
           "pos": "RB",
-          "pro": "CLE",
-          "proj": 11.7,
+          "pro": "SEA",
+          "proj": 15.8,
           "actual": 0.0,
-          "season_ppg": 10.6,
-          "season_total": 116.8,
+          "season_ppg": 3.2,
+          "season_total": 34.9,
           "games_played": 11,
-          "preseason_proj_total": 49.6,
+          "preseason_proj_total": 137.0,
           "starter": true,
           "injury": null
         },
@@ -2545,17 +2545,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4426385,
-          "name": "Zach Charbonnet",
+          "player_id": 4685702,
+          "name": "Quinshon Judkins",
           "slot": "BE",
           "pos": "RB",
-          "pro": "SEA",
-          "proj": 15.8,
+          "pro": "CLE",
+          "proj": 11.7,
           "actual": 0.0,
-          "season_ppg": 3.2,
-          "season_total": 34.9,
+          "season_ppg": 10.6,
+          "season_total": 116.8,
           "games_played": 11,
-          "preseason_proj_total": 137.0,
+          "preseason_proj_total": 49.6,
           "starter": false,
           "injury": null
         },
@@ -2571,21 +2571,6 @@ window.SITE_DATA = {
           "season_total": 120.7,
           "games_played": 11,
           "preseason_proj_total": 216.3,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 2473037,
-          "name": "Jason Myers",
-          "slot": "BE",
-          "pos": "K",
-          "pro": "SEA",
-          "proj": 8.5,
-          "actual": 0.0,
-          "season_ppg": 7.5,
-          "season_total": 83.0,
-          "games_played": 11,
-          "preseason_proj_total": 136.5,
           "starter": false,
           "injury": null
         },
@@ -2633,11 +2618,26 @@ window.SITE_DATA = {
           "preseason_proj_total": 257.1,
           "starter": false,
           "injury": "INJURY_RESERVE"
+        },
+        {
+          "player_id": 3116365,
+          "name": "Mark Andrews",
+          "slot": "BE",
+          "pos": "TE",
+          "pro": "BAL",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 6.9,
+          "season_total": 82.3,
+          "games_played": 12,
+          "preseason_proj_total": 173.4,
+          "starter": false,
+          "injury": null
         }
       ],
       "draft": {
-        "grade": "C",
-        "league_rank": 7,
+        "grade": "D",
+        "league_rank": 9,
         "league_size": 10,
         "draft_type": "SNAKE",
         "mode": "actual",
@@ -2662,7 +2662,7 @@ window.SITE_DATA = {
           "overall_pick": 21,
           "bid_amount": null,
           "points": 2.2,
-          "value_diff": -101,
+          "value_diff": -98,
           "dropped": false
         },
         "picks": [
@@ -2699,7 +2699,7 @@ window.SITE_DATA = {
             "overall_pick": 21,
             "bid_amount": null,
             "points": 2.2,
-            "value_diff": -101,
+            "value_diff": -98,
             "dropped": false
           },
           {
@@ -2747,7 +2747,7 @@ window.SITE_DATA = {
             "overall_pick": 61,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -67,
+            "value_diff": -65,
             "dropped": true
           },
           {
@@ -2795,7 +2795,7 @@ window.SITE_DATA = {
             "overall_pick": 101,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -40,
+            "value_diff": -39,
             "dropped": true
           },
           {
@@ -2807,7 +2807,7 @@ window.SITE_DATA = {
             "overall_pick": 120,
             "bid_amount": null,
             "points": 3.2,
-            "value_diff": 2,
+            "value_diff": 5,
             "dropped": false
           },
           {
@@ -2819,7 +2819,7 @@ window.SITE_DATA = {
             "overall_pick": 121,
             "bid_amount": null,
             "points": 6.9,
-            "value_diff": 20,
+            "value_diff": 21,
             "dropped": false
           },
           {
@@ -2836,15 +2836,15 @@ window.SITE_DATA = {
           },
           {
             "name": "Jason Myers",
-            "pos": "K",
-            "pro": "SEA",
+            "pos": "?",
+            "pro": "?",
             "round": 15,
             "pick_in_round": 1,
             "overall_pick": 141,
             "bid_amount": null,
-            "points": 7.5,
-            "value_diff": 46,
-            "dropped": false
+            "points": 0.0,
+            "value_diff": -9,
+            "dropped": true
           },
           {
             "name": "Patriots D/ST",
@@ -3766,8 +3766,8 @@ window.SITE_DATA = {
           "season": 2025
         },
         {
-          "grade": "C",
-          "league_rank": 7,
+          "grade": "D",
+          "league_rank": 9,
           "league_size": 10,
           "draft_type": "SNAKE",
           "mode": "actual",
@@ -3792,7 +3792,7 @@ window.SITE_DATA = {
             "overall_pick": 21,
             "bid_amount": null,
             "points": 2.2,
-            "value_diff": -101,
+            "value_diff": -98,
             "dropped": false
           },
           "picks": [
@@ -3829,7 +3829,7 @@ window.SITE_DATA = {
               "overall_pick": 21,
               "bid_amount": null,
               "points": 2.2,
-              "value_diff": -101,
+              "value_diff": -98,
               "dropped": false
             },
             {
@@ -3877,7 +3877,7 @@ window.SITE_DATA = {
               "overall_pick": 61,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -67,
+              "value_diff": -65,
               "dropped": true
             },
             {
@@ -3925,7 +3925,7 @@ window.SITE_DATA = {
               "overall_pick": 101,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -40,
+              "value_diff": -39,
               "dropped": true
             },
             {
@@ -3937,7 +3937,7 @@ window.SITE_DATA = {
               "overall_pick": 120,
               "bid_amount": null,
               "points": 3.2,
-              "value_diff": 2,
+              "value_diff": 5,
               "dropped": false
             },
             {
@@ -3949,7 +3949,7 @@ window.SITE_DATA = {
               "overall_pick": 121,
               "bid_amount": null,
               "points": 6.9,
-              "value_diff": 20,
+              "value_diff": 21,
               "dropped": false
             },
             {
@@ -3966,15 +3966,15 @@ window.SITE_DATA = {
             },
             {
               "name": "Jason Myers",
-              "pos": "K",
-              "pro": "SEA",
+              "pos": "?",
+              "pro": "?",
               "round": 15,
               "pick_in_round": 1,
               "overall_pick": 141,
               "bid_amount": null,
-              "points": 7.5,
-              "value_diff": 46,
-              "dropped": false
+              "points": 0.0,
+              "value_diff": -9,
+              "dropped": true
             },
             {
               "name": "Patriots D/ST",
@@ -4175,17 +4175,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4239993,
-          "name": "Tee Higgins",
+          "player_id": 4429205,
+          "name": "Jordan Addison",
           "slot": "WR",
           "pos": "WR",
-          "pro": "CIN",
-          "proj": 0.0,
+          "pro": "MIN",
+          "proj": 10.5,
           "actual": 0.0,
-          "season_ppg": 16.7,
-          "season_total": 183.7,
-          "games_played": 11,
-          "preseason_proj_total": 265.4,
+          "season_ppg": 4.9,
+          "season_total": 49.1,
+          "games_played": 10,
+          "preseason_proj_total": 167.3,
           "starter": true,
           "injury": "QUESTIONABLE"
         },
@@ -4205,19 +4205,19 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4429205,
-          "name": "Jordan Addison",
+          "player_id": 4362619,
+          "name": "Chris Rodriguez Jr.",
           "slot": "FLEX",
-          "pos": "WR",
-          "pro": "MIN",
-          "proj": 10.5,
+          "pos": "RB",
+          "pro": "JAX",
+          "proj": 12.6,
           "actual": 0.0,
-          "season_ppg": 4.9,
-          "season_total": 49.1,
-          "games_played": 10,
-          "preseason_proj_total": 167.3,
+          "season_ppg": 1.8,
+          "season_total": 3.6,
+          "games_played": 2,
+          "preseason_proj_total": 33.9,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": -16004,
@@ -4280,6 +4280,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 4239993,
+          "name": "Tee Higgins",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "CIN",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 16.7,
+          "season_total": 183.7,
+          "games_played": 11,
+          "preseason_proj_total": 265.4,
+          "starter": false,
+          "injury": "QUESTIONABLE"
+        },
+        {
           "player_id": 4427366,
           "name": "Breece Hall",
           "slot": "BE",
@@ -4325,21 +4340,6 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4371733,
-          "name": "Kenny Gainwell",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "TB",
-          "proj": 0.0,
-          "actual": 0.0,
-          "season_ppg": 5.9,
-          "season_total": 23.5,
-          "games_played": 4,
-          "preseason_proj_total": 193.2,
-          "starter": false,
-          "injury": "INJURY_RESERVE"
-        },
-        {
           "player_id": 15864,
           "name": "Geno Smith",
           "slot": "BE",
@@ -4356,8 +4356,8 @@ window.SITE_DATA = {
         }
       ],
       "draft": {
-        "grade": "C",
-        "league_rank": 8,
+        "grade": "B",
+        "league_rank": 6,
         "league_size": 10,
         "draft_type": "SNAKE",
         "mode": "actual",
@@ -4382,7 +4382,7 @@ window.SITE_DATA = {
           "overall_pick": 16,
           "bid_amount": null,
           "points": 6.6,
-          "value_diff": -86,
+          "value_diff": -85,
           "dropped": false
         },
         "picks": [
@@ -4407,7 +4407,7 @@ window.SITE_DATA = {
             "overall_pick": 16,
             "bid_amount": null,
             "points": 6.6,
-            "value_diff": -86,
+            "value_diff": -85,
             "dropped": false
           },
           {
@@ -4467,7 +4467,7 @@ window.SITE_DATA = {
             "overall_pick": 65,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -64,
+            "value_diff": -62,
             "dropped": true
           },
           {
@@ -4491,7 +4491,7 @@ window.SITE_DATA = {
             "overall_pick": 85,
             "bid_amount": null,
             "points": 4.9,
-            "value_diff": -26,
+            "value_diff": -23,
             "dropped": false
           },
           {
@@ -4503,7 +4503,7 @@ window.SITE_DATA = {
             "overall_pick": 96,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -43,
+            "value_diff": -42,
             "dropped": true
           },
           {
@@ -4551,7 +4551,7 @@ window.SITE_DATA = {
             "overall_pick": 136,
             "bid_amount": null,
             "points": 5.6,
-            "value_diff": 27,
+            "value_diff": 30,
             "dropped": false
           },
           {
@@ -5486,8 +5486,8 @@ window.SITE_DATA = {
           "season": 2025
         },
         {
-          "grade": "C",
-          "league_rank": 8,
+          "grade": "B",
+          "league_rank": 6,
           "league_size": 10,
           "draft_type": "SNAKE",
           "mode": "actual",
@@ -5512,7 +5512,7 @@ window.SITE_DATA = {
             "overall_pick": 16,
             "bid_amount": null,
             "points": 6.6,
-            "value_diff": -86,
+            "value_diff": -85,
             "dropped": false
           },
           "picks": [
@@ -5537,7 +5537,7 @@ window.SITE_DATA = {
               "overall_pick": 16,
               "bid_amount": null,
               "points": 6.6,
-              "value_diff": -86,
+              "value_diff": -85,
               "dropped": false
             },
             {
@@ -5597,7 +5597,7 @@ window.SITE_DATA = {
               "overall_pick": 65,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -64,
+              "value_diff": -62,
               "dropped": true
             },
             {
@@ -5621,7 +5621,7 @@ window.SITE_DATA = {
               "overall_pick": 85,
               "bid_amount": null,
               "points": 4.9,
-              "value_diff": -26,
+              "value_diff": -23,
               "dropped": false
             },
             {
@@ -5633,7 +5633,7 @@ window.SITE_DATA = {
               "overall_pick": 96,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -43,
+              "value_diff": -42,
               "dropped": true
             },
             {
@@ -5681,7 +5681,7 @@ window.SITE_DATA = {
               "overall_pick": 136,
               "bid_amount": null,
               "points": 5.6,
-              "value_diff": 27,
+              "value_diff": 30,
               "dropped": false
             },
             {
@@ -5865,19 +5865,19 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4882093,
-          "name": "Bhayshul Tuten",
+          "player_id": 4373626,
+          "name": "Tyler Allgeier",
           "slot": "RB",
           "pos": "RB",
-          "pro": "JAX",
-          "proj": 0.0,
+          "pro": "ARI",
+          "proj": 12.6,
           "actual": 0.0,
-          "season_ppg": 14.2,
-          "season_total": 155.8,
-          "games_played": 11,
-          "preseason_proj_total": 4.7,
+          "season_ppg": 9.3,
+          "season_total": 93.2,
+          "games_played": 10,
+          "preseason_proj_total": 104.8,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4685472,
@@ -5901,7 +5901,7 @@ window.SITE_DATA = {
           "pos": "WR",
           "pro": "KC",
           "proj": 10.3,
-          "actual": 0.0,
+          "actual": 9.2,
           "season_ppg": 8.6,
           "season_total": 94.6,
           "games_played": 11,
@@ -5985,28 +5985,13 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4373626,
-          "name": "Tyler Allgeier",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "ARI",
-          "proj": 12.6,
-          "actual": 0.0,
-          "season_ppg": 9.3,
-          "season_total": 93.2,
-          "games_played": 10,
-          "preseason_proj_total": 104.8,
-          "starter": false,
-          "injury": null
-        },
-        {
           "player_id": 15847,
           "name": "Travis Kelce",
           "slot": "BE",
           "pos": "TE",
           "pro": "KC",
           "proj": 11.1,
-          "actual": 0.0,
+          "actual": 6.4,
           "season_ppg": 12.8,
           "season_total": 140.8,
           "games_played": 11,
@@ -6015,12 +6000,27 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 3068267,
+          "name": "Austin Ekeler",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "WSH",
+          "proj": 9.4,
+          "actual": 0.0,
+          "season_ppg": 5.9,
+          "season_total": 5.9,
+          "games_played": 1,
+          "preseason_proj_total": 207.8,
+          "starter": false,
+          "injury": "QUESTIONABLE"
+        },
+        {
           "player_id": 4366031,
           "name": "Tank Dell",
           "slot": "BE",
           "pos": "WR",
           "pro": "HOU",
-          "proj": 7.5,
+          "proj": 8.6,
           "actual": 0.0,
           "season_ppg": 4.3,
           "season_total": 47.2,
@@ -6045,19 +6045,19 @@ window.SITE_DATA = {
           "injury": "INJURY_RESERVE"
         },
         {
-          "player_id": 4241985,
-          "name": "J.K. Dobbins",
+          "player_id": 4882093,
+          "name": "Bhayshul Tuten",
           "slot": "BE",
           "pos": "RB",
-          "pro": "FA",
+          "pro": "JAX",
           "proj": 0.0,
           "actual": 0.0,
-          "season_ppg": 5.7,
-          "season_total": 62.5,
+          "season_ppg": 14.2,
+          "season_total": 155.8,
           "games_played": 11,
-          "preseason_proj_total": 171.4,
+          "preseason_proj_total": 4.7,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4428850,
@@ -6091,8 +6091,8 @@ window.SITE_DATA = {
         }
       ],
       "draft": {
-        "grade": "B",
-        "league_rank": 6,
+        "grade": "C",
+        "league_rank": 7,
         "league_size": 10,
         "draft_type": "SNAKE",
         "mode": "actual",
@@ -6117,7 +6117,7 @@ window.SITE_DATA = {
           "overall_pick": 19,
           "bid_amount": null,
           "points": 4.5,
-          "value_diff": -94,
+          "value_diff": -91,
           "dropped": false
         },
         "picks": [
@@ -6142,7 +6142,7 @@ window.SITE_DATA = {
             "overall_pick": 19,
             "bid_amount": null,
             "points": 4.5,
-            "value_diff": -94,
+            "value_diff": -91,
             "dropped": false
           },
           {
@@ -6178,7 +6178,7 @@ window.SITE_DATA = {
             "overall_pick": 42,
             "bid_amount": null,
             "points": 7.1,
-            "value_diff": -56,
+            "value_diff": -55,
             "dropped": false
           },
           {
@@ -6190,7 +6190,7 @@ window.SITE_DATA = {
             "overall_pick": 59,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -68,
+            "value_diff": -66,
             "dropped": true
           },
           {
@@ -6214,7 +6214,7 @@ window.SITE_DATA = {
             "overall_pick": 79,
             "bid_amount": null,
             "points": 1.0,
-            "value_diff": -44,
+            "value_diff": -42,
             "dropped": false
           },
           {
@@ -6238,20 +6238,20 @@ window.SITE_DATA = {
             "overall_pick": 99,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -41,
+            "value_diff": -40,
             "dropped": true
           },
           {
             "name": "J.K. Dobbins",
-            "pos": "RB",
-            "pro": "FA",
+            "pos": "?",
+            "pro": "?",
             "round": 11,
             "pick_in_round": 2,
             "overall_pick": 102,
             "bid_amount": null,
-            "points": 5.7,
-            "value_diff": -4,
-            "dropped": false
+            "points": 0.0,
+            "value_diff": -39,
+            "dropped": true
           },
           {
             "name": "Travis Kelce",
@@ -6274,7 +6274,7 @@ window.SITE_DATA = {
             "overall_pick": 122,
             "bid_amount": null,
             "points": 4.3,
-            "value_diff": 6,
+            "value_diff": 9,
             "dropped": false
           },
           {
@@ -7221,8 +7221,8 @@ window.SITE_DATA = {
           "season": 2025
         },
         {
-          "grade": "B",
-          "league_rank": 6,
+          "grade": "C",
+          "league_rank": 7,
           "league_size": 10,
           "draft_type": "SNAKE",
           "mode": "actual",
@@ -7247,7 +7247,7 @@ window.SITE_DATA = {
             "overall_pick": 19,
             "bid_amount": null,
             "points": 4.5,
-            "value_diff": -94,
+            "value_diff": -91,
             "dropped": false
           },
           "picks": [
@@ -7272,7 +7272,7 @@ window.SITE_DATA = {
               "overall_pick": 19,
               "bid_amount": null,
               "points": 4.5,
-              "value_diff": -94,
+              "value_diff": -91,
               "dropped": false
             },
             {
@@ -7308,7 +7308,7 @@ window.SITE_DATA = {
               "overall_pick": 42,
               "bid_amount": null,
               "points": 7.1,
-              "value_diff": -56,
+              "value_diff": -55,
               "dropped": false
             },
             {
@@ -7320,7 +7320,7 @@ window.SITE_DATA = {
               "overall_pick": 59,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -68,
+              "value_diff": -66,
               "dropped": true
             },
             {
@@ -7344,7 +7344,7 @@ window.SITE_DATA = {
               "overall_pick": 79,
               "bid_amount": null,
               "points": 1.0,
-              "value_diff": -44,
+              "value_diff": -42,
               "dropped": false
             },
             {
@@ -7368,20 +7368,20 @@ window.SITE_DATA = {
               "overall_pick": 99,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -41,
+              "value_diff": -40,
               "dropped": true
             },
             {
               "name": "J.K. Dobbins",
-              "pos": "RB",
-              "pro": "FA",
+              "pos": "?",
+              "pro": "?",
               "round": 11,
               "pick_in_round": 2,
               "overall_pick": 102,
               "bid_amount": null,
-              "points": 5.7,
-              "value_diff": -4,
-              "dropped": false
+              "points": 0.0,
+              "value_diff": -39,
+              "dropped": true
             },
             {
               "name": "Travis Kelce",
@@ -7404,7 +7404,7 @@ window.SITE_DATA = {
               "overall_pick": 122,
               "bid_amount": null,
               "points": 4.3,
-              "value_diff": 6,
+              "value_diff": 9,
               "dropped": false
             },
             {
@@ -7591,7 +7591,7 @@ window.SITE_DATA = {
           "pos": "RB",
           "pro": "LAR",
           "proj": 15.3,
-          "actual": 0.0,
+          "actual": 13.0,
           "season_ppg": 13.1,
           "season_total": 144.0,
           "games_played": 11,
@@ -7741,7 +7741,7 @@ window.SITE_DATA = {
           "pos": "RB",
           "pro": "KC",
           "proj": 7.0,
-          "actual": 0.0,
+          "actual": 6.0,
           "season_ppg": 26.3,
           "season_total": 79.0,
           "games_played": 3,
@@ -7771,7 +7771,7 @@ window.SITE_DATA = {
           "pos": "WR",
           "pro": "LAR",
           "proj": 3.3,
-          "actual": 0.0,
+          "actual": 2.1,
           "season_ppg": 2.0,
           "season_total": 4.1,
           "games_played": 2,
@@ -7826,8 +7826,8 @@ window.SITE_DATA = {
         }
       ],
       "draft": {
-        "grade": "D",
-        "league_rank": 9,
+        "grade": "C",
+        "league_rank": 8,
         "league_size": 10,
         "draft_type": "SNAKE",
         "mode": "actual",
@@ -7852,7 +7852,7 @@ window.SITE_DATA = {
           "overall_pick": 44,
           "bid_amount": null,
           "points": 0.0,
-          "value_diff": -81,
+          "value_diff": -79,
           "dropped": true
         },
         "picks": [
@@ -7901,7 +7901,7 @@ window.SITE_DATA = {
             "overall_pick": 37,
             "bid_amount": null,
             "points": 5.2,
-            "value_diff": -73,
+            "value_diff": -70,
             "dropped": false
           },
           {
@@ -7913,7 +7913,7 @@ window.SITE_DATA = {
             "overall_pick": 44,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -81,
+            "value_diff": -79,
             "dropped": true
           },
           {
@@ -7937,7 +7937,7 @@ window.SITE_DATA = {
             "overall_pick": 64,
             "bid_amount": null,
             "points": 3.1,
-            "value_diff": -55,
+            "value_diff": -52,
             "dropped": false
           },
           {
@@ -7949,7 +7949,7 @@ window.SITE_DATA = {
             "overall_pick": 77,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -55,
+            "value_diff": -53,
             "dropped": true
           },
           {
@@ -7961,7 +7961,7 @@ window.SITE_DATA = {
             "overall_pick": 84,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -50,
+            "value_diff": -48,
             "dropped": true
           },
           {
@@ -7973,7 +7973,7 @@ window.SITE_DATA = {
             "overall_pick": 97,
             "bid_amount": null,
             "points": 4.6,
-            "value_diff": -15,
+            "value_diff": -12,
             "dropped": false
           },
           {
@@ -7997,7 +7997,7 @@ window.SITE_DATA = {
             "overall_pick": 117,
             "bid_amount": null,
             "points": 5.7,
-            "value_diff": 10,
+            "value_diff": 13,
             "dropped": false
           },
           {
@@ -8956,8 +8956,8 @@ window.SITE_DATA = {
           "season": 2025
         },
         {
-          "grade": "D",
-          "league_rank": 9,
+          "grade": "C",
+          "league_rank": 8,
           "league_size": 10,
           "draft_type": "SNAKE",
           "mode": "actual",
@@ -8982,7 +8982,7 @@ window.SITE_DATA = {
             "overall_pick": 44,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -81,
+            "value_diff": -79,
             "dropped": true
           },
           "picks": [
@@ -9031,7 +9031,7 @@ window.SITE_DATA = {
               "overall_pick": 37,
               "bid_amount": null,
               "points": 5.2,
-              "value_diff": -73,
+              "value_diff": -70,
               "dropped": false
             },
             {
@@ -9043,7 +9043,7 @@ window.SITE_DATA = {
               "overall_pick": 44,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -81,
+              "value_diff": -79,
               "dropped": true
             },
             {
@@ -9067,7 +9067,7 @@ window.SITE_DATA = {
               "overall_pick": 64,
               "bid_amount": null,
               "points": 3.1,
-              "value_diff": -55,
+              "value_diff": -52,
               "dropped": false
             },
             {
@@ -9079,7 +9079,7 @@ window.SITE_DATA = {
               "overall_pick": 77,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -55,
+              "value_diff": -53,
               "dropped": true
             },
             {
@@ -9091,7 +9091,7 @@ window.SITE_DATA = {
               "overall_pick": 84,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -50,
+              "value_diff": -48,
               "dropped": true
             },
             {
@@ -9103,7 +9103,7 @@ window.SITE_DATA = {
               "overall_pick": 97,
               "bid_amount": null,
               "points": 4.6,
-              "value_diff": -15,
+              "value_diff": -12,
               "dropped": false
             },
             {
@@ -9127,7 +9127,7 @@ window.SITE_DATA = {
               "overall_pick": 117,
               "bid_amount": null,
               "points": 5.7,
-              "value_diff": 10,
+              "value_diff": 13,
               "dropped": false
             },
             {
@@ -9332,7 +9332,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 269.9,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4259545,
@@ -9446,13 +9446,13 @@ window.SITE_DATA = {
           "pos": "QB",
           "pro": "LAR",
           "proj": 12.0,
-          "actual": 0.0,
+          "actual": 10.2,
           "season_ppg": 15.1,
           "season_total": 166.3,
           "games_played": 11,
           "preseason_proj_total": 274.1,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4685512,
@@ -9467,7 +9467,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 172.8,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4360248,
@@ -9587,7 +9587,7 @@ window.SITE_DATA = {
           "overall_pick": 52,
           "bid_amount": null,
           "points": 4.3,
-          "value_diff": -63,
+          "value_diff": -60,
           "dropped": false
         },
         "picks": [
@@ -9660,7 +9660,7 @@ window.SITE_DATA = {
             "overall_pick": 52,
             "bid_amount": null,
             "points": 4.3,
-            "value_diff": -63,
+            "value_diff": -60,
             "dropped": false
           },
           {
@@ -9696,7 +9696,7 @@ window.SITE_DATA = {
             "overall_pick": 89,
             "bid_amount": null,
             "points": 7.0,
-            "value_diff": -10,
+            "value_diff": -9,
             "dropped": false
           },
           {
@@ -9708,7 +9708,7 @@ window.SITE_DATA = {
             "overall_pick": 92,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -45,
+            "value_diff": -43,
             "dropped": true
           },
           {
@@ -9768,7 +9768,7 @@ window.SITE_DATA = {
             "overall_pick": 149,
             "bid_amount": null,
             "points": 2.9,
-            "value_diff": 28,
+            "value_diff": 31,
             "dropped": false
           },
           {
@@ -10717,7 +10717,7 @@ window.SITE_DATA = {
             "overall_pick": 52,
             "bid_amount": null,
             "points": 4.3,
-            "value_diff": -63,
+            "value_diff": -60,
             "dropped": false
           },
           "picks": [
@@ -10790,7 +10790,7 @@ window.SITE_DATA = {
               "overall_pick": 52,
               "bid_amount": null,
               "points": 4.3,
-              "value_diff": -63,
+              "value_diff": -60,
               "dropped": false
             },
             {
@@ -10826,7 +10826,7 @@ window.SITE_DATA = {
               "overall_pick": 89,
               "bid_amount": null,
               "points": 7.0,
-              "value_diff": -10,
+              "value_diff": -9,
               "dropped": false
             },
             {
@@ -10838,7 +10838,7 @@ window.SITE_DATA = {
               "overall_pick": 92,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -45,
+              "value_diff": -43,
               "dropped": true
             },
             {
@@ -10898,7 +10898,7 @@ window.SITE_DATA = {
               "overall_pick": 149,
               "bid_amount": null,
               "points": 2.9,
-              "value_diff": 28,
+              "value_diff": 31,
               "dropped": false
             },
             {
@@ -11366,7 +11366,7 @@ window.SITE_DATA = {
           "pos": "QB",
           "pro": "KC",
           "proj": 14.6,
-          "actual": 0.0,
+          "actual": 13.2,
           "season_ppg": 19.1,
           "season_total": 209.6,
           "games_played": 11,
@@ -11450,17 +11450,17 @@ window.SITE_DATA = {
           "injury": "QUESTIONABLE"
         },
         {
-          "player_id": 4575131,
-          "name": "Jacory Croskey-Merritt",
+          "player_id": 4879194,
+          "name": "Josh Cameron",
           "slot": "FLEX",
-          "pos": "RB",
-          "pro": "WSH",
-          "proj": 12.6,
+          "pos": "WR",
+          "pro": "JAX",
+          "proj": 10.7,
           "actual": 0.0,
-          "season_ppg": 6.9,
-          "season_total": 76.3,
-          "games_played": 11,
-          "preseason_proj_total": 163.8,
+          "season_ppg": 10.8,
+          "season_total": 10.8,
+          "games_played": 1,
+          "preseason_proj_total": 8.7,
           "starter": true,
           "injury": null
         },
@@ -11510,32 +11510,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4696981,
-          "name": "Cam Skattebo",
+          "player_id": 4575131,
+          "name": "Jacory Croskey-Merritt",
           "slot": "BE",
           "pos": "RB",
-          "pro": "NYG",
-          "proj": 11.3,
+          "pro": "WSH",
+          "proj": 12.6,
           "actual": 0.0,
-          "season_ppg": 10.1,
-          "season_total": 110.7,
+          "season_ppg": 6.9,
+          "season_total": 76.3,
           "games_played": 11,
-          "preseason_proj_total": 139.3,
-          "starter": false,
-          "injury": "QUESTIONABLE"
-        },
-        {
-          "player_id": 4879194,
-          "name": "Josh Cameron",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "JAX",
-          "proj": 10.8,
-          "actual": 0.0,
-          "season_ppg": 10.8,
-          "season_total": 10.8,
-          "games_played": 1,
-          "preseason_proj_total": 8.7,
+          "preseason_proj_total": 163.8,
           "starter": false,
           "injury": null
         },
@@ -11600,6 +11585,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 4696981,
+          "name": "Cam Skattebo",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "NYG",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 10.1,
+          "season_total": 110.7,
+          "games_played": 11,
+          "preseason_proj_total": 139.3,
+          "starter": false,
+          "injury": "QUESTIONABLE"
+        },
+        {
           "player_id": 5081432,
           "name": "Antonio Williams",
           "slot": "IR",
@@ -11642,7 +11642,7 @@ window.SITE_DATA = {
           "overall_pick": 58,
           "bid_amount": null,
           "points": 0.0,
-          "value_diff": -68,
+          "value_diff": -66,
           "dropped": true
         },
         "picks": [
@@ -11715,7 +11715,7 @@ window.SITE_DATA = {
             "overall_pick": 58,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -68,
+            "value_diff": -66,
             "dropped": true
           },
           {
@@ -11751,7 +11751,7 @@ window.SITE_DATA = {
             "overall_pick": 83,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -50,
+            "value_diff": -48,
             "dropped": true
           },
           {
@@ -11787,7 +11787,7 @@ window.SITE_DATA = {
             "overall_pick": 118,
             "bid_amount": null,
             "points": 6.9,
-            "value_diff": 18,
+            "value_diff": 19,
             "dropped": false
           },
           {
@@ -12772,7 +12772,7 @@ window.SITE_DATA = {
             "overall_pick": 58,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -68,
+            "value_diff": -66,
             "dropped": true
           },
           "picks": [
@@ -12845,7 +12845,7 @@ window.SITE_DATA = {
               "overall_pick": 58,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -68,
+              "value_diff": -66,
               "dropped": true
             },
             {
@@ -12881,7 +12881,7 @@ window.SITE_DATA = {
               "overall_pick": 83,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -50,
+              "value_diff": -48,
               "dropped": true
             },
             {
@@ -12917,7 +12917,7 @@ window.SITE_DATA = {
               "overall_pick": 118,
               "bid_amount": null,
               "points": 6.9,
-              "value_diff": 18,
+              "value_diff": 19,
               "dropped": false
             },
             {
@@ -13377,7 +13377,7 @@ window.SITE_DATA = {
           "overall_pick": 11,
           "bid_amount": null,
           "points": 0.0,
-          "value_diff": -113,
+          "value_diff": -111,
           "dropped": true
         },
         "picks": [
@@ -13402,7 +13402,7 @@ window.SITE_DATA = {
             "overall_pick": 11,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -113,
+            "value_diff": -111,
             "dropped": true
           },
           {
@@ -13414,7 +13414,7 @@ window.SITE_DATA = {
             "overall_pick": 30,
             "bid_amount": null,
             "points": 4.0,
-            "value_diff": -87,
+            "value_diff": -84,
             "dropped": false
           },
           {
@@ -13486,7 +13486,7 @@ window.SITE_DATA = {
             "overall_pick": 90,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -46,
+            "value_diff": -44,
             "dropped": true
           },
           {
@@ -13534,7 +13534,7 @@ window.SITE_DATA = {
             "overall_pick": 130,
             "bid_amount": null,
             "points": 4.5,
-            "value_diff": 16,
+            "value_diff": 19,
             "dropped": false
           },
           {
@@ -14507,7 +14507,7 @@ window.SITE_DATA = {
             "overall_pick": 11,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -113,
+            "value_diff": -111,
             "dropped": true
           },
           "picks": [
@@ -14532,7 +14532,7 @@ window.SITE_DATA = {
               "overall_pick": 11,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -113,
+              "value_diff": -111,
               "dropped": true
             },
             {
@@ -14544,7 +14544,7 @@ window.SITE_DATA = {
               "overall_pick": 30,
               "bid_amount": null,
               "points": 4.0,
-              "value_diff": -87,
+              "value_diff": -84,
               "dropped": false
             },
             {
@@ -14616,7 +14616,7 @@ window.SITE_DATA = {
               "overall_pick": 90,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -46,
+              "value_diff": -44,
               "dropped": true
             },
             {
@@ -14664,7 +14664,7 @@ window.SITE_DATA = {
               "overall_pick": 130,
               "bid_amount": null,
               "points": 4.5,
-              "value_diff": 16,
+              "value_diff": 19,
               "dropped": false
             },
             {
@@ -15291,7 +15291,7 @@ window.SITE_DATA = {
           "pos": "D/ST",
           "pro": "KC",
           "proj": 4.8,
-          "actual": 0.0,
+          "actual": 8.0,
           "season_ppg": 11.0,
           "season_total": 33.0,
           "games_played": 3,
@@ -15417,7 +15417,7 @@ window.SITE_DATA = {
           "overall_pick": 74,
           "bid_amount": null,
           "points": 0.0,
-          "value_diff": -57,
+          "value_diff": -55,
           "dropped": true
         },
         "picks": [
@@ -15490,7 +15490,7 @@ window.SITE_DATA = {
             "overall_pick": 54,
             "bid_amount": null,
             "points": 6.6,
-            "value_diff": -49,
+            "value_diff": -48,
             "dropped": false
           },
           {
@@ -15514,7 +15514,7 @@ window.SITE_DATA = {
             "overall_pick": 74,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -57,
+            "value_diff": -55,
             "dropped": true
           },
           {
@@ -15531,15 +15531,15 @@ window.SITE_DATA = {
           },
           {
             "name": "Kenny Gainwell",
-            "pos": "RB",
-            "pro": "TB",
+            "pos": "?",
+            "pro": "?",
             "round": 10,
             "pick_in_round": 4,
             "overall_pick": 94,
             "bid_amount": null,
-            "points": 5.9,
-            "value_diff": -11,
-            "dropped": false
+            "points": 0.0,
+            "value_diff": -42,
+            "dropped": true
           },
           {
             "name": "Quentin Johnston",
@@ -15610,7 +15610,7 @@ window.SITE_DATA = {
             "overall_pick": 154,
             "bid_amount": null,
             "points": 3.0,
-            "value_diff": 34,
+            "value_diff": 37,
             "dropped": false
           }
         ]
@@ -16547,7 +16547,7 @@ window.SITE_DATA = {
             "overall_pick": 74,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -57,
+            "value_diff": -55,
             "dropped": true
           },
           "picks": [
@@ -16620,7 +16620,7 @@ window.SITE_DATA = {
               "overall_pick": 54,
               "bid_amount": null,
               "points": 6.6,
-              "value_diff": -49,
+              "value_diff": -48,
               "dropped": false
             },
             {
@@ -16644,7 +16644,7 @@ window.SITE_DATA = {
               "overall_pick": 74,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -57,
+              "value_diff": -55,
               "dropped": true
             },
             {
@@ -16661,15 +16661,15 @@ window.SITE_DATA = {
             },
             {
               "name": "Kenny Gainwell",
-              "pos": "RB",
-              "pro": "TB",
+              "pos": "?",
+              "pro": "?",
               "round": 10,
               "pick_in_round": 4,
               "overall_pick": 94,
               "bid_amount": null,
-              "points": 5.9,
-              "value_diff": -11,
-              "dropped": false
+              "points": 0.0,
+              "value_diff": -42,
+              "dropped": true
             },
             {
               "name": "Quentin Johnston",
@@ -16740,7 +16740,7 @@ window.SITE_DATA = {
               "overall_pick": 154,
               "bid_amount": null,
               "points": 3.0,
-              "value_diff": 34,
+              "value_diff": 37,
               "dropped": false
             }
           ],
@@ -16867,7 +16867,7 @@ window.SITE_DATA = {
           "pos": "RB",
           "pro": "LAR",
           "proj": 16.0,
-          "actual": 0.0,
+          "actual": 2.5,
           "season_ppg": 16.4,
           "season_total": 180.8,
           "games_played": 11,
@@ -16888,7 +16888,7 @@ window.SITE_DATA = {
           "games_played": 8,
           "preseason_proj_total": 84.3,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4430878,
@@ -16941,7 +16941,7 @@ window.SITE_DATA = {
           "slot": "FLEX",
           "pos": "WR",
           "pro": "JAX",
-          "proj": 13.2,
+          "proj": 13.1,
           "actual": 0.0,
           "season_ppg": 10.0,
           "season_total": 89.6,
@@ -17023,7 +17023,7 @@ window.SITE_DATA = {
           "games_played": 11,
           "preseason_proj_total": 240.5,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4038815,
@@ -17053,7 +17053,7 @@ window.SITE_DATA = {
           "games_played": 6,
           "preseason_proj_total": 133.9,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4890973,
@@ -17128,7 +17128,7 @@ window.SITE_DATA = {
           "overall_pick": 66,
           "bid_amount": null,
           "points": 0.0,
-          "value_diff": -64,
+          "value_diff": -62,
           "dropped": true
         },
         "picks": [
@@ -17213,7 +17213,7 @@ window.SITE_DATA = {
             "overall_pick": 66,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -64,
+            "value_diff": -62,
             "dropped": true
           },
           {
@@ -17249,7 +17249,7 @@ window.SITE_DATA = {
             "overall_pick": 95,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -43,
+            "value_diff": -42,
             "dropped": true
           },
           {
@@ -17261,7 +17261,7 @@ window.SITE_DATA = {
             "overall_pick": 106,
             "bid_amount": null,
             "points": 7.3,
-            "value_diff": 10,
+            "value_diff": 11,
             "dropped": false
           },
           {
@@ -17297,7 +17297,7 @@ window.SITE_DATA = {
             "overall_pick": 135,
             "bid_amount": null,
             "points": 7.2,
-            "value_diff": 38,
+            "value_diff": 39,
             "dropped": false
           },
           {
@@ -18032,7 +18032,7 @@ window.SITE_DATA = {
             "overall_pick": 66,
             "bid_amount": null,
             "points": 0.0,
-            "value_diff": -64,
+            "value_diff": -62,
             "dropped": true
           },
           "picks": [
@@ -18117,7 +18117,7 @@ window.SITE_DATA = {
               "overall_pick": 66,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -64,
+              "value_diff": -62,
               "dropped": true
             },
             {
@@ -18153,7 +18153,7 @@ window.SITE_DATA = {
               "overall_pick": 95,
               "bid_amount": null,
               "points": 0.0,
-              "value_diff": -43,
+              "value_diff": -42,
               "dropped": true
             },
             {
@@ -18165,7 +18165,7 @@ window.SITE_DATA = {
               "overall_pick": 106,
               "bid_amount": null,
               "points": 7.3,
-              "value_diff": 10,
+              "value_diff": 11,
               "dropped": false
             },
             {
@@ -18201,7 +18201,7 @@ window.SITE_DATA = {
               "overall_pick": 135,
               "bid_amount": null,
               "points": 7.2,
-              "value_diff": 38,
+              "value_diff": 39,
               "dropped": false
             },
             {
