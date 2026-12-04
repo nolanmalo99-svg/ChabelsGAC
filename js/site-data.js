@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-04T10:05:59+00:00",
+  "generated_at": "2026-12-04T11:24:42+00:00",
   "current_week": 13,
   "standings": [
     {
