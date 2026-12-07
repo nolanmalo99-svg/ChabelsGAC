@@ -2478,7 +2478,7 @@ window.MATCHUPS_DATA = {
               "pro": "LAR",
               "proj": 16.0,
               "actual": 2.5,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Rome Odunze",
@@ -2505,7 +2505,7 @@ window.MATCHUPS_DATA = {
               "pro": "MIA",
               "proj": 13.5,
               "actual": 5.6,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Cameron Dicker",
@@ -2545,7 +2545,26 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 49.0,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Kyren Williams",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "LAR",
+              "proj": 16.0,
+              "actual": 2.5,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Ollie Gordon II",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "MIA",
+              "proj": 13.5,
+              "actual": 5.6,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": true,
         "playoff": false,
@@ -2665,8 +2684,8 @@ window.MATCHUPS_DATA = {
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
           "record": "5-7",
-          "actual": 104.6,
-          "projected": 131.8,
+          "actual": 105.6,
+          "projected": 132.8,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -2746,7 +2765,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "BUF",
               "proj": 7.4,
-              "actual": 4.0,
+              "actual": 5.0,
               "injury": null
             }
           ],
@@ -2755,10 +2774,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 3.7,
+        "margin": 4.7,
         "winner": "Jordan Schommer",
         "phase": "recap",
-        "blurb": "Final: Jordan Schommer 104.6 - Isaac Douglas 100.9. Jordan Schommer won by 3.7. Top scorers for Jordan Schommer: Tetairoa McMillan (22.4), Tyler Allgeier (21.8)."
+        "blurb": "Final: Jordan Schommer 105.6 - Isaac Douglas 100.9. Jordan Schommer won by 4.7. Top scorers for Jordan Schommer: Tetairoa McMillan (22.4), Tyler Allgeier (21.8)."
       },
       {
         "home": {
@@ -3021,8 +3040,8 @@ window.MATCHUPS_DATA = {
         "away_form": {
           "record_last_n": "3-0",
           "games_considered": 3,
-          "season_avg": 110.1,
-          "recent_avg": 114.0,
+          "season_avg": 110.2,
+          "recent_avg": 114.3,
           "streak": 3,
           "streak_type": "W",
           "trend": "up"
