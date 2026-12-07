@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-07T03:48:21+00:00",
+  "generated_at": "2026-12-07T06:09:59+00:00",
   "current_week": 13,
   "standings": [
     {
@@ -11501,7 +11501,7 @@ window.SITE_DATA = {
           "pos": "RB",
           "pro": "HOU",
           "proj": 7.0,
-          "actual": 7.8,
+          "actual": 7.9,
           "season_ppg": 7.2,
           "season_total": 57.4,
           "games_played": 8,
@@ -11516,7 +11516,7 @@ window.SITE_DATA = {
           "pos": "D/ST",
           "pro": "HOU",
           "proj": 5.7,
-          "actual": 3.0,
+          "actual": 4.0,
           "season_ppg": 5.6,
           "season_total": 62.0,
           "games_played": 11,
@@ -15126,7 +15126,7 @@ window.SITE_DATA = {
           "pos": "RB",
           "pro": "PIT",
           "proj": 13.9,
-          "actual": 10.5,
+          "actual": 11.7,
           "season_ppg": 14.6,
           "season_total": 160.4,
           "games_played": 11,
@@ -16993,7 +16993,7 @@ window.SITE_DATA = {
           "games_played": 10,
           "preseason_proj_total": 84.0,
           "starter": false,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4361411,

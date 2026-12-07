@@ -2264,7 +2264,7 @@ window.MATCHUPS_DATA = {
           "owner": "logan rezac",
           "record": "5-7",
           "actual": 113.5,
-          "projected": 121.8,
+          "projected": 122.0,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -2365,8 +2365,8 @@ window.MATCHUPS_DATA = {
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
           "record": "5-7",
-          "actual": 80.0,
-          "projected": 99.7,
+          "actual": 81.2,
+          "projected": 99.1,
           "starters": [
             {
               "name": "Chase Brown",
@@ -2401,7 +2401,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "PIT",
               "proj": 13.9,
-              "actual": 10.5,
+              "actual": 11.7,
               "injury": null
             },
             {
@@ -2549,10 +2549,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": false,
-        "margin": 13.1,
+        "margin": 11.9,
         "winner": "Evan Wieker",
         "phase": "recap",
-        "blurb": "Final: Evan Wieker 93.1 - Peter Lundquist 80.0. Evan Wieker won by 13.1. Top scorers for Evan Wieker: Rome Odunze (29.9), Jakobi Meyers (17.3)."
+        "blurb": "Final: Evan Wieker 93.1 - Peter Lundquist 81.2. Evan Wieker won by 11.9. Top scorers for Evan Wieker: Rome Odunze (29.9), Jakobi Meyers (17.3)."
       },
       {
         "home": {
@@ -2872,7 +2872,7 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Biewen",
           "record": "6-6",
           "actual": 89.1,
-          "projected": 90.2,
+          "projected": 89.1,
           "starters": [
             {
               "name": "Nico Collins",
@@ -3012,8 +3012,8 @@ window.MATCHUPS_DATA = {
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
-          "season_avg": 113.3,
-          "recent_avg": 110.7,
+          "season_avg": 113.4,
+          "recent_avg": 111.1,
           "streak": 1,
           "streak_type": "L",
           "trend": "steady"
