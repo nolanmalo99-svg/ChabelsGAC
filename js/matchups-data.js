@@ -2508,7 +2508,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 56.5,
+          "bench_proj": 49.6,
           "injuries": [
             {
               "name": "Tee Higgins",
@@ -2612,7 +2612,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 44.4,
+          "bench_proj": 54.3,
           "injuries": [
             {
               "name": "Caleb Williams",
@@ -3274,7 +3274,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 62.3,
+          "bench_proj": 64.1,
           "injuries": []
         },
         "played": false,
@@ -3403,7 +3403,7 @@ window.MATCHUPS_DATA = {
           "owner": "Austin Carter",
           "record": "10-3",
           "actual": 0.0,
-          "projected": 128.7,
+          "projected": 131.9,
           "starters": [
             {
               "name": "Josh Jacobs",
@@ -3469,25 +3469,25 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Tyler Bass",
+              "name": "Spencer Shrader",
               "slot": "K",
               "pos": "K",
-              "pro": "BUF",
+              "pro": "IND",
               "proj": 10.1,
               "actual": 0.0,
               "injury": null
             },
             {
-              "name": "Packers D/ST",
+              "name": "Browns D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
-              "pro": "GB",
-              "proj": 3.9,
+              "pro": "CLE",
+              "proj": 7.1,
               "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 56.8,
+          "bench_proj": 65.4,
           "injuries": [
             {
               "name": "Parker Washington",
@@ -3591,7 +3591,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 64.5,
+          "bench_proj": 67.3,
           "injuries": []
         },
         "played": false,
@@ -3599,7 +3599,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "logan rezac (5-8) at Austin Carter (10-3). Projected: logan rezac 125.5 - Austin Carter 128.7. Austin Carter favored by 3.2.",
+        "blurb": "logan rezac (5-8) at Austin Carter (10-3). Projected: logan rezac 125.5 - Austin Carter 131.9. Austin Carter favored by 6.4.",
         "home_form": {
           "record_last_n": "3-0",
           "games_considered": 3,
@@ -3663,9 +3663,9 @@ window.MATCHUPS_DATA = {
         "positional_edges": [
           {
             "pos": "D/ST",
-            "home_proj": 3.9,
+            "home_proj": 7.1,
             "away_proj": 5.4,
-            "edge": "away"
+            "edge": "home"
           },
           {
             "pos": "K",
