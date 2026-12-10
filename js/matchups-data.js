@@ -2221,7 +2221,7 @@ window.MATCHUPS_DATA = {
           "owner": "Jordan Schommer",
           "record": "6-7",
           "actual": 0.0,
-          "projected": 74.5,
+          "projected": 114.5,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -2260,6 +2260,15 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
+              "name": "Bhayshul Tuten",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "JAX",
+              "proj": 13.4,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
               "name": "George Kittle",
               "slot": "TE",
               "pos": "TE",
@@ -2269,29 +2278,11 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Dak Prescott",
+              "name": "Kirk Cousins",
               "slot": "QB",
               "pos": "QB",
-              "pro": "DAL",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Tyler Allgeier",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "ARI",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Brandon Aubrey",
-              "slot": "K",
-              "pos": "K",
-              "pro": "DAL",
-              "proj": 0.0,
+              "pro": "MIN",
+              "proj": 15.9,
               "actual": 0.0,
               "injury": null
             },
@@ -2303,17 +2294,36 @@ window.MATCHUPS_DATA = {
               "proj": 5.8,
               "actual": 0.0,
               "injury": null
+            },
+            {
+              "name": "Jason Sanders",
+              "slot": "K",
+              "pos": "K",
+              "pro": "NYJ",
+              "proj": 10.7,
+              "actual": 0.0,
+              "injury": null
             }
           ],
-          "bench_proj": 55.7,
-          "injuries": []
+          "bench_proj": 26.4,
+          "injuries": [
+            {
+              "name": "Bhayshul Tuten",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "JAX",
+              "proj": 13.4,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": false,
         "playoff": false,
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Jordan Schommer (6-7) at Peter Lundquist (5-8). Projected: Jordan Schommer 74.5 - Peter Lundquist 118.2. Peter Lundquist favored by 43.7.",
+        "blurb": "Jordan Schommer (6-7) at Peter Lundquist (5-8). Projected: Jordan Schommer 114.5 - Peter Lundquist 118.2. Peter Lundquist favored by 3.7.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -2384,20 +2394,20 @@ window.MATCHUPS_DATA = {
           {
             "pos": "K",
             "home_proj": 10.1,
-            "away_proj": 0.0,
-            "edge": "home"
+            "away_proj": 10.7,
+            "edge": "even"
           },
           {
             "pos": "QB",
             "home_proj": 16.4,
-            "away_proj": 0.0,
-            "edge": "home"
+            "away_proj": 15.9,
+            "edge": "even"
           },
           {
             "pos": "RB",
             "home_proj": 30.0,
-            "away_proj": 18.0,
-            "edge": "home"
+            "away_proj": 31.4,
+            "edge": "away"
           },
           {
             "pos": "TE",
@@ -3123,7 +3133,7 @@ window.MATCHUPS_DATA = {
           "owner": "Evan Wieker",
           "record": "6-7",
           "actual": 0.0,
-          "projected": 123.5,
+          "projected": 125.5,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -3153,20 +3163,20 @@ window.MATCHUPS_DATA = {
               "injury": "QUESTIONABLE"
             },
             {
+              "name": "Kyren Williams",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "LAR",
+              "proj": 12.2,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
               "name": "Rome Odunze",
               "slot": "WR",
               "pos": "WR",
               "pro": "CHI",
               "proj": 12.9,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Khalil Shakir",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "BUF",
-              "proj": 10.2,
               "actual": 0.0,
               "injury": null
             },
@@ -3207,7 +3217,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 67.2,
+          "bench_proj": 65.2,
           "injuries": [
             {
               "name": "Brock Bowers",
@@ -3215,6 +3225,15 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "LV",
               "proj": 15.7,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Kyren Williams",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "LAR",
+              "proj": 12.2,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
@@ -3338,7 +3357,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Nolan Malo (9-4) at Evan Wieker (6-7). Projected: Nolan Malo 134.1 - Evan Wieker 123.5. Nolan Malo favored by 10.6.",
+        "blurb": "Nolan Malo (9-4) at Evan Wieker (6-7). Projected: Nolan Malo 134.1 - Evan Wieker 125.5. Nolan Malo favored by 8.6.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3420,9 +3439,9 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "RB",
-            "home_proj": 30.3,
+            "home_proj": 42.5,
             "away_proj": 38.5,
-            "edge": "away"
+            "edge": "home"
           },
           {
             "pos": "TE",
@@ -3432,7 +3451,7 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "WR",
-            "home_proj": 42.9,
+            "home_proj": 32.7,
             "away_proj": 48.6,
             "edge": "away"
           }
