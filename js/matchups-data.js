@@ -2407,7 +2407,7 @@ window.MATCHUPS_DATA = {
               "injury": "QUESTIONABLE"
             }
           ],
-          "bench_proj": 44.7,
+          "bench_proj": 44.6,
           "injuries": [
             {
               "name": "Darren Waller",
@@ -2958,7 +2958,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 65.4,
+          "bench_proj": 68.4,
           "injuries": [
             {
               "name": "Brock Bowers",
@@ -3071,7 +3071,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 60.0,
+          "bench_proj": 60.6,
           "injuries": [
             {
               "name": "Mike Evans",
@@ -3099,7 +3099,7 @@ window.MATCHUPS_DATA = {
           "owner": "Austin Carter",
           "record": "10-3",
           "actual": 9.8,
-          "projected": 130.3,
+          "projected": 115.8,
           "starters": [
             {
               "name": "Josh Jacobs",
@@ -3124,9 +3124,9 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "JAX",
-              "proj": 14.6,
+              "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Christian Watson",
@@ -3199,9 +3199,9 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "JAX",
-              "proj": 14.6,
+              "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             }
           ]
         },
@@ -3296,7 +3296,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 66.3,
+          "bench_proj": 66.1,
           "injuries": []
         },
         "played": true,

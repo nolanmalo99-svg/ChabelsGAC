@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-12T05:06:38+00:00",
+  "generated_at": "2026-12-12T23:41:32+00:00",
   "current_week": 14,
   "standings": [
     {
@@ -555,7 +555,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "TE",
           "pro": "JAX",
-          "proj": 7.2,
+          "proj": 7.8,
           "actual": 0.0,
           "season_ppg": 6.5,
           "season_total": 45.4,
@@ -4330,7 +4330,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "RB",
           "pro": "JAX",
-          "proj": 6.6,
+          "proj": 6.5,
           "actual": 0.0,
           "season_ppg": 2.3,
           "season_total": 6.8,
@@ -11575,7 +11575,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "D/ST",
           "pro": "PIT",
-          "proj": 6.1,
+          "proj": 5.9,
           "actual": 0.0,
           "season_ppg": 8.9,
           "season_total": 107.0,
@@ -13140,21 +13140,6 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4432620,
-          "name": "Parker Washington",
-          "slot": "WR",
-          "pos": "WR",
-          "pro": "JAX",
-          "proj": 14.6,
-          "actual": 0.0,
-          "season_ppg": 13.0,
-          "season_total": 156.1,
-          "games_played": 12,
-          "preseason_proj_total": 44.4,
-          "starter": true,
-          "injury": "QUESTIONABLE"
-        },
-        {
           "player_id": 4248528,
           "name": "Christian Watson",
           "slot": "WR",
@@ -13168,6 +13153,21 @@ window.SITE_DATA = {
           "preseason_proj_total": 50.0,
           "starter": true,
           "injury": null
+        },
+        {
+          "player_id": 4432620,
+          "name": "Parker Washington",
+          "slot": "WR",
+          "pos": "WR",
+          "pro": "JAX",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 13.0,
+          "season_total": 156.1,
+          "games_played": 12,
+          "preseason_proj_total": 44.4,
+          "starter": true,
+          "injury": "OUT"
         },
         {
           "player_id": 4036133,
@@ -15372,7 +15372,7 @@ window.SITE_DATA = {
           "games_played": 5,
           "preseason_proj_total": 45.9,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 3916387,
@@ -16986,12 +16986,27 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "QB",
           "pro": "JAX",
-          "proj": 15.4,
+          "proj": 15.3,
           "actual": 0.0,
           "season_ppg": 17.8,
           "season_total": 213.7,
           "games_played": 12,
           "preseason_proj_total": 279.3,
+          "starter": false,
+          "injury": null
+        },
+        {
+          "player_id": 3916433,
+          "name": "Jakobi Meyers",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "JAX",
+          "proj": 12.7,
+          "actual": 0.0,
+          "season_ppg": 10.7,
+          "season_total": 106.9,
+          "games_played": 10,
+          "preseason_proj_total": 219.6,
           "starter": false,
           "injury": null
         },
@@ -17024,21 +17039,6 @@ window.SITE_DATA = {
           "preseason_proj_total": 240.5,
           "starter": false,
           "injury": null
-        },
-        {
-          "player_id": 3916433,
-          "name": "Jakobi Meyers",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "JAX",
-          "proj": 9.6,
-          "actual": 0.0,
-          "season_ppg": 10.7,
-          "season_total": 106.9,
-          "games_played": 10,
-          "preseason_proj_total": 219.6,
-          "starter": false,
-          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4038815,
