@@ -2,7 +2,7 @@
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-11T13:21:13+00:00",
+  "generated_at": "2026-12-12T05:06:38+00:00",
   "current_week": 14,
   "standings": [
     {
@@ -565,6 +565,21 @@
           "injury": null
         },
         {
+          "player_id": 4912274,
+          "name": "Sione Vaki",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "DET",
+          "proj": 6.1,
+          "actual": 0.0,
+          "season_ppg": 6.4,
+          "season_total": 6.4,
+          "games_played": 1,
+          "preseason_proj_total": 0.0,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4361579,
           "name": "Javonte Williams",
           "slot": "BE",
@@ -582,7 +597,7 @@
         {
           "player_id": 4035538,
           "name": "David Montgomery",
-          "slot": "BE",
+          "slot": "IR",
           "pos": "RB",
           "pro": "HOU",
           "proj": 0.0,
@@ -2430,14 +2445,14 @@
           "slot": "RB",
           "pos": "RB",
           "pro": "CLE",
-          "proj": 14.5,
+          "proj": 0.0,
           "actual": 0.0,
           "season_ppg": 10.6,
           "season_total": 127.2,
           "games_played": 12,
           "preseason_proj_total": 49.6,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 4701936,
@@ -2445,14 +2460,14 @@
           "slot": "WR",
           "pos": "WR",
           "pro": "GB",
-          "proj": 16.6,
+          "proj": 16.7,
           "actual": 0.0,
           "season_ppg": 17.2,
           "season_total": 206.4,
           "games_played": 12,
           "preseason_proj_total": 203.3,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 3126486,
@@ -2505,7 +2520,7 @@
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "DET",
-          "proj": 5.4,
+          "proj": 5.5,
           "actual": 0.0,
           "season_ppg": 3.8,
           "season_total": 30.0,
@@ -2535,7 +2550,7 @@
           "slot": "BE",
           "pos": "QB",
           "pro": "TB",
-          "proj": 14.7,
+          "proj": 14.8,
           "actual": 0.0,
           "season_ppg": 8.7,
           "season_total": 104.3,
@@ -2595,7 +2610,7 @@
           "slot": "BE",
           "pos": "TE",
           "pro": "BAL",
-          "proj": 5.6,
+          "proj": 5.5,
           "actual": 0.0,
           "season_ppg": 6.9,
           "season_total": 82.3,
@@ -4315,7 +4330,7 @@
           "slot": "BE",
           "pos": "RB",
           "pro": "JAX",
-          "proj": 7.9,
+          "proj": 6.6,
           "actual": 0.0,
           "season_ppg": 2.3,
           "season_total": 6.8,
@@ -5945,7 +5960,7 @@
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "BUF",
-          "proj": 5.8,
+          "proj": 5.6,
           "actual": 0.0,
           "season_ppg": 6.4,
           "season_total": 32.0,
@@ -7665,7 +7680,7 @@
           "slot": "FLEX",
           "pos": "RB",
           "pro": "BAL",
-          "proj": 16.6,
+          "proj": 16.5,
           "actual": 0.0,
           "season_ppg": 15.8,
           "season_total": 190.0,
@@ -7680,7 +7695,7 @@
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "SEA",
-          "proj": 8.1,
+          "proj": 8.0,
           "actual": 0.0,
           "season_ppg": 8.8,
           "season_total": 105.0,
@@ -7725,7 +7740,7 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "TB",
-          "proj": 11.7,
+          "proj": 11.8,
           "actual": 0.0,
           "season_ppg": 9.4,
           "season_total": 112.9,
@@ -7750,21 +7765,6 @@
           "injury": null
         },
         {
-          "player_id": 3121023,
-          "name": "Dallas Goedert",
-          "slot": "BE",
-          "pos": "TE",
-          "pro": "PHI",
-          "proj": 7.7,
-          "actual": 0.0,
-          "season_ppg": 6.7,
-          "season_total": 80.7,
-          "games_played": 12,
-          "preseason_proj_total": 156.9,
-          "starter": false,
-          "injury": "QUESTIONABLE"
-        },
-        {
           "player_id": 4832955,
           "name": "Emmett Johnson",
           "slot": "BE",
@@ -7785,7 +7785,7 @@
           "slot": "BE",
           "pos": "D/ST",
           "pro": "TB",
-          "proj": 6.2,
+          "proj": 6.1,
           "actual": 0.0,
           "season_ppg": 7.5,
           "season_total": 15.0,
@@ -7808,6 +7808,21 @@
           "preseason_proj_total": 114.3,
           "starter": false,
           "injury": null
+        },
+        {
+          "player_id": 3121023,
+          "name": "Dallas Goedert",
+          "slot": "BE",
+          "pos": "TE",
+          "pro": "PHI",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 6.7,
+          "season_total": 80.7,
+          "games_played": 12,
+          "preseason_proj_total": 156.9,
+          "starter": false,
+          "injury": "OUT"
         },
         {
           "player_id": 4432710,
@@ -9377,7 +9392,7 @@
           "games_played": 12,
           "preseason_proj_total": 301.4,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4430027,
@@ -11425,14 +11440,14 @@
           "slot": "TE",
           "pos": "TE",
           "pro": "CLE",
-          "proj": 10.8,
+          "proj": 11.1,
           "actual": 0.0,
           "season_ppg": 11.7,
           "season_total": 140.4,
           "games_played": 12,
           "preseason_proj_total": 53.5,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4569618,
@@ -11537,7 +11552,7 @@
           "games_played": 12,
           "preseason_proj_total": 139.3,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4360635,
@@ -11560,7 +11575,7 @@
           "slot": "BE",
           "pos": "D/ST",
           "pro": "PIT",
-          "proj": 6.0,
+          "proj": 6.1,
           "actual": 0.0,
           "season_ppg": 8.9,
           "season_total": 107.0,
@@ -13152,7 +13167,7 @@
           "games_played": 12,
           "preseason_proj_total": 50.0,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4036133,
@@ -13235,14 +13250,14 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "CLE",
-          "proj": 11.7,
+          "proj": 12.0,
           "actual": 0.0,
           "season_ppg": 9.8,
           "season_total": 97.7,
           "games_played": 10,
           "preseason_proj_total": 161.3,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4695883,
@@ -15177,7 +15192,7 @@
           "games_played": 12,
           "preseason_proj_total": 223.0,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4871023,
@@ -15215,7 +15230,7 @@
           "slot": "FLEX",
           "pos": "WR",
           "pro": "BAL",
-          "proj": 14.1,
+          "proj": 14.0,
           "actual": 0.0,
           "season_ppg": 14.8,
           "season_total": 177.3,
@@ -15290,14 +15305,14 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "CLE",
-          "proj": 11.0,
+          "proj": 11.2,
           "actual": 0.0,
           "season_ppg": 7.4,
           "season_total": 73.8,
           "games_played": 10,
           "preseason_proj_total": 159.9,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4880281,
@@ -16873,7 +16888,7 @@
           "games_played": 9,
           "preseason_proj_total": 84.3,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "DOUBTFUL"
         },
         {
           "player_id": 4430878,
@@ -16933,7 +16948,7 @@
           "games_played": 12,
           "preseason_proj_total": 284.0,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": -16007,
@@ -16971,7 +16986,7 @@
           "slot": "BE",
           "pos": "QB",
           "pro": "JAX",
-          "proj": 15.3,
+          "proj": 15.4,
           "actual": 0.0,
           "season_ppg": 17.8,
           "season_total": 213.7,
