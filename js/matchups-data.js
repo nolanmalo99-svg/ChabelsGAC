@@ -2171,7 +2171,7 @@ window.MATCHUPS_DATA = {
               "pro": "GB",
               "proj": 7.8,
               "actual": 8.7,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Zay Flowers",
@@ -2210,7 +2210,7 @@ window.MATCHUPS_DATA = {
               "pro": "GB",
               "proj": 7.8,
               "actual": 8.7,
-              "injury": "OUT"
+              "injury": "QUESTIONABLE"
             }
           ]
         },
