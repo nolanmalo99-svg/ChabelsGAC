@@ -1,6 +1,6 @@
 window.MATCHUPS_DATA = {
   "season": 2026,
-  "current_week": 14,
+  "current_week": 15,
   "weeks": {
     "1": [
       {
@@ -9,7 +9,7 @@ window.MATCHUPS_DATA = {
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 123.8,
           "projected": 0,
           "starters": [],
@@ -21,7 +21,7 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
+          "record": "6-8",
           "actual": 125.7,
           "projected": 0,
           "starters": [],
@@ -41,7 +41,7 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
+          "record": "5-9",
           "actual": 89.9,
           "projected": 0,
           "starters": [],
@@ -53,7 +53,7 @@ window.MATCHUPS_DATA = {
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 124.8,
           "projected": 0,
           "starters": [],
@@ -73,7 +73,7 @@ window.MATCHUPS_DATA = {
           "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
-          "record": "10-3",
+          "record": "11-3",
           "actual": 112.2,
           "projected": 0,
           "starters": [],
@@ -85,7 +85,7 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 106.1,
           "projected": 0,
           "starters": [],
@@ -105,7 +105,7 @@ window.MATCHUPS_DATA = {
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
-          "record": "9-4",
+          "record": "10-4",
           "actual": 147.0,
           "projected": 0,
           "starters": [],
@@ -117,7 +117,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 108.7,
           "projected": 0,
           "starters": [],
@@ -137,7 +137,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 146.9,
           "projected": 0,
           "starters": [],
@@ -149,7 +149,7 @@ window.MATCHUPS_DATA = {
           "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
           "team": "Queen Henry",
           "owner": "Adam Biewen",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 165.6,
           "projected": 0,
           "starters": [],
@@ -171,7 +171,7 @@ window.MATCHUPS_DATA = {
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 55.7,
           "projected": 0,
           "starters": [],
@@ -183,7 +183,7 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 113.9,
           "projected": 0,
           "starters": [],
@@ -203,7 +203,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 144.1,
           "projected": 0,
           "starters": [],
@@ -215,7 +215,7 @@ window.MATCHUPS_DATA = {
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 100.7,
           "projected": 0,
           "starters": [],
@@ -235,7 +235,7 @@ window.MATCHUPS_DATA = {
           "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
           "team": "Queen Henry",
           "owner": "Adam Biewen",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 94.1,
           "projected": 0,
           "starters": [],
@@ -247,7 +247,7 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
+          "record": "6-8",
           "actual": 132.6,
           "projected": 0,
           "starters": [],
@@ -267,7 +267,7 @@ window.MATCHUPS_DATA = {
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
-          "record": "9-4",
+          "record": "10-4",
           "actual": 113.2,
           "projected": 0,
           "starters": [],
@@ -279,7 +279,7 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
+          "record": "5-9",
           "actual": 116.0,
           "projected": 0,
           "starters": [],
@@ -299,7 +299,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 116.6,
           "projected": 0,
           "starters": [],
@@ -311,7 +311,7 @@ window.MATCHUPS_DATA = {
           "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
-          "record": "10-3",
+          "record": "11-3",
           "actual": 153.1,
           "projected": 0,
           "starters": [],
@@ -333,7 +333,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 132.9,
           "projected": 0,
           "starters": [],
@@ -345,7 +345,7 @@ window.MATCHUPS_DATA = {
           "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
           "team": "Queen Henry",
           "owner": "Adam Biewen",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 88.6,
           "projected": 0,
           "starters": [],
@@ -365,7 +365,7 @@ window.MATCHUPS_DATA = {
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 109.5,
           "projected": 0,
           "starters": [],
@@ -377,7 +377,7 @@ window.MATCHUPS_DATA = {
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
-          "record": "9-4",
+          "record": "10-4",
           "actual": 129.8,
           "projected": 0,
           "starters": [],
@@ -397,7 +397,7 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 149.3,
           "projected": 0,
           "starters": [],
@@ -409,7 +409,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 146.9,
           "projected": 0,
           "starters": [],
@@ -429,7 +429,7 @@ window.MATCHUPS_DATA = {
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 140.1,
           "projected": 0,
           "starters": [],
@@ -441,7 +441,7 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
+          "record": "5-9",
           "actual": 141.3,
           "projected": 0,
           "starters": [],
@@ -461,7 +461,7 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
+          "record": "6-8",
           "actual": 96.3,
           "projected": 0,
           "starters": [],
@@ -473,7 +473,7 @@ window.MATCHUPS_DATA = {
           "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
-          "record": "10-3",
+          "record": "11-3",
           "actual": 115.7,
           "projected": 0,
           "starters": [],
@@ -495,7 +495,7 @@ window.MATCHUPS_DATA = {
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
-          "record": "9-4",
+          "record": "10-4",
           "actual": 154.0,
           "projected": 0,
           "starters": [],
@@ -507,7 +507,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 148.1,
           "projected": 0,
           "starters": [],
@@ -527,7 +527,7 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
+          "record": "5-9",
           "actual": 87.6,
           "projected": 0,
           "starters": [],
@@ -539,7 +539,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 127.4,
           "projected": 0,
           "starters": [],
@@ -559,7 +559,7 @@ window.MATCHUPS_DATA = {
           "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
-          "record": "10-3",
+          "record": "11-3",
           "actual": 126.5,
           "projected": 0,
           "starters": [],
@@ -571,7 +571,7 @@ window.MATCHUPS_DATA = {
           "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
           "team": "Queen Henry",
           "owner": "Adam Biewen",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 147.2,
           "projected": 0,
           "starters": [],
@@ -591,7 +591,7 @@ window.MATCHUPS_DATA = {
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 121.9,
           "projected": 0,
           "starters": [],
@@ -603,7 +603,7 @@ window.MATCHUPS_DATA = {
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 101.9,
           "projected": 0,
           "starters": [],
@@ -623,7 +623,7 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
+          "record": "6-8",
           "actual": 163.1,
           "projected": 0,
           "starters": [],
@@ -635,7 +635,7 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 108.8,
           "projected": 0,
           "starters": [],
@@ -657,7 +657,7 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
+          "record": "5-9",
           "actual": 151.4,
           "projected": 0,
           "starters": [],
@@ -669,7 +669,7 @@ window.MATCHUPS_DATA = {
           "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
-          "record": "10-3",
+          "record": "11-3",
           "actual": 158.4,
           "projected": 0,
           "starters": [],
@@ -689,7 +689,7 @@ window.MATCHUPS_DATA = {
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
-          "record": "9-4",
+          "record": "10-4",
           "actual": 109.7,
           "projected": 0,
           "starters": [],
@@ -701,7 +701,7 @@ window.MATCHUPS_DATA = {
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 72.3,
           "projected": 0,
           "starters": [],
@@ -721,7 +721,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 130.8,
           "projected": 0,
           "starters": [],
@@ -733,7 +733,7 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
+          "record": "6-8",
           "actual": 124.1,
           "projected": 0,
           "starters": [],
@@ -753,7 +753,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 157.2,
           "projected": 0,
           "starters": [],
@@ -765,7 +765,7 @@ window.MATCHUPS_DATA = {
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 172.1,
           "projected": 0,
           "starters": [],
@@ -785,7 +785,7 @@ window.MATCHUPS_DATA = {
           "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
           "team": "Queen Henry",
           "owner": "Adam Biewen",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 162.0,
           "projected": 0,
           "starters": [],
@@ -797,7 +797,7 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 139.8,
           "projected": 0,
           "starters": [],
@@ -819,7 +819,7 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
+          "record": "6-8",
           "actual": 94.8,
           "projected": 0,
           "starters": [],
@@ -831,7 +831,7 @@ window.MATCHUPS_DATA = {
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 141.2,
           "projected": 0,
           "starters": [],
@@ -851,7 +851,7 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 107.6,
           "projected": 0,
           "starters": [],
@@ -863,7 +863,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 54.0,
           "projected": 0,
           "starters": [],
@@ -883,7 +883,7 @@ window.MATCHUPS_DATA = {
           "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
           "team": "Queen Henry",
           "owner": "Adam Biewen",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 101.0,
           "projected": 0,
           "starters": [],
@@ -895,7 +895,7 @@ window.MATCHUPS_DATA = {
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
-          "record": "9-4",
+          "record": "10-4",
           "actual": 126.0,
           "projected": 0,
           "starters": [],
@@ -915,7 +915,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 127.4,
           "projected": 0,
           "starters": [],
@@ -927,7 +927,7 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
+          "record": "5-9",
           "actual": 95.1,
           "projected": 0,
           "starters": [],
@@ -947,7 +947,7 @@ window.MATCHUPS_DATA = {
           "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
-          "record": "10-3",
+          "record": "11-3",
           "actual": 99.0,
           "projected": 0,
           "starters": [],
@@ -959,7 +959,7 @@ window.MATCHUPS_DATA = {
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 99.0,
           "projected": 0,
           "starters": [],
@@ -981,7 +981,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 105.5,
           "projected": 0,
           "starters": [],
@@ -993,7 +993,7 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
+          "record": "6-8",
           "actual": 123.0,
           "projected": 0,
           "starters": [],
@@ -1013,7 +1013,7 @@ window.MATCHUPS_DATA = {
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
-          "record": "9-4",
+          "record": "10-4",
           "actual": 128.8,
           "projected": 0,
           "starters": [],
@@ -1025,7 +1025,7 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 126.8,
           "projected": 0,
           "starters": [],
@@ -1045,7 +1045,7 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
+          "record": "5-9",
           "actual": 136.0,
           "projected": 0,
           "starters": [],
@@ -1057,7 +1057,7 @@ window.MATCHUPS_DATA = {
           "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
           "team": "Queen Henry",
           "owner": "Adam Biewen",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 63.3,
           "projected": 0,
           "starters": [],
@@ -1077,7 +1077,7 @@ window.MATCHUPS_DATA = {
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 78.5,
           "projected": 0,
           "starters": [],
@@ -1089,7 +1089,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 138.5,
           "projected": 0,
           "starters": [],
@@ -1109,7 +1109,7 @@ window.MATCHUPS_DATA = {
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 108.1,
           "projected": 0,
           "starters": [],
@@ -1121,7 +1121,7 @@ window.MATCHUPS_DATA = {
           "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
-          "record": "10-3",
+          "record": "11-3",
           "actual": 100.5,
           "projected": 0,
           "starters": [],
@@ -1143,7 +1143,7 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
+          "record": "6-8",
           "actual": 98.1,
           "projected": 0,
           "starters": [],
@@ -1155,7 +1155,7 @@ window.MATCHUPS_DATA = {
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
-          "record": "9-4",
+          "record": "10-4",
           "actual": 120.9,
           "projected": 0,
           "starters": [],
@@ -1175,7 +1175,7 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 113.2,
           "projected": 0,
           "starters": [],
@@ -1187,7 +1187,7 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
+          "record": "5-9",
           "actual": 138.7,
           "projected": 0,
           "starters": [],
@@ -1207,7 +1207,7 @@ window.MATCHUPS_DATA = {
           "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
           "team": "Queen Henry",
           "owner": "Adam Biewen",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 109.3,
           "projected": 0,
           "starters": [],
@@ -1219,7 +1219,7 @@ window.MATCHUPS_DATA = {
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 112.4,
           "projected": 0,
           "starters": [],
@@ -1239,7 +1239,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 133.0,
           "projected": 0,
           "starters": [],
@@ -1251,7 +1251,7 @@ window.MATCHUPS_DATA = {
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 89.9,
           "projected": 0,
           "starters": [],
@@ -1271,7 +1271,7 @@ window.MATCHUPS_DATA = {
           "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
-          "record": "10-3",
+          "record": "11-3",
           "actual": 147.6,
           "projected": 0,
           "starters": [],
@@ -1283,7 +1283,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 134.6,
           "projected": 0,
           "starters": [],
@@ -1305,7 +1305,7 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
+          "record": "5-9",
           "actual": 138.6,
           "projected": 0,
           "starters": [],
@@ -1317,7 +1317,7 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
+          "record": "6-8",
           "actual": 84.1,
           "projected": 0,
           "starters": [],
@@ -1337,7 +1337,7 @@ window.MATCHUPS_DATA = {
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 113.4,
           "projected": 0,
           "starters": [],
@@ -1349,7 +1349,7 @@ window.MATCHUPS_DATA = {
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
-          "record": "9-4",
+          "record": "10-4",
           "actual": 141.4,
           "projected": 0,
           "starters": [],
@@ -1369,7 +1369,7 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 126.0,
           "projected": 0,
           "starters": [],
@@ -1381,7 +1381,7 @@ window.MATCHUPS_DATA = {
           "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
-          "record": "10-3",
+          "record": "11-3",
           "actual": 141.1,
           "projected": 0,
           "starters": [],
@@ -1401,7 +1401,7 @@ window.MATCHUPS_DATA = {
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 87.0,
           "projected": 0,
           "starters": [],
@@ -1413,7 +1413,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 118.5,
           "projected": 0,
           "starters": [],
@@ -1433,7 +1433,7 @@ window.MATCHUPS_DATA = {
           "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
           "team": "Queen Henry",
           "owner": "Adam Biewen",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 118.2,
           "projected": 0,
           "starters": [],
@@ -1445,7 +1445,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 93.1,
           "projected": 0,
           "starters": [],
@@ -1467,7 +1467,7 @@ window.MATCHUPS_DATA = {
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 127.5,
           "projected": 0,
           "starters": [],
@@ -1479,7 +1479,7 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 151.0,
           "projected": 0,
           "starters": [],
@@ -1499,7 +1499,7 @@ window.MATCHUPS_DATA = {
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 134.8,
           "projected": 0,
           "starters": [],
@@ -1511,7 +1511,7 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
+          "record": "5-9",
           "actual": 130.4,
           "projected": 0,
           "starters": [],
@@ -1531,7 +1531,7 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
+          "record": "6-8",
           "actual": 99.6,
           "projected": 0,
           "starters": [],
@@ -1543,7 +1543,7 @@ window.MATCHUPS_DATA = {
           "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
           "team": "Queen Henry",
           "owner": "Adam Biewen",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 176.9,
           "projected": 0,
           "starters": [],
@@ -1563,7 +1563,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 141.8,
           "projected": 0,
           "starters": [],
@@ -1575,7 +1575,7 @@ window.MATCHUPS_DATA = {
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
-          "record": "9-4",
+          "record": "10-4",
           "actual": 110.0,
           "projected": 0,
           "starters": [],
@@ -1595,7 +1595,7 @@ window.MATCHUPS_DATA = {
           "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
-          "record": "10-3",
+          "record": "11-3",
           "actual": 148.9,
           "projected": 0,
           "starters": [],
@@ -1607,7 +1607,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 106.3,
           "projected": 0,
           "starters": [],
@@ -1629,7 +1629,7 @@ window.MATCHUPS_DATA = {
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 121.6,
           "projected": 0,
           "starters": [],
@@ -1641,7 +1641,7 @@ window.MATCHUPS_DATA = {
           "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
           "team": "Queen Henry",
           "owner": "Adam Biewen",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 129.7,
           "projected": 0,
           "starters": [],
@@ -1661,7 +1661,7 @@ window.MATCHUPS_DATA = {
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 133.7,
           "projected": 0,
           "starters": [],
@@ -1673,7 +1673,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 104.4,
           "projected": 0,
           "starters": [],
@@ -1693,7 +1693,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 107.0,
           "projected": 0,
           "starters": [],
@@ -1705,7 +1705,7 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 113.6,
           "projected": 0,
           "starters": [],
@@ -1725,7 +1725,7 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
+          "record": "5-9",
           "actual": 105.7,
           "projected": 0,
           "starters": [],
@@ -1737,7 +1737,7 @@ window.MATCHUPS_DATA = {
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
-          "record": "9-4",
+          "record": "10-4",
           "actual": 134.4,
           "projected": 0,
           "starters": [],
@@ -1757,7 +1757,7 @@ window.MATCHUPS_DATA = {
           "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
-          "record": "10-3",
+          "record": "11-3",
           "actual": 118.5,
           "projected": 0,
           "starters": [],
@@ -1769,7 +1769,7 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
+          "record": "6-8",
           "actual": 90.6,
           "projected": 0,
           "starters": [],
@@ -1791,7 +1791,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 110.4,
           "projected": 0,
           "starters": [],
@@ -1803,7 +1803,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 128.1,
           "projected": 0,
           "starters": [],
@@ -1823,7 +1823,7 @@ window.MATCHUPS_DATA = {
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
-          "record": "9-4",
+          "record": "10-4",
           "actual": 142.0,
           "projected": 0,
           "starters": [],
@@ -1835,7 +1835,7 @@ window.MATCHUPS_DATA = {
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 146.2,
           "projected": 0,
           "starters": [],
@@ -1855,7 +1855,7 @@ window.MATCHUPS_DATA = {
           "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
           "team": "Queen Henry",
           "owner": "Adam Biewen",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 108.0,
           "projected": 0,
           "starters": [],
@@ -1867,7 +1867,7 @@ window.MATCHUPS_DATA = {
           "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
-          "record": "10-3",
+          "record": "11-3",
           "actual": 144.2,
           "projected": 0,
           "starters": [],
@@ -1887,7 +1887,7 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
+          "record": "5-9",
           "actual": 96.8,
           "projected": 0,
           "starters": [],
@@ -1899,7 +1899,7 @@ window.MATCHUPS_DATA = {
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 103.7,
           "projected": 0,
           "starters": [],
@@ -1919,7 +1919,7 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 125.6,
           "projected": 0,
           "starters": [],
@@ -1931,7 +1931,7 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
+          "record": "6-8",
           "actual": 161.4,
           "projected": 0,
           "starters": [],
@@ -1953,7 +1953,7 @@ window.MATCHUPS_DATA = {
           "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
-          "record": "9-4",
+          "record": "10-4",
           "actual": 99.3,
           "projected": 0,
           "starters": [],
@@ -1965,7 +1965,7 @@ window.MATCHUPS_DATA = {
           "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
-          "record": "10-3",
+          "record": "11-3",
           "actual": 126.3,
           "projected": 0,
           "starters": [],
@@ -1985,7 +1985,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 145.2,
           "projected": 0,
           "starters": [],
@@ -1997,7 +1997,7 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
+          "record": "5-9",
           "actual": 126.5,
           "projected": 0,
           "starters": [],
@@ -2017,7 +2017,7 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
+          "record": "6-8",
           "actual": 87.5,
           "projected": 0,
           "starters": [],
@@ -2029,7 +2029,7 @@ window.MATCHUPS_DATA = {
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 98.3,
           "projected": 0,
           "starters": [],
@@ -2049,7 +2049,7 @@ window.MATCHUPS_DATA = {
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 106.2,
           "projected": 0,
           "starters": [],
@@ -2061,7 +2061,7 @@ window.MATCHUPS_DATA = {
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 117.4,
           "projected": 0,
           "starters": [],
@@ -2081,7 +2081,7 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 112.7,
           "projected": 0,
           "starters": [],
@@ -2093,7 +2093,7 @@ window.MATCHUPS_DATA = {
           "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
           "team": "Queen Henry",
           "owner": "Adam Biewen",
-          "record": "6-7",
+          "record": "7-7",
           "actual": 89.1,
           "projected": 0,
           "starters": [],
@@ -2115,205 +2115,31 @@ window.MATCHUPS_DATA = {
           "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
-          "record": "5-8",
-          "actual": 110.7,
-          "projected": 130.5,
-          "starters": [
-            {
-              "name": "Jonathan Taylor",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "IND",
-              "proj": 17.1,
-              "actual": 23.5,
-              "injury": null
-            },
-            {
-              "name": "DeVonta Smith",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "PHI",
-              "proj": 17.9,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Carnell Tate",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "TEN",
-              "proj": 15.1,
-              "actual": 23.2,
-              "injury": null
-            },
-            {
-              "name": "Jaylen Warren",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "PIT",
-              "proj": 12.9,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Ka'imi Fairbairn",
-              "slot": "K",
-              "pos": "K",
-              "pro": "HOU",
-              "proj": 10.1,
-              "actual": 15.0,
-              "injury": null
-            },
-            {
-              "name": "Tucker Kraft",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "GB",
-              "proj": 7.8,
-              "actual": 8.7,
-              "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "Zay Flowers",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "BAL",
-              "proj": 14.0,
-              "actual": 18.8,
-              "injury": null
-            },
-            {
-              "name": "Cam Ward",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "TEN",
-              "proj": 16.4,
-              "actual": 21.5,
-              "injury": null
-            },
-            {
-              "name": "Jaguars D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "JAX",
-              "proj": 6.8,
-              "actual": 0.0,
-              "injury": null
-            }
-          ],
-          "bench_proj": 49.6,
-          "injuries": [
-            {
-              "name": "Tucker Kraft",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "GB",
-              "proj": 7.8,
-              "actual": 8.7,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "record": "6-8",
+          "actual": 130.1,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
+          "injuries": []
         },
         "away": {
           "teamId": 5,
           "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 93.3,
-          "projected": 93.3,
-          "starters": [
-            {
-              "name": "Bijan Robinson",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "ATL",
-              "proj": 18.0,
-              "actual": 14.4,
-              "injury": null
-            },
-            {
-              "name": "Rashee Rice",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "KC",
-              "proj": 10.4,
-              "actual": 5.5,
-              "injury": null
-            },
-            {
-              "name": "Tetairoa McMillan",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "CAR",
-              "proj": 14.9,
-              "actual": 18.1,
-              "injury": null
-            },
-            {
-              "name": "Ladd McConkey",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "LAC",
-              "proj": 11.9,
-              "actual": 18.0,
-              "injury": null
-            },
-            {
-              "name": "George Kittle",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "SF",
-              "proj": 13.4,
-              "actual": 11.0,
-              "injury": null
-            },
-            {
-              "name": "Kirk Cousins",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "MIN",
-              "proj": 15.9,
-              "actual": 4.5,
-              "injury": null
-            },
-            {
-              "name": "Bills D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "BUF",
-              "proj": 5.6,
-              "actual": -6.0,
-              "injury": null
-            },
-            {
-              "name": "Austin Ekeler",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "WSH",
-              "proj": 7.5,
-              "actual": 9.8,
-              "injury": null
-            },
-            {
-              "name": "Jason Sanders",
-              "slot": "K",
-              "pos": "K",
-              "pro": "NYJ",
-              "proj": 10.7,
-              "actual": 18.0,
-              "injury": null
-            }
-          ],
-          "bench_proj": 31.9,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
           "injuries": []
         },
         "played": true,
         "playoff": false,
-        "margin": 17.4,
+        "margin": 36.8,
         "winner": "Peter Lundquist",
         "phase": "recap",
-        "blurb": "Final: Jordan Schommer 93.3 - Peter Lundquist 110.7. Peter Lundquist won by 17.4. Top scorers for Peter Lundquist: Jonathan Taylor (23.5), Carnell Tate (23.2)."
+        "blurb": "Final: Jordan Schommer 93.3 - Peter Lundquist 130.1. Peter Lundquist won by 36.8. Top scorers for Peter Lundquist: ."
       },
       {
         "home": {
@@ -2321,121 +2147,147 @@ window.MATCHUPS_DATA = {
           "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
-          "record": "6-7",
+          "record": "6-8",
           "actual": 96.8,
-          "projected": 96.8,
-          "starters": [
-            {
-              "name": "Christian McCaffrey",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "SF",
-              "proj": 18.7,
-              "actual": 13.6,
-              "injury": null
-            },
-            {
-              "name": "Tee Higgins",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "CIN",
-              "proj": 13.3,
-              "actual": 7.6,
-              "injury": null
-            },
-            {
-              "name": "DJ Moore",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "BUF",
-              "proj": 12.1,
-              "actual": 20.0,
-              "injury": null
-            },
-            {
-              "name": "Rhamondre Stevenson",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "NE",
-              "proj": 16.5,
-              "actual": 7.5,
-              "injury": null
-            },
-            {
-              "name": "Brock Purdy",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "SF",
-              "proj": 20.0,
-              "actual": 19.5,
-              "injury": null
-            },
-            {
-              "name": "Will Reichard",
-              "slot": "K",
-              "pos": "K",
-              "pro": "MIN",
-              "proj": 10.0,
-              "actual": 6.0,
-              "injury": null
-            },
-            {
-              "name": "Breece Hall",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "NYJ",
-              "proj": 12.6,
-              "actual": 8.6,
-              "injury": null
-            },
-            {
-              "name": "Bengals D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "CIN",
-              "proj": 3.4,
-              "actual": 14.0,
-              "injury": null
-            },
-            {
-              "name": "Darren Waller",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "CAR",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT"
-            }
-          ],
-          "bench_proj": 38.1,
-          "injuries": [
-            {
-              "name": "Darren Waller",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "CAR",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT"
-            }
-          ]
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
+          "injuries": []
         },
         "away": {
           "teamId": 7,
           "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
-          "record": "6-7",
-          "actual": 103.6,
-          "projected": 114.0,
+          "record": "7-7",
+          "actual": 112.6,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
+          "injuries": []
+        },
+        "played": true,
+        "playoff": false,
+        "margin": 15.8,
+        "winner": "Isaac Douglas",
+        "phase": "recap",
+        "blurb": "Final: Isaac Douglas 112.6 - Adam Schumacher 96.8. Isaac Douglas won by 15.8. Top scorers for Isaac Douglas: ."
+      },
+      {
+        "home": {
+          "teamId": 6,
+          "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
+          "team": "Queen Henry",
+          "owner": "Adam Biewen",
+          "record": "7-7",
+          "actual": 157.2,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
+          "injuries": []
+        },
+        "away": {
+          "teamId": 3,
+          "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
+          "team": "Tyreek's Condom",
+          "owner": "Brady Kienitz",
+          "record": "6-8",
+          "actual": 91.2,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
+          "injuries": []
+        },
+        "played": true,
+        "playoff": false,
+        "margin": 66.0,
+        "winner": "Adam Biewen",
+        "phase": "recap",
+        "blurb": "Final: Brady Kienitz 91.2 - Adam Biewen 157.2. Adam Biewen won by 66.0. Top scorers for Adam Biewen: ."
+      },
+      {
+        "home": {
+          "teamId": 13,
+          "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
+          "team": "Team Wieker",
+          "owner": "Evan Wieker",
+          "record": "6-8",
+          "actual": 98.2,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
+          "injuries": []
+        },
+        "away": {
+          "teamId": 1,
+          "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
+          "team": "The K9 Unit",
+          "owner": "Nolan Malo",
+          "record": "10-4",
+          "actual": 132.6,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
+          "injuries": []
+        },
+        "played": true,
+        "playoff": false,
+        "margin": 34.4,
+        "winner": "Nolan Malo",
+        "phase": "recap",
+        "blurb": "Final: Nolan Malo 132.6 - Evan Wieker 98.2. Nolan Malo won by 34.4. Top scorers for Nolan Malo: ."
+      },
+      {
+        "home": {
+          "teamId": 10,
+          "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
+          "team": "Osama Bin Madden",
+          "owner": "Austin Carter",
+          "record": "11-3",
+          "actual": 173.2,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
+          "injuries": []
+        },
+        "away": {
+          "teamId": 9,
+          "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
+          "team": "The Hamptons (suck)",
+          "owner": "logan rezac",
+          "record": "5-9",
+          "actual": 116.3,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
+          "injuries": []
+        },
+        "played": true,
+        "playoff": false,
+        "margin": 56.9,
+        "winner": "Austin Carter",
+        "phase": "recap",
+        "blurb": "Final: logan rezac 116.3 - Austin Carter 173.2. Austin Carter won by 56.9. Top scorers for Austin Carter: ."
+      }
+    ],
+    "15": [
+      {
+        "home": {
+          "teamId": 7,
+          "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
+          "team": "Team Douglas",
+          "owner": "Isaac Douglas",
+          "record": "7-7",
+          "actual": 0.0,
+          "projected": 109.0,
           "starters": [
             {
               "name": "James Cook III",
               "slot": "RB",
               "pos": "RB",
               "pro": "BUF",
-              "proj": 17.5,
-              "actual": 26.7,
+              "proj": 16.9,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2443,8 +2295,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "MIN",
-              "proj": 19.8,
-              "actual": 15.3,
+              "proj": 20.4,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2452,8 +2304,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "NYG",
-              "proj": 13.8,
-              "actual": 13.6,
+              "proj": 13.6,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2461,8 +2313,8 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "DET",
-              "proj": 12.4,
-              "actual": 5.8,
+              "proj": 9.7,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2470,8 +2322,8 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "WR",
               "pro": "NO",
-              "proj": 8.5,
-              "actual": 6.1,
+              "proj": 7.7,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2479,8 +2331,8 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "CHI",
-              "proj": 18.9,
-              "actual": 16.9,
+              "proj": 16.1,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2497,8 +2349,8 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "PHI",
-              "proj": 5.0,
-              "actual": 3.0,
+              "proj": 4.8,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2506,253 +2358,30 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "CHI",
-              "proj": 17.5,
-              "actual": 16.2,
+              "proj": 9.4,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 45.7,
-          "injuries": []
-        },
-        "played": true,
-        "playoff": false,
-        "margin": 6.8,
-        "winner": "Isaac Douglas",
-        "phase": "recap",
-        "blurb": "Final: Isaac Douglas 103.6 - Adam Schumacher 96.8. Isaac Douglas won by 6.8. Top scorers for Isaac Douglas: James Cook III (26.7), Caleb Williams (16.9)."
-      },
-      {
-        "home": {
-          "teamId": 6,
-          "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
-          "team": "Queen Henry",
-          "owner": "Adam Biewen",
-          "record": "6-7",
-          "actual": 157.2,
-          "projected": 157.2,
-          "starters": [
-            {
-              "name": "Derrick Henry",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "BAL",
-              "proj": 16.5,
-              "actual": 8.6,
-              "injury": null
-            },
-            {
-              "name": "Nico Collins",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "HOU",
-              "proj": 14.1,
-              "actual": 15.3,
-              "injury": null
-            },
-            {
-              "name": "Travis Etienne Jr.",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "NO",
-              "proj": 12.3,
-              "actual": 14.9,
-              "injury": null
-            },
-            {
-              "name": "Isaiah Likely",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "NYG",
-              "proj": 11.3,
-              "actual": 19.6,
-              "injury": null
-            },
-            {
-              "name": "Seahawks D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "SEA",
-              "proj": 8.0,
-              "actual": 17.0,
-              "injury": null
-            },
-            {
-              "name": "Bryce Young",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "CAR",
-              "proj": 17.7,
-              "actual": 28.2,
-              "injury": null
-            },
-            {
-              "name": "Blake Corum",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "LAR",
-              "proj": 17.2,
-              "actual": 12.1,
-              "injury": null
-            },
-            {
-              "name": "Jameson Williams",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "DET",
-              "proj": 14.6,
-              "actual": 31.5,
-              "injury": null
-            },
-            {
-              "name": "Wil Lutz",
-              "slot": "K",
-              "pos": "K",
-              "pro": "DEN",
-              "proj": 8.6,
-              "actual": 10.0,
-              "injury": null
-            }
-          ],
-          "bench_proj": 55.7,
+          "bench_proj": 77.7,
           "injuries": []
         },
         "away": {
-          "teamId": 3,
-          "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
-          "team": "Tyreek's Condom",
-          "owner": "Brady Kienitz",
-          "record": "6-7",
-          "actual": 91.2,
-          "projected": 91.2,
-          "starters": [
-            {
-              "name": "Jahmyr Gibbs",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "DET",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT"
-            },
-            {
-              "name": "Quinshon Judkins",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "CLE",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT"
-            },
-            {
-              "name": "Joe Burrow",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "CIN",
-              "proj": 18.6,
-              "actual": 14.7,
-              "injury": null
-            },
-            {
-              "name": "Matthew Golden",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "GB",
-              "proj": 16.7,
-              "actual": 25.4,
-              "injury": null
-            },
-            {
-              "name": "Deebo Samuel Sr.",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "SF",
-              "proj": 12.3,
-              "actual": 14.2,
-              "injury": null
-            },
-            {
-              "name": "Zach Charbonnet",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "SEA",
-              "proj": 17.5,
-              "actual": 16.9,
-              "injury": null
-            },
-            {
-              "name": "Cairo Santos",
-              "slot": "K",
-              "pos": "K",
-              "pro": "CHI",
-              "proj": 9.5,
-              "actual": 14.0,
-              "injury": null
-            },
-            {
-              "name": "Lions D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "DET",
-              "proj": 5.5,
-              "actual": 4.0,
-              "injury": null
-            },
-            {
-              "name": "AJ Barner",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "SEA",
-              "proj": 8.6,
-              "actual": 2.0,
-              "injury": null
-            }
-          ],
-          "bench_proj": 52.7,
-          "injuries": [
-            {
-              "name": "Jahmyr Gibbs",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "DET",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT"
-            },
-            {
-              "name": "Quinshon Judkins",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "CLE",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT"
-            }
-          ]
-        },
-        "played": true,
-        "playoff": false,
-        "margin": 66.0,
-        "winner": "Adam Biewen",
-        "phase": "recap",
-        "blurb": "Final: Brady Kienitz 91.2 - Adam Biewen 157.2. Adam Biewen won by 66.0. Top scorers for Adam Biewen: Jameson Williams (31.5), Bryce Young (28.2)."
-      },
-      {
-        "home": {
           "teamId": 13,
           "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
           "team": "Team Wieker",
           "owner": "Evan Wieker",
-          "record": "6-7",
-          "actual": 98.2,
-          "projected": 98.2,
+          "record": "6-8",
+          "actual": 0.0,
+          "projected": 122.2,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
               "slot": "WR",
               "pos": "WR",
               "pro": "SEA",
-              "proj": 19.8,
-              "actual": 42.1,
+              "proj": 21.2,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2760,8 +2389,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "LV",
-              "proj": 16.5,
-              "actual": 12.5,
+              "proj": 15.3,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2769,8 +2398,8 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "LV",
-              "proj": 15.7,
-              "actual": 8.5,
+              "proj": 13.5,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2778,8 +2407,8 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "RB",
               "pro": "LAR",
-              "proj": 12.2,
-              "actual": 3.5,
+              "proj": 14.4,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2787,8 +2416,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "CHI",
-              "proj": 13.1,
-              "actual": 10.3,
+              "proj": 12.5,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2796,8 +2425,8 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "HOU",
-              "proj": 18.9,
-              "actual": 13.3,
+              "proj": 15.9,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2805,17 +2434,17 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "MIA",
-              "proj": 0.0,
+              "proj": 13.1,
               "actual": 0.0,
-              "injury": "OUT"
+              "injury": "DOUBTFUL"
             },
             {
               "name": "Cameron Dicker",
               "slot": "K",
               "pos": "K",
               "pro": "LAC",
-              "proj": 10.0,
-              "actual": 5.0,
+              "proj": 8.7,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -2823,218 +2452,887 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "DEN",
-              "proj": 5.7,
-              "actual": 3.0,
+              "proj": 7.7,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 68.3,
+          "bench_proj": 71.5,
           "injuries": [
             {
               "name": "Ollie Gordon II",
               "slot": "RB",
               "pos": "RB",
               "pro": "MIA",
+              "proj": 13.1,
+              "actual": 0.0,
+              "injury": "DOUBTFUL"
+            }
+          ]
+        },
+        "played": false,
+        "playoff": true,
+        "margin": null,
+        "winner": null,
+        "phase": "preview",
+        "blurb": "Evan Wieker (6-8) at Isaac Douglas (7-7). Projected: Evan Wieker 122.2 - Isaac Douglas 109.0. Evan Wieker favored by 13.2.",
+        "home_form": {
+          "record_last_n": "2-1",
+          "games_considered": 3,
+          "season_avg": 115.1,
+          "recent_avg": 121.7,
+          "streak": 1,
+          "streak_type": "W",
+          "trend": "up"
+        },
+        "away_form": {
+          "record_last_n": "2-1",
+          "games_considered": 3,
+          "season_avg": 122.8,
+          "recent_avg": 108.2,
+          "streak": 1,
+          "streak_type": "L",
+          "trend": "down"
+        },
+        "players_to_watch": [
+          {
+            "name": "Jaxon Smith-Njigba",
+            "slot": "WR",
+            "pos": "WR",
+            "pro": "SEA",
+            "proj": 21.2,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Evan Wieker"
+          },
+          {
+            "name": "Justin Jefferson",
+            "slot": "WR",
+            "pos": "WR",
+            "pro": "MIN",
+            "proj": 20.4,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Isaac Douglas"
+          },
+          {
+            "name": "James Cook III",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "BUF",
+            "proj": 16.9,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Isaac Douglas"
+          },
+          {
+            "name": "Caleb Williams",
+            "slot": "QB",
+            "pos": "QB",
+            "pro": "CHI",
+            "proj": 16.1,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Isaac Douglas"
+          }
+        ],
+        "positional_edges": [
+          {
+            "pos": "D/ST",
+            "home_proj": 4.8,
+            "away_proj": 7.7,
+            "edge": "away"
+          },
+          {
+            "pos": "K",
+            "home_proj": 10.4,
+            "away_proj": 8.7,
+            "edge": "home"
+          },
+          {
+            "pos": "QB",
+            "home_proj": 16.1,
+            "away_proj": 15.9,
+            "edge": "even"
+          },
+          {
+            "pos": "RB",
+            "home_proj": 26.3,
+            "away_proj": 42.8,
+            "edge": "away"
+          },
+          {
+            "pos": "TE",
+            "home_proj": 9.7,
+            "away_proj": 13.5,
+            "edge": "away"
+          },
+          {
+            "pos": "WR",
+            "home_proj": 41.7,
+            "away_proj": 33.7,
+            "edge": "home"
+          }
+        ],
+        "revenge": {
+          "week": 8,
+          "home_won": false,
+          "home_pts": 89.9,
+          "away_pts": 133.0
+        },
+        "fun_facts": [
+          "This is their 2nd meeting this season."
+        ],
+        "head_to_head": {
+          "home_w": 4,
+          "home_l": 2
+        }
+      },
+      {
+        "home": {
+          "teamId": 6,
+          "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
+          "team": "Queen Henry",
+          "owner": "Adam Biewen",
+          "record": "7-7",
+          "actual": 0.0,
+          "projected": 117.2,
+          "starters": [
+            {
+              "name": "Derrick Henry",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "BAL",
+              "proj": 12.5,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Nico Collins",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "HOU",
+              "proj": 12.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Travis Etienne Jr.",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "NO",
+              "proj": 12.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Isaiah Likely",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "NYG",
+              "proj": 12.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Seahawks D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "SEA",
+              "proj": 9.3,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Bryce Young",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "CAR",
+              "proj": 16.9,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Blake Corum",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "LAR",
+              "proj": 19.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Jameson Williams",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "DET",
+              "proj": 12.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Wil Lutz",
+              "slot": "K",
+              "pos": "K",
+              "pro": "DEN",
+              "proj": 9.3,
+              "actual": 0.0,
+              "injury": null
+            }
+          ],
+          "bench_proj": 65.3,
+          "injuries": []
+        },
+        "away": {
+          "teamId": 4,
+          "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
+          "team": "I Wanna Go Fast",
+          "owner": "Adam Schumacher",
+          "record": "6-8",
+          "actual": 0.0,
+          "projected": 130.3,
+          "starters": [
+            {
+              "name": "Christian McCaffrey",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "SF",
+              "proj": 21.8,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Trey McBride",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "ARI",
+              "proj": 15.2,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Tee Higgins",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "CIN",
+              "proj": 14.9,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "DJ Moore",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "BUF",
+              "proj": 12.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Rhamondre Stevenson",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "NE",
+              "proj": 13.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Brock Purdy",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "SF",
+              "proj": 23.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Will Reichard",
+              "slot": "K",
+              "pos": "K",
+              "pro": "MIN",
+              "proj": 10.2,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Breece Hall",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "NYJ",
+              "proj": 13.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Bengals D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "CIN",
+              "proj": 4.9,
+              "actual": 0.0,
+              "injury": null
+            }
+          ],
+          "bench_proj": 49.4,
+          "injuries": []
+        },
+        "played": false,
+        "playoff": true,
+        "margin": null,
+        "winner": null,
+        "phase": "preview",
+        "blurb": "Adam Schumacher (6-8) at Adam Biewen (7-7). Projected: Adam Schumacher 130.3 - Adam Biewen 117.2. Adam Schumacher favored by 13.1.",
+        "home_form": {
+          "record_last_n": "1-2",
+          "games_considered": 3,
+          "season_avg": 122.2,
+          "recent_avg": 118.1,
+          "streak": 1,
+          "streak_type": "W",
+          "trend": "down"
+        },
+        "away_form": {
+          "record_last_n": "1-2",
+          "games_considered": 3,
+          "season_avg": 120.8,
+          "recent_avg": 111.7,
+          "streak": 1,
+          "streak_type": "L",
+          "trend": "down"
+        },
+        "players_to_watch": [
+          {
+            "name": "Brock Purdy",
+            "slot": "QB",
+            "pos": "QB",
+            "pro": "SF",
+            "proj": 23.6,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Adam Schumacher"
+          },
+          {
+            "name": "Christian McCaffrey",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "SF",
+            "proj": 21.8,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Adam Schumacher"
+          },
+          {
+            "name": "Blake Corum",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "LAR",
+            "proj": 19.6,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Adam Biewen"
+          },
+          {
+            "name": "Bryce Young",
+            "slot": "QB",
+            "pos": "QB",
+            "pro": "CAR",
+            "proj": 16.9,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Adam Biewen"
+          }
+        ],
+        "positional_edges": [
+          {
+            "pos": "D/ST",
+            "home_proj": 9.3,
+            "away_proj": 4.9,
+            "edge": "home"
+          },
+          {
+            "pos": "K",
+            "home_proj": 9.3,
+            "away_proj": 10.2,
+            "edge": "even"
+          },
+          {
+            "pos": "QB",
+            "home_proj": 16.9,
+            "away_proj": 23.6,
+            "edge": "away"
+          },
+          {
+            "pos": "RB",
+            "home_proj": 44.5,
+            "away_proj": 48.8,
+            "edge": "away"
+          },
+          {
+            "pos": "TE",
+            "home_proj": 12.4,
+            "away_proj": 15.2,
+            "edge": "away"
+          },
+          {
+            "pos": "WR",
+            "home_proj": 24.8,
+            "away_proj": 27.5,
+            "edge": "away"
+          }
+        ],
+        "revenge": {
+          "week": 5,
+          "home_won": true,
+          "home_pts": 162.0,
+          "away_pts": 139.8
+        },
+        "fun_facts": [
+          "This is their 3rd meeting this season."
+        ],
+        "head_to_head": {
+          "home_w": 6,
+          "home_l": 4
+        }
+      },
+      {
+        "home": {
+          "teamId": 3,
+          "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
+          "team": "Tyreek's Condom",
+          "owner": "Brady Kienitz",
+          "record": "6-8",
+          "actual": 0.0,
+          "projected": 133.7,
+          "starters": [
+            {
+              "name": "Jahmyr Gibbs",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "DET",
+              "proj": 22.7,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Quinshon Judkins",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "CLE",
+              "proj": 13.4,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Joe Burrow",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "CIN",
+              "proj": 21.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Matthew Golden",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "GB",
+              "proj": 17.9,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Deebo Samuel Sr.",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "SF",
+              "proj": 14.6,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Zach Charbonnet",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "SEA",
+              "proj": 19.8,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Cairo Santos",
+              "slot": "K",
+              "pos": "K",
+              "pro": "CHI",
+              "proj": 9.2,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Lions D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "DET",
+              "proj": 6.2,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "AJ Barner",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "SEA",
+              "proj": 8.3,
+              "actual": 0.0,
+              "injury": null
+            }
+          ],
+          "bench_proj": 48.5,
+          "injuries": [
+            {
+              "name": "Jahmyr Gibbs",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "DET",
+              "proj": 22.7,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Quinshon Judkins",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "CLE",
+              "proj": 13.4,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Deebo Samuel Sr.",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "SF",
+              "proj": 14.6,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
+        },
+        "away": {
+          "teamId": 12,
+          "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
+          "team": "Rebound, Execute, Defend",
+          "owner": "Peter Lundquist",
+          "record": "6-8",
+          "actual": 0.0,
+          "projected": 113.7,
+          "starters": [
+            {
+              "name": "Jonathan Taylor",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "IND",
+              "proj": 19.3,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "DeVonta Smith",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "PHI",
+              "proj": 14.2,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Carnell Tate",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "TEN",
+              "proj": 16.9,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Jaylen Warren",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "PIT",
+              "proj": 14.5,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Ka'imi Fairbairn",
+              "slot": "K",
+              "pos": "K",
+              "pro": "HOU",
+              "proj": 10.5,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Tucker Kraft",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "GB",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "OUT"
+            },
+            {
+              "name": "Zay Flowers",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "BAL",
+              "proj": 13.9,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Cam Ward",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "TEN",
+              "proj": 18.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Jaguars D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "JAX",
+              "proj": 6.1,
+              "actual": 0.0,
+              "injury": null
+            }
+          ],
+          "bench_proj": 61.8,
+          "injuries": [
+            {
+              "name": "Tucker Kraft",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "GB",
               "proj": 0.0,
               "actual": 0.0,
               "injury": "OUT"
             }
           ]
         },
-        "away": {
-          "teamId": 1,
-          "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
-          "team": "The K9 Unit",
-          "owner": "Nolan Malo",
-          "record": "9-4",
-          "actual": 132.6,
-          "projected": 132.6,
-          "starters": [
-            {
-              "name": "Amon-Ra St. Brown",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "DET",
-              "proj": 22.2,
-              "actual": 25.2,
-              "injury": null
-            },
-            {
-              "name": "Kenneth Walker III",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "KC",
-              "proj": 22.0,
-              "actual": 10.5,
-              "injury": null
-            },
-            {
-              "name": "Mike Evans",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "SF",
-              "proj": 14.4,
-              "actual": 2.8,
-              "injury": null
-            },
-            {
-              "name": "Dalton Kincaid",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "BUF",
-              "proj": 7.5,
-              "actual": 7.8,
-              "injury": null
-            },
-            {
-              "name": "Jared Goff",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "DET",
-              "proj": 22.1,
-              "actual": 25.8,
-              "injury": null
-            },
-            {
-              "name": "Vikings D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "MIN",
-              "proj": 7.5,
-              "actual": 13.0,
-              "injury": null
-            },
-            {
-              "name": "Chris Olave",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "NO",
-              "proj": 14.0,
-              "actual": 27.6,
-              "injury": null
-            },
-            {
-              "name": "Jonah Coleman",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "DEN",
-              "proj": 16.5,
-              "actual": 10.9,
-              "injury": null
-            },
-            {
-              "name": "Jake Bates",
-              "slot": "K",
-              "pos": "K",
-              "pro": "DET",
-              "proj": 11.1,
-              "actual": 9.0,
-              "injury": null
-            }
-          ],
-          "bench_proj": 71.2,
-          "injuries": []
+        "played": false,
+        "playoff": true,
+        "margin": null,
+        "winner": null,
+        "phase": "preview",
+        "blurb": "Peter Lundquist (6-8) at Brady Kienitz (6-8). Projected: Peter Lundquist 113.7 - Brady Kienitz 133.7. Brady Kienitz favored by 20.0.",
+        "home_form": {
+          "record_last_n": "1-2",
+          "games_considered": 3,
+          "season_avg": 119.7,
+          "recent_avg": 115.6,
+          "streak": 1,
+          "streak_type": "L",
+          "trend": "down"
         },
-        "played": true,
-        "playoff": false,
-        "margin": 34.4,
-        "winner": "Nolan Malo",
-        "phase": "recap",
-        "blurb": "Final: Nolan Malo 132.6 - Evan Wieker 98.2. Nolan Malo won by 34.4. Top scorers for Nolan Malo: Chris Olave (27.6), Jared Goff (25.8)."
+        "away_form": {
+          "record_last_n": "2-1",
+          "games_considered": 3,
+          "season_avg": 115.1,
+          "recent_avg": 126.3,
+          "streak": 1,
+          "streak_type": "W",
+          "trend": "up"
+        },
+        "players_to_watch": [
+          {
+            "name": "Jahmyr Gibbs",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "DET",
+            "proj": 22.7,
+            "actual": 0.0,
+            "injury": "QUESTIONABLE",
+            "owner": "Brady Kienitz"
+          },
+          {
+            "name": "Joe Burrow",
+            "slot": "QB",
+            "pos": "QB",
+            "pro": "CIN",
+            "proj": 21.6,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Brady Kienitz"
+          },
+          {
+            "name": "Zach Charbonnet",
+            "slot": "FLEX",
+            "pos": "RB",
+            "pro": "SEA",
+            "proj": 19.8,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Brady Kienitz"
+          },
+          {
+            "name": "Jonathan Taylor",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "IND",
+            "proj": 19.3,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Peter Lundquist"
+          }
+        ],
+        "positional_edges": [
+          {
+            "pos": "D/ST",
+            "home_proj": 6.2,
+            "away_proj": 6.1,
+            "edge": "even"
+          },
+          {
+            "pos": "K",
+            "home_proj": 9.2,
+            "away_proj": 10.5,
+            "edge": "away"
+          },
+          {
+            "pos": "QB",
+            "home_proj": 21.6,
+            "away_proj": 18.4,
+            "edge": "home"
+          },
+          {
+            "pos": "RB",
+            "home_proj": 55.9,
+            "away_proj": 33.8,
+            "edge": "home"
+          },
+          {
+            "pos": "TE",
+            "home_proj": 8.3,
+            "away_proj": 0.0,
+            "edge": "home"
+          },
+          {
+            "pos": "WR",
+            "home_proj": 32.5,
+            "away_proj": 45.0,
+            "edge": "away"
+          }
+        ],
+        "revenge": {
+          "week": 7,
+          "home_won": false,
+          "home_pts": 105.5,
+          "away_pts": 123.0
+        },
+        "fun_facts": [
+          "This is their 2nd meeting this season."
+        ],
+        "head_to_head": {
+          "home_w": 2,
+          "home_l": 6
+        }
       },
       {
         "home": {
-          "teamId": 10,
-          "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
-          "team": "Osama Bin Madden",
-          "owner": "Austin Carter",
-          "record": "10-3",
-          "actual": 173.2,
-          "projected": 173.2,
+          "teamId": 5,
+          "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
+          "team": "Lovin Hurts",
+          "owner": "Jordan Schommer",
+          "record": "6-8",
+          "actual": 0.0,
+          "projected": 111.6,
           "starters": [
             {
-              "name": "Josh Jacobs",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "GB",
-              "proj": 15.6,
-              "actual": 18.1,
-              "injury": null
-            },
-            {
-              "name": "Josh Allen",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "BUF",
-              "proj": 19.3,
-              "actual": 35.1,
-              "injury": null
-            },
-            {
-              "name": "Luther Burden III",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "CHI",
-              "proj": 12.8,
-              "actual": 14.1,
-              "injury": null
-            },
-            {
-              "name": "Christian Watson",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "GB",
-              "proj": 14.3,
-              "actual": 16.8,
-              "injury": null
-            },
-            {
-              "name": "Tony Pollard",
+              "name": "Bijan Robinson",
               "slot": "RB",
               "pos": "RB",
-              "pro": "TEN",
-              "proj": 17.0,
-              "actual": 24.8,
+              "pro": "ATL",
+              "proj": 19.2,
+              "actual": 0.0,
               "injury": null
             },
             {
-              "name": "Chuba Hubbard",
-              "slot": "RB",
-              "pos": "RB",
+              "name": "Rashee Rice",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "KC",
+              "proj": 9.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Tetairoa McMillan",
+              "slot": "WR",
+              "pos": "WR",
               "pro": "CAR",
-              "proj": 22.6,
-              "actual": 39.5,
+              "proj": 14.6,
+              "actual": 0.0,
               "injury": null
             },
             {
-              "name": "T.J. Hockenson",
+              "name": "Ladd McConkey",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "LAC",
+              "proj": 13.3,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "George Kittle",
               "slot": "TE",
               "pos": "TE",
+              "pro": "SF",
+              "proj": 14.3,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Kirk Cousins",
+              "slot": "QB",
+              "pos": "QB",
               "pro": "MIN",
-              "proj": 11.6,
-              "actual": 9.8,
+              "proj": 14.4,
+              "actual": 0.0,
               "injury": null
             },
             {
-              "name": "Spencer Shrader",
-              "slot": "K",
-              "pos": "K",
-              "pro": "IND",
-              "proj": 10.1,
-              "actual": 7.0,
-              "injury": null
-            },
-            {
-              "name": "Browns D/ST",
+              "name": "Bills D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
-              "pro": "CLE",
-              "proj": 7.1,
-              "actual": 8.0,
+              "pro": "BUF",
+              "proj": 5.5,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Austin Ekeler",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "WSH",
+              "proj": 7.7,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Jason Sanders",
+              "slot": "K",
+              "pos": "K",
+              "pro": "NYJ",
+              "proj": 13.1,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 53.2,
+          "bench_proj": 70.3,
           "injuries": []
         },
         "away": {
@@ -3042,17 +3340,17 @@ window.MATCHUPS_DATA = {
           "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
-          "record": "5-8",
-          "actual": 116.3,
-          "projected": 116.3,
+          "record": "5-9",
+          "actual": 0.0,
+          "projected": 127.8,
           "starters": [
             {
               "name": "Ja'Marr Chase",
               "slot": "WR",
               "pos": "WR",
               "pro": "CIN",
-              "proj": 20.4,
-              "actual": 15.0,
+              "proj": 21.4,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3060,8 +3358,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "LAC",
-              "proj": 15.9,
-              "actual": 12.9,
+              "proj": 11.4,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3069,8 +3367,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "ATL",
-              "proj": 13.5,
-              "actual": 26.6,
+              "proj": 15.4,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3078,8 +3376,8 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "WR",
               "pro": "NYJ",
-              "proj": 13.0,
-              "actual": 9.6,
+              "proj": 13.1,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3087,8 +3385,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "TB",
-              "proj": 20.3,
-              "actual": 9.8,
+              "proj": 22.2,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3096,8 +3394,8 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "CLE",
-              "proj": 11.1,
-              "actual": 16.5,
+              "proj": 11.5,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3105,8 +3403,8 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "KC",
-              "proj": 17.3,
-              "actual": 13.9,
+              "proj": 18.7,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
             {
@@ -3114,8 +3412,8 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "CHI",
-              "proj": 8.2,
-              "actual": -1.0,
+              "proj": 4.7,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3123,30 +3421,141 @@ window.MATCHUPS_DATA = {
               "slot": "K",
               "pos": "K",
               "pro": "LV",
-              "proj": 9.0,
-              "actual": 13.0,
+              "proj": 9.4,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 66.2,
+          "bench_proj": 65.0,
           "injuries": [
             {
               "name": "Patrick Mahomes",
               "slot": "QB",
               "pos": "QB",
               "pro": "KC",
-              "proj": 17.3,
-              "actual": 13.9,
+              "proj": 18.7,
+              "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
           ]
         },
-        "played": true,
-        "playoff": false,
-        "margin": 56.9,
-        "winner": "Austin Carter",
-        "phase": "recap",
-        "blurb": "Final: logan rezac 116.3 - Austin Carter 173.2. Austin Carter won by 56.9. Top scorers for Austin Carter: Chuba Hubbard (39.5), Josh Allen (35.1)."
+        "played": false,
+        "playoff": true,
+        "margin": null,
+        "winner": null,
+        "phase": "preview",
+        "blurb": "logan rezac (5-9) at Jordan Schommer (6-8). Projected: logan rezac 127.8 - Jordan Schommer 111.6. logan rezac favored by 16.2.",
+        "home_form": {
+          "record_last_n": "2-1",
+          "games_considered": 3,
+          "season_avg": 109.8,
+          "recent_avg": 104.8,
+          "streak": 1,
+          "streak_type": "L",
+          "trend": "down"
+        },
+        "away_form": {
+          "record_last_n": "0-3",
+          "games_considered": 3,
+          "season_avg": 119.3,
+          "recent_avg": 113.2,
+          "streak": 5,
+          "streak_type": "L",
+          "trend": "down"
+        },
+        "players_to_watch": [
+          {
+            "name": "Bucky Irving",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "TB",
+            "proj": 22.2,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "logan rezac"
+          },
+          {
+            "name": "Ja'Marr Chase",
+            "slot": "WR",
+            "pos": "WR",
+            "pro": "CIN",
+            "proj": 21.4,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "logan rezac"
+          },
+          {
+            "name": "Bijan Robinson",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "ATL",
+            "proj": 19.2,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Jordan Schommer"
+          },
+          {
+            "name": "Patrick Mahomes",
+            "slot": "QB",
+            "pos": "QB",
+            "pro": "KC",
+            "proj": 18.7,
+            "actual": 0.0,
+            "injury": "QUESTIONABLE",
+            "owner": "logan rezac"
+          }
+        ],
+        "positional_edges": [
+          {
+            "pos": "D/ST",
+            "home_proj": 5.5,
+            "away_proj": 4.7,
+            "edge": "even"
+          },
+          {
+            "pos": "K",
+            "home_proj": 13.1,
+            "away_proj": 9.4,
+            "edge": "home"
+          },
+          {
+            "pos": "QB",
+            "home_proj": 14.4,
+            "away_proj": 18.7,
+            "edge": "away"
+          },
+          {
+            "pos": "RB",
+            "home_proj": 26.9,
+            "away_proj": 33.6,
+            "edge": "away"
+          },
+          {
+            "pos": "TE",
+            "home_proj": 14.3,
+            "away_proj": 11.5,
+            "edge": "home"
+          },
+          {
+            "pos": "WR",
+            "home_proj": 37.5,
+            "away_proj": 49.9,
+            "edge": "away"
+          }
+        ],
+        "revenge": {
+          "week": 3,
+          "home_won": false,
+          "home_pts": 140.1,
+          "away_pts": 141.3
+        },
+        "fun_facts": [
+          "This is their 3rd meeting this season."
+        ],
+        "head_to_head": {
+          "home_w": 6,
+          "home_l": 3
+        }
       }
     ]
   }
