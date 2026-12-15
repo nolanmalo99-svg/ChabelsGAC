@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-15T16:31:31+00:00",
+  "generated_at": "2026-12-15T19:20:36+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -13140,6 +13140,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 4241389,
+          "name": "CeeDee Lamb",
+          "slot": "WR",
+          "pos": "WR",
+          "pro": "DAL",
+          "proj": 20.4,
+          "actual": 0.0,
+          "season_ppg": 22.6,
+          "season_total": 293.5,
+          "games_played": 13,
+          "preseason_proj_total": 317.5,
+          "starter": true,
+          "injury": "QUESTIONABLE"
+        },
+        {
           "player_id": 4248528,
           "name": "Christian Watson",
           "slot": "WR",
@@ -13151,21 +13166,6 @@ window.SITE_DATA = {
           "season_total": 237.2,
           "games_played": 13,
           "preseason_proj_total": 50.0,
-          "starter": true,
-          "injury": null
-        },
-        {
-          "player_id": 4685278,
-          "name": "Luther Burden III",
-          "slot": "WR",
-          "pos": "WR",
-          "pro": "CHI",
-          "proj": 12.3,
-          "actual": 0.0,
-          "season_ppg": 13.1,
-          "season_total": 169.7,
-          "games_played": 13,
-          "preseason_proj_total": 91.5,
           "starter": true,
           "injury": null
         },
@@ -13230,21 +13230,6 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4241389,
-          "name": "CeeDee Lamb",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "DAL",
-          "proj": 20.4,
-          "actual": 0.0,
-          "season_ppg": 22.6,
-          "season_total": 293.5,
-          "games_played": 13,
-          "preseason_proj_total": 317.5,
-          "starter": false,
-          "injury": "QUESTIONABLE"
-        },
-        {
           "player_id": 4432620,
           "name": "Parker Washington",
           "slot": "BE",
@@ -13271,6 +13256,21 @@ window.SITE_DATA = {
           "season_total": 142.2,
           "games_played": 13,
           "preseason_proj_total": 108.6,
+          "starter": false,
+          "injury": null
+        },
+        {
+          "player_id": 4685278,
+          "name": "Luther Burden III",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "CHI",
+          "proj": 12.3,
+          "actual": 0.0,
+          "season_ppg": 13.1,
+          "season_total": 169.7,
+          "games_played": 13,
+          "preseason_proj_total": 91.5,
           "starter": false,
           "injury": null
         },
