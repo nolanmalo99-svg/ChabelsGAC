@@ -3342,7 +3342,7 @@ window.MATCHUPS_DATA = {
           "owner": "logan rezac",
           "record": "5-9",
           "actual": 0.0,
-          "projected": 126.0,
+          "projected": 131.9,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3350,15 +3350,6 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "CIN",
               "proj": 21.5,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Omarion Hampton",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "LAC",
-              "proj": 11.0,
               "actual": 0.0,
               "injury": null
             },
@@ -3399,6 +3390,15 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
+              "name": "Jacory Croskey-Merritt",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "WSH",
+              "proj": 13.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
               "name": "Patrick Mahomes",
               "slot": "QB",
               "pos": "QB",
@@ -3408,11 +3408,11 @@ window.MATCHUPS_DATA = {
               "injury": "QUESTIONABLE"
             },
             {
-              "name": "Bears D/ST",
+              "name": "Steelers D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
-              "pro": "CHI",
-              "proj": 4.1,
+              "pro": "PIT",
+              "proj": 7.4,
               "actual": 0.0,
               "injury": null
             },
@@ -3426,7 +3426,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 64.8,
+          "bench_proj": 58.9,
           "injuries": [
             {
               "name": "Patrick Mahomes",
@@ -3444,7 +3444,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "logan rezac (5-9) at Jordan Schommer (6-8). Projected: logan rezac 126.0 - Jordan Schommer 111.3. logan rezac favored by 14.7.",
+        "blurb": "logan rezac (5-9) at Jordan Schommer (6-8). Projected: logan rezac 131.9 - Jordan Schommer 111.3. logan rezac favored by 20.6.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3509,8 +3509,8 @@ window.MATCHUPS_DATA = {
           {
             "pos": "D/ST",
             "home_proj": 5.3,
-            "away_proj": 4.1,
-            "edge": "home"
+            "away_proj": 7.4,
+            "edge": "away"
           },
           {
             "pos": "K",
@@ -3527,7 +3527,7 @@ window.MATCHUPS_DATA = {
           {
             "pos": "RB",
             "home_proj": 27.2,
-            "away_proj": 32.7,
+            "away_proj": 35.3,
             "edge": "away"
           },
           {

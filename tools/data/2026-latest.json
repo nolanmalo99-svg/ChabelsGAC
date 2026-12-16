@@ -2,7 +2,7 @@
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-15T19:20:36+00:00",
+  "generated_at": "2026-12-16T07:37:03+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -7792,7 +7792,7 @@
           "games_played": 13,
           "preseason_proj_total": 156.9,
           "starter": false,
-          "injury": "DOUBTFUL"
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4832955,
@@ -9482,7 +9482,7 @@
           "games_played": 13,
           "preseason_proj_total": 226.8,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4426354,
@@ -11390,17 +11390,17 @@
           "injury": null
         },
         {
-          "player_id": 4685382,
-          "name": "Omarion Hampton",
+          "player_id": 4575131,
+          "name": "Jacory Croskey-Merritt",
           "slot": "RB",
           "pos": "RB",
-          "pro": "LAC",
-          "proj": 11.0,
+          "pro": "WSH",
+          "proj": 13.6,
           "actual": 0.0,
-          "season_ppg": 10.3,
-          "season_total": 133.7,
+          "season_ppg": 7.9,
+          "season_total": 102.6,
           "games_played": 13,
-          "preseason_proj_total": 259.4,
+          "preseason_proj_total": 163.8,
           "starter": true,
           "injury": null
         },
@@ -11465,17 +11465,17 @@
           "injury": null
         },
         {
-          "player_id": -16003,
-          "name": "Bears D/ST",
+          "player_id": -16023,
+          "name": "Steelers D/ST",
           "slot": "D/ST",
           "pos": "D/ST",
-          "pro": "CHI",
-          "proj": 4.1,
+          "pro": "PIT",
+          "proj": 7.4,
           "actual": 0.0,
-          "season_ppg": 7.5,
-          "season_total": 60.0,
-          "games_played": 8,
-          "preseason_proj_total": 90.6,
+          "season_ppg": 8.5,
+          "season_total": 111.0,
+          "games_played": 13,
+          "preseason_proj_total": 132.7,
           "starter": true,
           "injury": null
         },
@@ -11495,17 +11495,17 @@
           "injury": null
         },
         {
-          "player_id": 4575131,
-          "name": "Jacory Croskey-Merritt",
+          "player_id": 4685382,
+          "name": "Omarion Hampton",
           "slot": "BE",
           "pos": "RB",
-          "pro": "WSH",
-          "proj": 13.6,
+          "pro": "LAC",
+          "proj": 11.0,
           "actual": 0.0,
-          "season_ppg": 7.9,
-          "season_total": 102.6,
+          "season_ppg": 10.3,
+          "season_total": 133.7,
           "games_played": 13,
-          "preseason_proj_total": 163.8,
+          "preseason_proj_total": 259.4,
           "starter": false,
           "injury": null
         },
@@ -11570,21 +11570,6 @@
           "injury": null
         },
         {
-          "player_id": -16023,
-          "name": "Steelers D/ST",
-          "slot": "BE",
-          "pos": "D/ST",
-          "pro": "PIT",
-          "proj": 7.4,
-          "actual": 0.0,
-          "season_ppg": 8.5,
-          "season_total": 111.0,
-          "games_played": 13,
-          "preseason_proj_total": 132.7,
-          "starter": false,
-          "injury": null
-        },
-        {
           "player_id": -16034,
           "name": "Texans D/ST",
           "slot": "BE",
@@ -11600,19 +11585,19 @@
           "injury": null
         },
         {
-          "player_id": 5081432,
-          "name": "Antonio Williams",
-          "slot": "IR",
-          "pos": "WR",
-          "pro": "WSH",
-          "proj": 0.0,
+          "player_id": -16003,
+          "name": "Bears D/ST",
+          "slot": "BE",
+          "pos": "D/ST",
+          "pro": "CHI",
+          "proj": 4.1,
           "actual": 0.0,
-          "season_ppg": 2.4,
-          "season_total": 7.2,
-          "games_played": 3,
-          "preseason_proj_total": 88.1,
+          "season_ppg": 7.5,
+          "season_total": 60.0,
+          "games_played": 8,
+          "preseason_proj_total": 90.6,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         }
       ],
       "draft": {
