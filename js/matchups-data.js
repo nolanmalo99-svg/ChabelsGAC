@@ -2400,7 +2400,7 @@ window.MATCHUPS_DATA = {
               "pro": "LV",
               "proj": 13.4,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Kyren Williams",
@@ -2409,7 +2409,7 @@ window.MATCHUPS_DATA = {
               "pro": "LAR",
               "proj": 14.3,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Rome Odunze",
@@ -2459,6 +2459,24 @@ window.MATCHUPS_DATA = {
           ],
           "bench_proj": 79.6,
           "injuries": [
+            {
+              "name": "Brock Bowers",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "LV",
+              "proj": 13.4,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Kyren Williams",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "LAR",
+              "proj": 14.3,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
             {
               "name": "Ollie Gordon II",
               "slot": "RB",
@@ -3088,7 +3106,7 @@ window.MATCHUPS_DATA = {
               "pro": "BAL",
               "proj": 14.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Chiefs D/ST",
@@ -3119,6 +3137,15 @@ window.MATCHUPS_DATA = {
               "proj": 0.0,
               "actual": 0.0,
               "injury": "OUT"
+            },
+            {
+              "name": "Zay Flowers",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "BAL",
+              "proj": 14.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
             }
           ]
         },
@@ -3387,7 +3414,7 @@ window.MATCHUPS_DATA = {
               "pro": "CLE",
               "proj": 11.7,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Jacory Croskey-Merritt",
@@ -3428,6 +3455,15 @@ window.MATCHUPS_DATA = {
           ],
           "bench_proj": 45.9,
           "injuries": [
+            {
+              "name": "Harold Fannin Jr.",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "CLE",
+              "proj": 11.7,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
             {
               "name": "Patrick Mahomes",
               "slot": "QB",
