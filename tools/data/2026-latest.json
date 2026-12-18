@@ -2,7 +2,7 @@
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-18T10:24:07+00:00",
+  "generated_at": "2026-12-18T17:23:16+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -5945,7 +5945,7 @@
           "slot": "FLEX",
           "pos": "WR",
           "pro": "LAC",
-          "proj": 12.9,
+          "proj": 12.8,
           "actual": 4.3,
           "season_ppg": 8.7,
           "season_total": 113.3,
@@ -7695,7 +7695,7 @@
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "SEA",
-          "proj": 9.3,
+          "proj": 9.2,
           "actual": 0.0,
           "season_ppg": 9.4,
           "season_total": 122.0,
@@ -9530,6 +9530,21 @@
           "injury": null
         },
         {
+          "player_id": 4870795,
+          "name": "Makai Lemon",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "PHI",
+          "proj": 7.7,
+          "actual": 0.0,
+          "season_ppg": 8.5,
+          "season_total": 93.3,
+          "games_played": 11,
+          "preseason_proj_total": 144.5,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4428718,
           "name": "Tre Tucker",
           "slot": "BE",
@@ -9541,21 +9556,6 @@
           "season_total": 141.3,
           "games_played": 13,
           "preseason_proj_total": 130.6,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4870795,
-          "name": "Makai Lemon",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "PHI",
-          "proj": 7.3,
-          "actual": 0.0,
-          "season_ppg": 8.5,
-          "season_total": 93.3,
-          "games_played": 11,
-          "preseason_proj_total": 144.5,
           "starter": false,
           "injury": null
         }
@@ -11597,7 +11597,7 @@
           "games_played": 13,
           "preseason_proj_total": 283.5,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         }
       ],
       "draft": {
@@ -15275,7 +15275,7 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "PHI",
-          "proj": 14.1,
+          "proj": 14.7,
           "actual": 0.0,
           "season_ppg": 10.5,
           "season_total": 137.1,
@@ -16978,7 +16978,7 @@
           "games_played": 13,
           "preseason_proj_total": 279.3,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 4432577,

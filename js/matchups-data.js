@@ -2363,7 +2363,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 67.2,
+          "bench_proj": 67.6,
           "injuries": []
         },
         "away": {
@@ -2596,7 +2596,7 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Biewen",
           "record": "7-7",
           "actual": 0.0,
-          "projected": 118.2,
+          "projected": 118.1,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -2639,7 +2639,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "SEA",
-              "proj": 9.3,
+              "proj": 9.2,
               "actual": 0.0,
               "injury": null
             },
@@ -3026,7 +3026,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 47.2,
+          "bench_proj": 47.8,
           "injuries": [
             {
               "name": "Zay Flowers",
@@ -3088,7 +3088,7 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "WR",
               "pro": "LAC",
-              "proj": 12.9,
+              "proj": 12.8,
               "actual": 4.3,
               "injury": null
             },
