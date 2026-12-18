@@ -2689,8 +2689,8 @@ window.MATCHUPS_DATA = {
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
           "record": "6-8",
-          "actual": 59.8,
-          "projected": 146.4,
+          "actual": 58.8,
+          "projected": 139.6,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2698,7 +2698,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "SF",
               "proj": 21.4,
-              "actual": 25.4,
+              "actual": 28.2,
               "injury": null
             },
             {
@@ -2743,7 +2743,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "SF",
               "proj": 23.0,
-              "actual": 21.4,
+              "actual": 22.6,
               "injury": null
             },
             {
@@ -2770,7 +2770,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "SF",
               "proj": 8.9,
-              "actual": 13.0,
+              "actual": 8.0,
               "injury": null
             }
           ],
@@ -2789,10 +2789,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 59.8,
+        "margin": 58.8,
         "winner": "Adam Schumacher",
         "phase": "recap",
-        "blurb": "Final: Adam Schumacher 59.8 - Adam Biewen 0.0. Adam Schumacher won by 59.8. Top scorers for Adam Schumacher: Christian McCaffrey (25.4), Brock Purdy (21.4)."
+        "blurb": "Final: Adam Schumacher 58.8 - Adam Biewen 0.0. Adam Schumacher won by 58.8. Top scorers for Adam Schumacher: Christian McCaffrey (28.2), Brock Purdy (22.6)."
       },
       {
         "home": {
@@ -2802,7 +2802,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Kienitz",
           "record": "6-8",
           "actual": 9.5,
-          "projected": 117.0,
+          "projected": 115.0,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2847,7 +2847,7 @@ window.MATCHUPS_DATA = {
               "pro": "SF",
               "proj": 14.3,
               "actual": 9.5,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Zach Charbonnet",
@@ -2913,6 +2913,15 @@ window.MATCHUPS_DATA = {
               "pro": "CIN",
               "proj": 21.9,
               "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Deebo Samuel Sr.",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "SF",
+              "proj": 14.3,
+              "actual": 9.5,
               "injury": "QUESTIONABLE"
             },
             {
@@ -3044,8 +3053,8 @@ window.MATCHUPS_DATA = {
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
           "record": "6-8",
-          "actual": 17.0,
-          "projected": 105.2,
+          "actual": 18.1,
+          "projected": 102.4,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -3080,7 +3089,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "LAC",
               "proj": 12.9,
-              "actual": 3.2,
+              "actual": 4.3,
               "injury": null
             },
             {
@@ -3139,7 +3148,7 @@ window.MATCHUPS_DATA = {
           "owner": "logan rezac",
           "record": "5-9",
           "actual": 8.6,
-          "projected": 122.0,
+          "projected": 120.3,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3238,10 +3247,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 8.4,
+        "margin": 9.5,
         "winner": "Jordan Schommer",
         "phase": "recap",
-        "blurb": "Final: logan rezac 8.6 - Jordan Schommer 17.0. Jordan Schommer won by 8.4. Top scorers for Jordan Schommer: George Kittle (13.8), Ladd McConkey (3.2)."
+        "blurb": "Final: logan rezac 8.6 - Jordan Schommer 18.1. Jordan Schommer won by 9.5. Top scorers for Jordan Schommer: George Kittle (13.8), Ladd McConkey (4.3)."
       }
     ]
   }
