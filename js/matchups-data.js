@@ -2279,7 +2279,7 @@ window.MATCHUPS_DATA = {
           "owner": "Isaac Douglas",
           "record": "7-7",
           "actual": 0.0,
-          "projected": 121.2,
+          "projected": 120.7,
           "starters": [
             {
               "name": "James Cook III",
@@ -2349,7 +2349,7 @@ window.MATCHUPS_DATA = {
               "slot": "K",
               "pos": "K",
               "pro": "JAX",
-              "proj": 10.2,
+              "proj": 9.7,
               "actual": 0.0,
               "injury": null
             },
@@ -2358,7 +2358,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "PHI",
-              "proj": 4.6,
+              "proj": 4.5,
               "actual": 0.0,
               "injury": null
             }
@@ -2400,7 +2400,7 @@ window.MATCHUPS_DATA = {
               "pro": "LV",
               "proj": 13.4,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Kyren Williams",
@@ -2425,7 +2425,7 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "WR",
               "pro": "PIT",
-              "proj": 11.4,
+              "proj": 11.5,
               "actual": 0.0,
               "injury": null
             },
@@ -2457,25 +2457,15 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 81.8,
-          "injuries": [
-            {
-              "name": "Brock Bowers",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "LV",
-              "proj": 13.4,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "bench_proj": 64.3,
+          "injuries": []
         },
         "played": false,
         "playoff": true,
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Evan Wieker (6-8) at Isaac Douglas (7-7). Projected: Evan Wieker 125.4 - Isaac Douglas 121.2. Evan Wieker favored by 4.2.",
+        "blurb": "Evan Wieker (6-8) at Isaac Douglas (7-7). Projected: Evan Wieker 125.4 - Isaac Douglas 120.7. Evan Wieker favored by 4.7.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -2539,13 +2529,13 @@ window.MATCHUPS_DATA = {
         "positional_edges": [
           {
             "pos": "D/ST",
-            "home_proj": 4.6,
+            "home_proj": 4.5,
             "away_proj": 7.6,
             "edge": "away"
           },
           {
             "pos": "K",
-            "home_proj": 10.2,
+            "home_proj": 9.7,
             "away_proj": 9.7,
             "edge": "even"
           },
@@ -2570,7 +2560,7 @@ window.MATCHUPS_DATA = {
           {
             "pos": "WR",
             "home_proj": 48.0,
-            "away_proj": 45.3,
+            "away_proj": 45.4,
             "edge": "home"
           }
         ],
@@ -2596,7 +2586,7 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Biewen",
           "record": "7-7",
           "actual": 0.0,
-          "projected": 118.1,
+          "projected": 117.9,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -2612,7 +2602,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "HOU",
-              "proj": 12.3,
+              "proj": 12.1,
               "actual": 0.0,
               "injury": null
             },
@@ -2774,7 +2764,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 43.8,
+          "bench_proj": 37.4,
           "injuries": [
             {
               "name": "Rhamondre Stevenson",
@@ -2802,7 +2792,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Kienitz",
           "record": "6-8",
           "actual": 9.5,
-          "projected": 115.0,
+          "projected": 114.9,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2811,7 +2801,7 @@ window.MATCHUPS_DATA = {
               "pro": "DET",
               "proj": 22.1,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Quinshon Judkins",
@@ -2820,7 +2810,7 @@ window.MATCHUPS_DATA = {
               "pro": "CLE",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Joe Burrow",
@@ -2829,7 +2819,7 @@ window.MATCHUPS_DATA = {
               "pro": "CIN",
               "proj": 21.9,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Matthew Golden",
@@ -2872,7 +2862,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "DET",
-              "proj": 6.0,
+              "proj": 5.9,
               "actual": 0.0,
               "injury": null
             },
@@ -2889,31 +2879,13 @@ window.MATCHUPS_DATA = {
           "bench_proj": 48.7,
           "injuries": [
             {
-              "name": "Jahmyr Gibbs",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "DET",
-              "proj": 22.1,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
-            {
               "name": "Quinshon Judkins",
               "slot": "RB",
               "pos": "RB",
               "pro": "CLE",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "Joe Burrow",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "CIN",
-              "proj": 21.9,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": "OUT"
             },
             {
               "name": "Deebo Samuel Sr.",
@@ -2976,7 +2948,7 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "RB",
               "pro": "PIT",
-              "proj": 15.5,
+              "proj": 15.6,
               "actual": 0.0,
               "injury": null
             },
@@ -2996,7 +2968,7 @@ window.MATCHUPS_DATA = {
               "pro": "BAL",
               "proj": 14.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Chiefs D/ST",
@@ -3027,17 +2999,7 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 47.8,
-          "injuries": [
-            {
-              "name": "Zay Flowers",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "BAL",
-              "proj": 14.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "played": true,
         "playoff": true,
@@ -3054,7 +3016,7 @@ window.MATCHUPS_DATA = {
           "owner": "Jordan Schommer",
           "record": "6-8",
           "actual": 18.1,
-          "projected": 102.4,
+          "projected": 102.3,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -3115,7 +3077,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "BUF",
-              "proj": 5.3,
+              "proj": 5.2,
               "actual": 0.0,
               "injury": null
             },
@@ -3138,7 +3100,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 70.4,
+          "bench_proj": 69.8,
           "injuries": []
         },
         "away": {
@@ -3193,7 +3155,7 @@ window.MATCHUPS_DATA = {
               "pro": "CLE",
               "proj": 13.2,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Jacory Croskey-Merritt",
@@ -3232,18 +3194,8 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 48.8,
-          "injuries": [
-            {
-              "name": "Harold Fannin Jr.",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "CLE",
-              "proj": 13.2,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "bench_proj": 50.2,
+          "injuries": []
         },
         "played": true,
         "playoff": true,

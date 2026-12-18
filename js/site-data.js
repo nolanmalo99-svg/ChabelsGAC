@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-18T17:23:16+00:00",
+  "generated_at": "2026-12-18T23:20:07+00:00",
   "current_week": 15,
   "standings": [
     {
@@ -465,7 +465,7 @@ window.SITE_DATA = {
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "MIN",
-          "proj": 5.1,
+          "proj": 4.9,
           "actual": 0.0,
           "season_ppg": 11.0,
           "season_total": 121.0,
@@ -540,7 +540,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "WR",
           "pro": "WSH",
-          "proj": 11.1,
+          "proj": 11.2,
           "actual": 0.0,
           "season_ppg": 11.3,
           "season_total": 147.5,
@@ -2422,7 +2422,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 330.5,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4429795,
@@ -2437,7 +2437,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 317.3,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4685702,
@@ -2452,7 +2452,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 49.6,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 4701936,
@@ -2520,7 +2520,7 @@ window.SITE_DATA = {
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "DET",
-          "proj": 6.0,
+          "proj": 5.9,
           "actual": 0.0,
           "season_ppg": 3.8,
           "season_total": 34.0,
@@ -4330,7 +4330,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "WR",
           "pro": "FA",
-          "proj": 6.4,
+          "proj": 0.0,
           "actual": 0.0,
           "season_ppg": 0.0,
           "season_total": 0.0,
@@ -5960,7 +5960,7 @@ window.SITE_DATA = {
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "BUF",
-          "proj": 5.3,
+          "proj": 5.2,
           "actual": 0.0,
           "season_ppg": 4.3,
           "season_total": 26.0,
@@ -6005,14 +6005,14 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "RB",
           "pro": "JAX",
-          "proj": 15.2,
+          "proj": 14.7,
           "actual": 0.0,
           "season_ppg": 13.1,
           "season_total": 169.7,
           "games_played": 13,
           "preseason_proj_total": 4.7,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 15847,
@@ -6065,14 +6065,14 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "WR",
           "pro": "HOU",
-          "proj": 6.3,
+          "proj": 6.2,
           "actual": 0.0,
           "season_ppg": 4.6,
           "season_total": 59.7,
           "games_played": 13,
           "preseason_proj_total": 0.0,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4428850,
@@ -7630,21 +7630,6 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4258173,
-          "name": "Nico Collins",
-          "slot": "WR",
-          "pos": "WR",
-          "pro": "HOU",
-          "proj": 12.3,
-          "actual": 0.0,
-          "season_ppg": 12.8,
-          "season_total": 166.8,
-          "games_played": 13,
-          "preseason_proj_total": 289.1,
-          "starter": true,
-          "injury": null
-        },
-        {
           "player_id": 4426388,
           "name": "Jameson Williams",
           "slot": "WR",
@@ -7656,6 +7641,21 @@ window.SITE_DATA = {
           "season_total": 182.9,
           "games_played": 13,
           "preseason_proj_total": 218.6,
+          "starter": true,
+          "injury": null
+        },
+        {
+          "player_id": 4258173,
+          "name": "Nico Collins",
+          "slot": "WR",
+          "pos": "WR",
+          "pro": "HOU",
+          "proj": 12.1,
+          "actual": 0.0,
+          "season_ppg": 12.8,
+          "season_total": 166.8,
+          "games_played": 13,
+          "preseason_proj_total": 289.1,
           "starter": true,
           "injury": null
         },
@@ -9430,7 +9430,7 @@ window.SITE_DATA = {
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "PHI",
-          "proj": 4.6,
+          "proj": 4.5,
           "actual": 0.0,
           "season_ppg": 3.8,
           "season_total": 19.0,
@@ -9445,7 +9445,7 @@ window.SITE_DATA = {
           "slot": "K",
           "pos": "K",
           "pro": "JAX",
-          "proj": 10.2,
+          "proj": 9.7,
           "actual": 0.0,
           "season_ppg": 10.6,
           "season_total": 138.0,
@@ -9512,7 +9512,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 143.1,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4569559,
@@ -11447,7 +11447,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 53.5,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4569618,
@@ -11560,7 +11560,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "D/ST",
           "pro": "HOU",
-          "proj": 4.8,
+          "proj": 6.2,
           "actual": 0.0,
           "season_ppg": 5.5,
           "season_total": 71.0,
@@ -13145,7 +13145,7 @@ window.SITE_DATA = {
           "slot": "WR",
           "pos": "WR",
           "pro": "JAX",
-          "proj": 14.7,
+          "proj": 13.5,
           "actual": 0.0,
           "season_ppg": 12.0,
           "season_total": 156.1,
@@ -13182,7 +13182,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 282.9,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": -16005,
@@ -15192,7 +15192,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 232.5,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4372780,
@@ -15215,7 +15215,7 @@ window.SITE_DATA = {
           "slot": "FLEX",
           "pos": "RB",
           "pro": "PIT",
-          "proj": 15.5,
+          "proj": 15.6,
           "actual": 0.0,
           "season_ppg": 14.0,
           "season_total": 181.5,
@@ -16918,7 +16918,7 @@ window.SITE_DATA = {
           "games_played": 13,
           "preseason_proj_total": 262.2,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4047650,
@@ -16926,7 +16926,7 @@ window.SITE_DATA = {
           "slot": "FLEX",
           "pos": "WR",
           "pro": "PIT",
-          "proj": 11.4,
+          "proj": 11.5,
           "actual": 0.0,
           "season_ppg": 9.9,
           "season_total": 129.1,
@@ -16966,27 +16966,12 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4360310,
-          "name": "Trevor Lawrence",
-          "slot": "BE",
-          "pos": "QB",
-          "pro": "JAX",
-          "proj": 16.4,
-          "actual": 0.0,
-          "season_ppg": 17.0,
-          "season_total": 220.9,
-          "games_played": 13,
-          "preseason_proj_total": 279.3,
-          "starter": false,
-          "injury": "OUT"
-        },
-        {
           "player_id": 4432577,
           "name": "C.J. Stroud",
           "slot": "BE",
           "pos": "QB",
           "pro": "HOU",
-          "proj": 15.3,
+          "proj": 15.2,
           "actual": 0.0,
           "season_ppg": 20.3,
           "season_total": 142.4,
@@ -17031,7 +17016,7 @@ window.SITE_DATA = {
           "slot": "BE",
           "pos": "WR",
           "pro": "JAX",
-          "proj": 10.3,
+          "proj": 9.3,
           "actual": 0.0,
           "season_ppg": 11.9,
           "season_total": 130.7,
@@ -17069,6 +17054,21 @@ window.SITE_DATA = {
           "preseason_proj_total": 115.8,
           "starter": false,
           "injury": null
+        },
+        {
+          "player_id": 4360310,
+          "name": "Trevor Lawrence",
+          "slot": "BE",
+          "pos": "QB",
+          "pro": "JAX",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 17.0,
+          "season_total": 220.9,
+          "games_played": 13,
+          "preseason_proj_total": 279.3,
+          "starter": false,
+          "injury": "OUT"
         },
         {
           "player_id": 4426515,
