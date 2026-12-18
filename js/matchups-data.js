@@ -2689,8 +2689,8 @@ window.MATCHUPS_DATA = {
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
           "record": "6-8",
-          "actual": 56.8,
-          "projected": 147.9,
+          "actual": 59.8,
+          "projected": 146.4,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2698,7 +2698,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "SF",
               "proj": 21.4,
-              "actual": 24.1,
+              "actual": 25.4,
               "injury": null
             },
             {
@@ -2743,7 +2743,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "SF",
               "proj": 23.0,
-              "actual": 20.7,
+              "actual": 21.4,
               "injury": null
             },
             {
@@ -2770,7 +2770,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "SF",
               "proj": 8.9,
-              "actual": 12.0,
+              "actual": 13.0,
               "injury": null
             }
           ],
@@ -2789,10 +2789,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 56.8,
+        "margin": 59.8,
         "winner": "Adam Schumacher",
         "phase": "recap",
-        "blurb": "Final: Adam Schumacher 56.8 - Adam Biewen 0.0. Adam Schumacher won by 56.8. Top scorers for Adam Schumacher: Christian McCaffrey (24.1), Brock Purdy (20.7)."
+        "blurb": "Final: Adam Schumacher 59.8 - Adam Biewen 0.0. Adam Schumacher won by 59.8. Top scorers for Adam Schumacher: Christian McCaffrey (25.4), Brock Purdy (21.4)."
       },
       {
         "home": {
@@ -2801,7 +2801,7 @@ window.MATCHUPS_DATA = {
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
           "record": "6-8",
-          "actual": 7.9,
+          "actual": 9.5,
           "projected": 117.0,
           "starters": [
             {
@@ -2846,7 +2846,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "SF",
               "proj": 14.3,
-              "actual": 7.9,
+              "actual": 9.5,
               "injury": null
             },
             {
@@ -3032,10 +3032,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 7.9,
+        "margin": 9.5,
         "winner": "Brady Kienitz",
         "phase": "recap",
-        "blurb": "Final: Peter Lundquist 0.0 - Brady Kienitz 7.9. Brady Kienitz won by 7.9. Top scorers for Brady Kienitz: Deebo Samuel Sr. (7.9), Jahmyr Gibbs (0.0)."
+        "blurb": "Final: Peter Lundquist 0.0 - Brady Kienitz 9.5. Brady Kienitz won by 9.5. Top scorers for Brady Kienitz: Deebo Samuel Sr. (9.5), Jahmyr Gibbs (0.0)."
       },
       {
         "home": {
@@ -3044,8 +3044,8 @@ window.MATCHUPS_DATA = {
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
           "record": "6-8",
-          "actual": 14.8,
-          "projected": 105.9,
+          "actual": 17.0,
+          "projected": 105.2,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -3089,7 +3089,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "SF",
               "proj": 14.1,
-              "actual": 11.6,
+              "actual": 13.8,
               "injury": null
             },
             {
@@ -3138,8 +3138,8 @@ window.MATCHUPS_DATA = {
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
           "record": "5-9",
-          "actual": 5.9,
-          "projected": 120.5,
+          "actual": 8.6,
+          "projected": 122.0,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3156,7 +3156,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "LAC",
               "proj": 11.6,
-              "actual": 5.9,
+              "actual": 8.6,
               "injury": null
             },
             {
@@ -3238,10 +3238,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 8.9,
+        "margin": 8.4,
         "winner": "Jordan Schommer",
         "phase": "recap",
-        "blurb": "Final: logan rezac 5.9 - Jordan Schommer 14.8. Jordan Schommer won by 8.9. Top scorers for Jordan Schommer: George Kittle (11.6), Ladd McConkey (3.2)."
+        "blurb": "Final: logan rezac 8.6 - Jordan Schommer 17.0. Jordan Schommer won by 8.4. Top scorers for Jordan Schommer: George Kittle (13.8), Ladd McConkey (3.2)."
       }
     ]
   }
