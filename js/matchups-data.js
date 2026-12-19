@@ -2279,7 +2279,7 @@ window.MATCHUPS_DATA = {
           "owner": "Isaac Douglas",
           "record": "7-7",
           "actual": 0.0,
-          "projected": 120.7,
+          "projected": 120.6,
           "starters": [
             {
               "name": "James Cook III",
@@ -2313,7 +2313,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "NYG",
-              "proj": 13.7,
+              "proj": 13.6,
               "actual": 0.0,
               "injury": null
             },
@@ -2465,7 +2465,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Evan Wieker (6-8) at Isaac Douglas (7-7). Projected: Evan Wieker 125.4 - Isaac Douglas 120.7. Evan Wieker favored by 4.7.",
+        "blurb": "Evan Wieker (6-8) at Isaac Douglas (7-7). Projected: Evan Wieker 125.4 - Isaac Douglas 120.6. Evan Wieker favored by 4.8.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -2559,7 +2559,7 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "WR",
-            "home_proj": 48.0,
+            "home_proj": 47.9,
             "away_proj": 45.4,
             "edge": "home"
           }
@@ -2620,7 +2620,7 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "NYG",
-              "proj": 12.5,
+              "proj": 12.4,
               "actual": 0.0,
               "injury": null
             },
@@ -2670,7 +2670,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 58.4,
+          "bench_proj": 70.9,
           "injuries": []
         },
         "away": {
@@ -2680,7 +2680,7 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Schumacher",
           "record": "6-8",
           "actual": 58.8,
-          "projected": 139.6,
+          "projected": 139.5,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2792,14 +2792,14 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Kienitz",
           "record": "6-8",
           "actual": 9.5,
-          "projected": 114.9,
+          "projected": 115.9,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
               "slot": "RB",
               "pos": "RB",
               "pro": "DET",
-              "proj": 22.1,
+              "proj": 23.1,
               "actual": 0.0,
               "injury": null
             },
@@ -2862,7 +2862,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "DET",
-              "proj": 5.9,
+              "proj": 6.0,
               "actual": 0.0,
               "injury": null
             },
@@ -2921,7 +2921,7 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "IND",
-              "proj": 20.2,
+              "proj": 20.1,
               "actual": 0.0,
               "injury": null
             },
@@ -3077,7 +3077,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "BUF",
-              "proj": 5.2,
+              "proj": 5.1,
               "actual": 0.0,
               "injury": null
             },
@@ -3110,7 +3110,7 @@ window.MATCHUPS_DATA = {
           "owner": "logan rezac",
           "record": "5-9",
           "actual": 8.6,
-          "projected": 120.3,
+          "projected": 120.4,
           "starters": [
             {
               "name": "Ja'Marr Chase",
