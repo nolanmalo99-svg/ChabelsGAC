@@ -2279,7 +2279,7 @@ window.MATCHUPS_DATA = {
           "owner": "Isaac Douglas",
           "record": "7-7",
           "actual": 133.3,
-          "projected": 136.7,
+          "projected": 136.0,
           "starters": [
             {
               "name": "James Cook III",
@@ -2475,7 +2475,7 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Biewen",
           "record": "7-7",
           "actual": 112.9,
-          "projected": 114.3,
+          "projected": 114.0,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -2569,7 +2569,7 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Schumacher",
           "record": "6-8",
           "actual": 134.7,
-          "projected": 149.4,
+          "projected": 149.1,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2670,8 +2670,8 @@ window.MATCHUPS_DATA = {
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
           "record": "6-8",
-          "actual": 105.0,
-          "projected": 107.4,
+          "actual": 105.7,
+          "projected": 107.6,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -2697,7 +2697,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "MIN",
               "proj": 10.4,
-              "actual": 4.7,
+              "actual": 6.4,
               "injury": null
             },
             {
@@ -2742,7 +2742,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "DET",
               "proj": 6.0,
-              "actual": 18.0,
+              "actual": 17.0,
               "injury": null
             },
             {
@@ -2892,10 +2892,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 22.1,
+        "margin": 22.8,
         "winner": "Brady Kienitz",
         "phase": "recap",
-        "blurb": "Final: Peter Lundquist 82.9 - Brady Kienitz 105.0. Brady Kienitz won by 22.1. Top scorers for Brady Kienitz: Jahmyr Gibbs (29.5), Lions D/ST (18.0)."
+        "blurb": "Final: Peter Lundquist 82.9 - Brady Kienitz 105.7. Brady Kienitz won by 22.8. Top scorers for Brady Kienitz: Jahmyr Gibbs (29.5), Lions D/ST (17.0)."
       },
       {
         "home": {
@@ -2904,8 +2904,8 @@ window.MATCHUPS_DATA = {
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
           "record": "6-8",
-          "actual": 87.3,
-          "projected": 98.5,
+          "actual": 88.0,
+          "projected": 98.8,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -2958,7 +2958,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "MIN",
               "proj": 14.4,
-              "actual": 13.1,
+              "actual": 13.8,
               "injury": null
             },
             {
@@ -3108,10 +3108,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 9.9,
+        "margin": 9.2,
         "winner": "logan rezac",
         "phase": "recap",
-        "blurb": "Final: logan rezac 97.2 - Jordan Schommer 87.3. logan rezac won by 9.9. Top scorers for logan rezac: Ja'Marr Chase (27.1), Harold Fannin Jr. (18.4)."
+        "blurb": "Final: logan rezac 97.2 - Jordan Schommer 88.0. logan rezac won by 9.2. Top scorers for logan rezac: Ja'Marr Chase (27.1), Harold Fannin Jr. (18.4)."
       }
     ]
   }
