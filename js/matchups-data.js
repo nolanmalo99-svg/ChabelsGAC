@@ -2568,8 +2568,8 @@ window.MATCHUPS_DATA = {
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
           "record": "6-8",
-          "actual": 135.7,
-          "projected": 149.2,
+          "actual": 147.9,
+          "projected": 149.9,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2613,7 +2613,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "NE",
               "proj": 13.6,
-              "actual": 0.0,
+              "actual": 12.2,
               "injury": null
             },
             {
@@ -2658,10 +2658,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 22.8,
+        "margin": 35.0,
         "winner": "Adam Schumacher",
         "phase": "recap",
-        "blurb": "Final: Adam Schumacher 135.7 - Adam Biewen 112.9. Adam Schumacher won by 22.8. Top scorers for Adam Schumacher: DJ Moore (29.3), Christian McCaffrey (28.2)."
+        "blurb": "Final: Adam Schumacher 147.9 - Adam Biewen 112.9. Adam Schumacher won by 35.0. Top scorers for Adam Schumacher: DJ Moore (29.3), Christian McCaffrey (28.2)."
       },
       {
         "home": {
@@ -2783,8 +2783,8 @@ window.MATCHUPS_DATA = {
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
           "record": "6-8",
-          "actual": 82.9,
-          "projected": 91.2,
+          "actual": 92.9,
+          "projected": 92.6,
           "starters": [
             {
               "name": "Jonathan Taylor",
@@ -2846,7 +2846,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "KC",
               "proj": 8.3,
-              "actual": 0.0,
+              "actual": 10.0,
               "injury": null
             },
             {
@@ -2892,10 +2892,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 28.4,
+        "margin": 18.4,
         "winner": "Brady Kienitz",
         "phase": "recap",
-        "blurb": "Final: Peter Lundquist 82.9 - Brady Kienitz 111.3. Brady Kienitz won by 28.4. Top scorers for Brady Kienitz: Jahmyr Gibbs (30.2), Lions D/ST (19.0)."
+        "blurb": "Final: Peter Lundquist 92.9 - Brady Kienitz 111.3. Brady Kienitz won by 18.4. Top scorers for Brady Kienitz: Jahmyr Gibbs (30.2), Lions D/ST (19.0)."
       },
       {
         "home": {
@@ -2904,8 +2904,8 @@ window.MATCHUPS_DATA = {
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
           "record": "6-8",
-          "actual": 93.0,
-          "projected": 102.5,
+          "actual": 95.7,
+          "projected": 97.1,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -2922,7 +2922,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "KC",
               "proj": 9.6,
-              "actual": 0.0,
+              "actual": 2.7,
               "injury": null
             },
             {
@@ -3008,8 +3008,8 @@ window.MATCHUPS_DATA = {
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
           "record": "5-9",
-          "actual": 97.2,
-          "projected": 115.4,
+          "actual": 102.1,
+          "projected": 104.8,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3071,7 +3071,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "KC",
               "proj": 18.2,
-              "actual": 0.0,
+              "actual": 4.9,
               "injury": null
             },
             {
@@ -3108,10 +3108,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 4.2,
+        "margin": 6.4,
         "winner": "logan rezac",
         "phase": "recap",
-        "blurb": "Final: logan rezac 97.2 - Jordan Schommer 93.0. logan rezac won by 4.2. Top scorers for logan rezac: Ja'Marr Chase (27.1), Harold Fannin Jr. (18.4)."
+        "blurb": "Final: logan rezac 102.1 - Jordan Schommer 95.7. logan rezac won by 6.4. Top scorers for logan rezac: Ja'Marr Chase (27.1), Harold Fannin Jr. (18.4)."
       }
     ]
   }
