@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-22T21:14:10+00:00",
+  "generated_at": "2026-12-23T04:48:59+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -547,7 +547,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 160.8,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4372016,
@@ -2452,7 +2452,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 216.3,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4701936,
@@ -13140,19 +13140,19 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4432620,
-          "name": "Parker Washington",
+          "player_id": 4248528,
+          "name": "Christian Watson",
           "slot": "WR",
           "pos": "WR",
-          "pro": "JAX",
-          "proj": 16.7,
+          "pro": "GB",
+          "proj": 16.3,
           "actual": 0.0,
-          "season_ppg": 11.7,
-          "season_total": 164.4,
+          "season_ppg": 18.2,
+          "season_total": 254.8,
           "games_played": 14,
-          "preseason_proj_total": 44.4,
+          "preseason_proj_total": 50.0,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4036133,
@@ -13167,7 +13167,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 184.5,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4047365,
@@ -13215,17 +13215,17 @@ window.SITE_DATA = {
           "injury": null
         },
         {
-          "player_id": 4248528,
-          "name": "Christian Watson",
+          "player_id": 4432620,
+          "name": "Parker Washington",
           "slot": "BE",
           "pos": "WR",
-          "pro": "GB",
-          "proj": 16.3,
+          "pro": "JAX",
+          "proj": 16.7,
           "actual": 0.0,
-          "season_ppg": 18.2,
-          "season_total": 254.8,
+          "season_ppg": 11.7,
+          "season_total": 164.4,
           "games_played": 14,
-          "preseason_proj_total": 50.0,
+          "preseason_proj_total": 44.4,
           "starter": false,
           "injury": null
         },
@@ -15267,7 +15267,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 223.0,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 3912547,

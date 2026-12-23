@@ -2409,7 +2409,7 @@ window.MATCHUPS_DATA = {
           "owner": "Austin Carter",
           "record": "11-3",
           "actual": 0.0,
-          "projected": 142.2,
+          "projected": 141.8,
           "starters": [
             {
               "name": "CeeDee Lamb",
@@ -2439,13 +2439,13 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Parker Washington",
+              "name": "Christian Watson",
               "slot": "WR",
               "pos": "WR",
-              "pro": "JAX",
-              "proj": 16.7,
+              "pro": "GB",
+              "proj": 16.3,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Tony Pollard",
@@ -2472,7 +2472,7 @@ window.MATCHUPS_DATA = {
               "pro": "MIN",
               "proj": 11.6,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Spencer Shrader",
@@ -2493,7 +2493,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 86.0,
+          "bench_proj": 86.4,
           "injuries": [
             {
               "name": "Josh Jacobs",
@@ -2501,6 +2501,24 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "GB",
               "proj": 15.9,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Christian Watson",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "GB",
+              "proj": 16.3,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "T.J. Hockenson",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "MIN",
+              "proj": 11.6,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
@@ -2605,7 +2623,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Isaac Douglas (7-7) at Austin Carter (11-3). Projected: Isaac Douglas 126.1 - Austin Carter 142.2. Austin Carter favored by 16.1.",
+        "blurb": "Isaac Douglas (7-7) at Austin Carter (11-3). Projected: Isaac Douglas 126.1 - Austin Carter 141.8. Austin Carter favored by 15.7.",
         "home_form": {
           "record_last_n": "3-0",
           "games_considered": 3,
@@ -2699,7 +2717,7 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "WR",
-            "home_proj": 36.2,
+            "home_proj": 35.8,
             "away_proj": 49.1,
             "edge": "away"
           }
@@ -3378,7 +3396,7 @@ window.MATCHUPS_DATA = {
               "pro": "MIN",
               "proj": 10.5,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Matthew Golden",
@@ -3443,6 +3461,15 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "CIN",
               "proj": 19.2,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Aaron Jones Sr.",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "MIN",
+              "proj": 10.5,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
