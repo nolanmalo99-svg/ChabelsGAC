@@ -2409,7 +2409,7 @@ window.MATCHUPS_DATA = {
           "owner": "Austin Carter",
           "record": "11-3",
           "actual": 0.0,
-          "projected": 142.9,
+          "projected": 143.8,
           "starters": [
             {
               "name": "CeeDee Lamb",
@@ -2421,20 +2421,20 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Josh Jacobs",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "GB",
-              "proj": 15.9,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
-            {
               "name": "Josh Allen",
               "slot": "QB",
               "pos": "QB",
               "pro": "BUF",
               "proj": 20.8,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Parker Washington",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "JAX",
+              "proj": 16.7,
               "actual": 0.0,
               "injury": null
             },
@@ -2445,7 +2445,7 @@ window.MATCHUPS_DATA = {
               "pro": "GB",
               "proj": 16.3,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Tony Pollard",
@@ -2493,27 +2493,8 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 86.4,
-          "injuries": [
-            {
-              "name": "Josh Jacobs",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "GB",
-              "proj": 15.9,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "Christian Watson",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "GB",
-              "proj": 16.3,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "bench_proj": 85.6,
+          "injuries": []
         },
         "away": {
           "teamId": 7,
@@ -2614,7 +2595,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Isaac Douglas (7-7) at Austin Carter (11-3). Projected: Isaac Douglas 126.5 - Austin Carter 142.9. Austin Carter favored by 16.4.",
+        "blurb": "Isaac Douglas (7-7) at Austin Carter (11-3). Projected: Isaac Douglas 126.5 - Austin Carter 143.8. Austin Carter favored by 17.3.",
         "home_form": {
           "record_last_n": "3-0",
           "games_considered": 3,
@@ -2696,7 +2677,7 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "RB",
-            "home_proj": 56.9,
+            "home_proj": 41.0,
             "away_proj": 31.9,
             "edge": "home"
           },
@@ -2708,9 +2689,9 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "WR",
-            "home_proj": 35.9,
+            "home_proj": 52.6,
             "away_proj": 49.2,
-            "edge": "away"
+            "edge": "home"
           }
         ],
         "revenge": {
@@ -2820,7 +2801,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 81.1,
+          "bench_proj": 82.8,
           "injuries": [
             {
               "name": "Amon-Ra St. Brown",
@@ -3398,7 +3379,7 @@ window.MATCHUPS_DATA = {
               "pro": "CIN",
               "proj": 19.5,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Aaron Jones Sr.",
@@ -3407,7 +3388,7 @@ window.MATCHUPS_DATA = {
               "pro": "MIN",
               "proj": 10.5,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Matthew Golden",
@@ -3466,24 +3447,6 @@ window.MATCHUPS_DATA = {
           ],
           "bench_proj": 38.7,
           "injuries": [
-            {
-              "name": "Joe Burrow",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "CIN",
-              "proj": 19.5,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "Aaron Jones Sr.",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "MIN",
-              "proj": 10.5,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
             {
               "name": "Deebo Samuel Sr.",
               "slot": "WR",
@@ -3660,7 +3623,7 @@ window.MATCHUPS_DATA = {
             "pro": "CIN",
             "proj": 19.5,
             "actual": 0.0,
-            "injury": "QUESTIONABLE",
+            "injury": null,
             "owner": "Brady Kienitz"
           },
           {
