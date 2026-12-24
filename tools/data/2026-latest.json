@@ -2,7 +2,7 @@
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-23T21:04:04+00:00",
+  "generated_at": "2026-12-24T04:54:29+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -2490,7 +2490,7 @@
           "slot": "TE",
           "pos": "TE",
           "pro": "SEA",
-          "proj": 7.1,
+          "proj": 7.2,
           "actual": 0.0,
           "season_ppg": 8.9,
           "season_total": 26.6,
@@ -2505,7 +2505,7 @@
           "slot": "FLEX",
           "pos": "RB",
           "pro": "SEA",
-          "proj": 15.7,
+          "proj": 0.0,
           "actual": 0.0,
           "season_ppg": 6.1,
           "season_total": 86.0,
@@ -2560,21 +2560,6 @@
           "injury": null
         },
         {
-          "player_id": 3929630,
-          "name": "Saquon Barkley",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "PHI",
-          "proj": 12.4,
-          "actual": 0.0,
-          "season_ppg": 7.9,
-          "season_total": 110.4,
-          "games_played": 14,
-          "preseason_proj_total": 326.0,
-          "starter": false,
-          "injury": "INJURY_RESERVE"
-        },
-        {
           "player_id": 4685702,
           "name": "Quinshon Judkins",
           "slot": "BE",
@@ -2588,21 +2573,6 @@
           "preseason_proj_total": 49.6,
           "starter": false,
           "injury": "QUESTIONABLE"
-        },
-        {
-          "player_id": 16800,
-          "name": "Davante Adams",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "LAR",
-          "proj": 11.8,
-          "actual": 0.0,
-          "season_ppg": 7.3,
-          "season_total": 102.0,
-          "games_played": 14,
-          "preseason_proj_total": 257.1,
-          "starter": false,
-          "injury": "INJURY_RESERVE"
         },
         {
           "player_id": 15818,
@@ -2646,6 +2616,36 @@
           "season_total": 23.8,
           "games_played": 14,
           "preseason_proj_total": 275.6,
+          "starter": false,
+          "injury": "INJURY_RESERVE"
+        },
+        {
+          "player_id": 16800,
+          "name": "Davante Adams",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "LAR",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 7.3,
+          "season_total": 102.0,
+          "games_played": 14,
+          "preseason_proj_total": 257.1,
+          "starter": false,
+          "injury": "INJURY_RESERVE"
+        },
+        {
+          "player_id": 3929630,
+          "name": "Saquon Barkley",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "PHI",
+          "proj": 0.0,
+          "actual": 0.0,
+          "season_ppg": 7.9,
+          "season_total": 110.4,
+          "games_played": 14,
+          "preseason_proj_total": 326.0,
           "starter": false,
           "injury": "INJURY_RESERVE"
         }
@@ -4232,7 +4232,7 @@
           "games_played": 14,
           "preseason_proj_total": 173.1,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": -16025,
@@ -4322,7 +4322,7 @@
           "games_played": 9,
           "preseason_proj_total": 141.7,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 2576925,
@@ -4367,7 +4367,7 @@
           "games_played": 5,
           "preseason_proj_total": 33.9,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         }
       ],
       "draft": {
@@ -5900,7 +5900,7 @@
           "slot": "WR",
           "pos": "WR",
           "pro": "CAR",
-          "proj": 13.6,
+          "proj": 13.7,
           "actual": 0.0,
           "season_ppg": 17.0,
           "season_total": 238.4,
@@ -5997,7 +5997,7 @@
           "games_played": 14,
           "preseason_proj_total": 4.7,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 2577417,
@@ -7605,7 +7605,7 @@
           "slot": "RB",
           "pos": "RB",
           "pro": "LAR",
-          "proj": 15.9,
+          "proj": 16.4,
           "actual": 0.0,
           "season_ppg": 13.8,
           "season_total": 192.5,
@@ -7800,7 +7800,7 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "LAR",
-          "proj": 1.4,
+          "proj": 3.9,
           "actual": 0.0,
           "season_ppg": 2.8,
           "season_total": 14.0,
@@ -9515,6 +9515,21 @@
           "injury": null
         },
         {
+          "player_id": 4870795,
+          "name": "Makai Lemon",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "PHI",
+          "proj": 8.0,
+          "actual": 0.0,
+          "season_ppg": 8.6,
+          "season_total": 103.7,
+          "games_played": 12,
+          "preseason_proj_total": 144.5,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4360248,
           "name": "Kyle Pitts Sr.",
           "slot": "BE",
@@ -9528,21 +9543,6 @@
           "preseason_proj_total": 143.1,
           "starter": false,
           "injury": "QUESTIONABLE"
-        },
-        {
-          "player_id": 4870795,
-          "name": "Makai Lemon",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "PHI",
-          "proj": 7.5,
-          "actual": 0.0,
-          "season_ppg": 8.6,
-          "season_total": 103.7,
-          "games_played": 12,
-          "preseason_proj_total": 144.5,
-          "starter": false,
-          "injury": null
         },
         {
           "player_id": 4569559,
@@ -11470,7 +11470,7 @@
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "PIT",
-          "proj": 6.4,
+          "proj": 6.3,
           "actual": 0.0,
           "season_ppg": 8.6,
           "season_total": 121.0,
@@ -13167,7 +13167,7 @@
           "games_played": 14,
           "preseason_proj_total": 184.5,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4047365,
@@ -13302,7 +13302,7 @@
           "games_played": 12,
           "preseason_proj_total": 161.3,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4431459,
@@ -15170,7 +15170,7 @@
           "slot": "WR",
           "pos": "WR",
           "pro": "PHI",
-          "proj": 15.1,
+          "proj": 15.8,
           "actual": 0.0,
           "season_ppg": 11.2,
           "season_total": 157.0,
@@ -15275,7 +15275,7 @@
           "slot": "BE",
           "pos": "QB",
           "pro": "SEA",
-          "proj": 12.8,
+          "proj": 12.9,
           "actual": 0.0,
           "season_ppg": 17.5,
           "season_total": 52.4,
@@ -15312,7 +15312,7 @@
           "games_played": 14,
           "preseason_proj_total": 104.8,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4686468,
@@ -16866,7 +16866,7 @@
           "slot": "RB",
           "pos": "RB",
           "pro": "LAR",
-          "proj": 9.2,
+          "proj": 9.4,
           "actual": 0.0,
           "season_ppg": 14.3,
           "season_total": 200.7,
@@ -16918,7 +16918,7 @@
           "games_played": 14,
           "preseason_proj_total": 262.2,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4047650,

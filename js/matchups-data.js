@@ -2472,7 +2472,7 @@ window.MATCHUPS_DATA = {
               "pro": "MIN",
               "proj": 11.6,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Spencer Shrader",
@@ -2510,15 +2510,6 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "GB",
               "proj": 16.3,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "T.J. Hockenson",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "MIN",
-              "proj": 11.6,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
@@ -2615,7 +2606,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 66.0,
+          "bench_proj": 66.5,
           "injuries": []
         },
         "played": false,
@@ -2894,7 +2885,7 @@ window.MATCHUPS_DATA = {
               "pro": "NE",
               "proj": 15.8,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Brock Purdy",
@@ -2934,7 +2925,17 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 51.0,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Rhamondre Stevenson",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "NE",
+              "proj": 15.8,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": false,
         "playoff": true,
@@ -3062,7 +3063,7 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Biewen",
           "record": "7-7",
           "actual": 0.0,
-          "projected": 117.1,
+          "projected": 117.6,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -3123,7 +3124,7 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "LAR",
-              "proj": 15.9,
+              "proj": 16.4,
               "actual": 0.0,
               "injury": null
             },
@@ -3146,7 +3147,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 45.4,
+          "bench_proj": 47.9,
           "injuries": []
         },
         "away": {
@@ -3156,7 +3157,7 @@ window.MATCHUPS_DATA = {
           "owner": "Evan Wieker",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 117.7,
+          "projected": 117.8,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -3183,14 +3184,14 @@ window.MATCHUPS_DATA = {
               "pro": "LV",
               "proj": 16.7,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Kyren Williams",
               "slot": "RB",
               "pos": "RB",
               "pro": "LAR",
-              "proj": 9.2,
+              "proj": 9.4,
               "actual": 0.0,
               "injury": null
             },
@@ -3241,14 +3242,24 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 90.5,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Brock Bowers",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "LV",
+              "proj": 16.7,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": false,
         "playoff": true,
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Evan Wieker (6-8) at Adam Biewen (7-7). Projected: Evan Wieker 117.7 - Adam Biewen 117.1. Evan Wieker favored by 0.6.",
+        "blurb": "Evan Wieker (6-8) at Adam Biewen (7-7). Projected: Evan Wieker 117.8 - Adam Biewen 117.6. Evan Wieker favored by 0.2.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -3305,7 +3316,7 @@ window.MATCHUPS_DATA = {
             "pro": "LV",
             "proj": 16.7,
             "actual": 0.0,
-            "injury": null,
+            "injury": "QUESTIONABLE",
             "owner": "Evan Wieker"
           }
         ],
@@ -3330,8 +3341,8 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "RB",
-            "home_proj": 46.2,
-            "away_proj": 28.1,
+            "home_proj": 46.7,
+            "away_proj": 28.3,
             "edge": "home"
           },
           {
@@ -3369,7 +3380,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Kienitz",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 125.2,
+          "projected": 109.6,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -3421,7 +3432,7 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "RB",
               "pro": "SEA",
-              "proj": 15.7,
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
@@ -3448,12 +3459,12 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "SEA",
-              "proj": 7.1,
+              "proj": 7.2,
               "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 62.9,
+          "bench_proj": 38.7,
           "injuries": [
             {
               "name": "Joe Burrow",
@@ -3487,7 +3498,7 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "RB",
               "pro": "SEA",
-              "proj": 15.7,
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
@@ -3570,7 +3581,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "PIT",
-              "proj": 6.4,
+              "proj": 6.3,
               "actual": 0.0,
               "injury": null
             },
@@ -3602,7 +3613,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "logan rezac (5-9) at Brady Kienitz (6-8). Projected: logan rezac 116.6 - Brady Kienitz 125.2. Brady Kienitz favored by 8.6.",
+        "blurb": "logan rezac (5-9) at Brady Kienitz (6-8). Projected: logan rezac 116.6 - Brady Kienitz 109.6. logan rezac favored by 7.0.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3667,7 +3678,7 @@ window.MATCHUPS_DATA = {
           {
             "pos": "D/ST",
             "home_proj": 7.1,
-            "away_proj": 6.4,
+            "away_proj": 6.3,
             "edge": "even"
           },
           {
@@ -3684,13 +3695,13 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "RB",
-            "home_proj": 52.7,
+            "home_proj": 37.0,
             "away_proj": 25.1,
             "edge": "home"
           },
           {
             "pos": "TE",
-            "home_proj": 7.1,
+            "home_proj": 7.2,
             "away_proj": 11.6,
             "edge": "away"
           },
@@ -3723,7 +3734,7 @@ window.MATCHUPS_DATA = {
           "owner": "Peter Lundquist",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 114.9,
+          "projected": 115.7,
           "starters": [
             {
               "name": "Jonathan Taylor",
@@ -3739,7 +3750,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "PHI",
-              "proj": 15.1,
+              "proj": 15.8,
               "actual": 0.0,
               "injury": null
             },
@@ -3807,7 +3818,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 54.0,
+          "bench_proj": 54.1,
           "injuries": []
         },
         "away": {
@@ -3842,7 +3853,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "CAR",
-              "proj": 13.6,
+              "proj": 13.7,
               "actual": 0.0,
               "injury": null
             },
@@ -3919,7 +3930,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Jordan Schommer (6-8) at Peter Lundquist (6-8). Projected: Jordan Schommer 104.4 - Peter Lundquist 114.9. Peter Lundquist favored by 10.5.",
+        "blurb": "Jordan Schommer (6-8) at Peter Lundquist (6-8). Projected: Jordan Schommer 104.4 - Peter Lundquist 115.7. Peter Lundquist favored by 11.3.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -3974,7 +3985,7 @@ window.MATCHUPS_DATA = {
             "slot": "WR",
             "pos": "WR",
             "pro": "PHI",
-            "proj": 15.1,
+            "proj": 15.8,
             "actual": 0.0,
             "injury": null,
             "owner": "Peter Lundquist"
@@ -4013,8 +4024,8 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "WR",
-            "home_proj": 40.7,
-            "away_proj": 35.8,
+            "home_proj": 41.4,
+            "away_proj": 35.9,
             "edge": "home"
           }
         ],
