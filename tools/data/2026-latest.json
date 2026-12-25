@@ -2,7 +2,7 @@
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-25T15:28:15+00:00",
+  "generated_at": "2026-12-25T21:06:09+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -361,7 +361,7 @@
           "pos": "QB",
           "pro": "GB",
           "proj": 17.8,
-          "actual": 0.0,
+          "actual": 15.2,
           "season_ppg": 21.6,
           "season_total": 194.7,
           "games_played": 9,
@@ -532,7 +532,7 @@
           "games_played": 14,
           "preseason_proj_total": 235.1,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 2976212,
@@ -2437,7 +2437,7 @@
           "games_played": 14,
           "preseason_proj_total": 49.6,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 3042519,
@@ -2461,7 +2461,7 @@
           "pos": "WR",
           "pro": "GB",
           "proj": 16.5,
-          "actual": 0.0,
+          "actual": 16.5,
           "season_ppg": 17.2,
           "season_total": 240.2,
           "games_played": 14,
@@ -2470,19 +2470,19 @@
           "injury": null
         },
         {
-          "player_id": 3126486,
-          "name": "Deebo Samuel Sr.",
+          "player_id": 15818,
+          "name": "Keenan Allen",
           "slot": "WR",
           "pos": "WR",
           "pro": "SF",
-          "proj": 12.6,
+          "proj": 6.2,
           "actual": 0.0,
-          "season_ppg": 9.6,
-          "season_total": 134.6,
-          "games_played": 14,
-          "preseason_proj_total": 203.1,
+          "season_ppg": 8.8,
+          "season_total": 105.4,
+          "games_played": 12,
+          "preseason_proj_total": 212.6,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4576297,
@@ -2536,7 +2536,7 @@
           "pos": "K",
           "pro": "CHI",
           "proj": 9.7,
-          "actual": 0.0,
+          "actual": 3.0,
           "season_ppg": 8.4,
           "season_total": 42.0,
           "games_played": 5,
@@ -2560,19 +2560,19 @@
           "injury": null
         },
         {
-          "player_id": 15818,
-          "name": "Keenan Allen",
+          "player_id": 3126486,
+          "name": "Deebo Samuel Sr.",
           "slot": "BE",
           "pos": "WR",
           "pro": "SF",
-          "proj": 6.2,
+          "proj": 12.6,
           "actual": 0.0,
-          "season_ppg": 8.8,
-          "season_total": 105.4,
-          "games_played": 12,
-          "preseason_proj_total": 212.6,
+          "season_ppg": 9.6,
+          "season_total": 134.6,
+          "games_played": 14,
+          "preseason_proj_total": 203.1,
           "starter": false,
-          "injury": null
+          "injury": "OUT"
         },
         {
           "player_id": 3116365,
@@ -5877,7 +5877,7 @@
           "games_played": 14,
           "preseason_proj_total": 339.4,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 3068267,
@@ -9326,7 +9326,7 @@
           "pos": "QB",
           "pro": "CHI",
           "proj": 19.7,
-          "actual": 0.0,
+          "actual": 7.6,
           "season_ppg": 15.8,
           "season_total": 220.6,
           "games_played": 14,
@@ -9356,7 +9356,7 @@
           "pos": "RB",
           "pro": "CHI",
           "proj": 15.9,
-          "actual": 0.0,
+          "actual": 22.0,
           "season_ppg": 15.3,
           "season_total": 214.9,
           "games_played": 14,
@@ -9476,13 +9476,13 @@
           "pos": "RB",
           "pro": "CHI",
           "proj": 11.2,
-          "actual": 0.0,
+          "actual": 8.3,
           "season_ppg": 8.2,
           "season_total": 106.1,
           "games_played": 13,
           "preseason_proj_total": 51.6,
           "starter": false,
-          "injury": null
+          "injury": "OUT"
         },
         {
           "player_id": 12483,
@@ -9527,7 +9527,7 @@
           "games_played": 14,
           "preseason_proj_total": 143.1,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4870795,
@@ -11432,7 +11432,7 @@
           "games_played": 14,
           "preseason_proj_total": 267.4,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 5083076,
@@ -11576,7 +11576,7 @@
           "pos": "D/ST",
           "pro": "CHI",
           "proj": 4.9,
-          "actual": 0.0,
+          "actual": 8.0,
           "season_ppg": 6.8,
           "season_total": 61.0,
           "games_played": 9,
@@ -11597,7 +11597,7 @@
           "games_played": 14,
           "preseason_proj_total": 283.5,
           "starter": false,
-          "injury": "DOUBTFUL"
+          "injury": "OUT"
         }
       ],
       "draft": {
@@ -13146,7 +13146,7 @@
           "pos": "WR",
           "pro": "GB",
           "proj": 16.3,
-          "actual": 0.0,
+          "actual": 10.1,
           "season_ppg": 18.2,
           "season_total": 254.8,
           "games_played": 14,
@@ -13221,7 +13221,7 @@
           "pos": "RB",
           "pro": "GB",
           "proj": 15.9,
-          "actual": 0.0,
+          "actual": 5.6,
           "season_ppg": 6.4,
           "season_total": 90.1,
           "games_played": 14,
@@ -13236,7 +13236,7 @@
           "pos": "WR",
           "pro": "CHI",
           "proj": 13.2,
-          "actual": 0.0,
+          "actual": 5.2,
           "season_ppg": 13.6,
           "season_total": 190.9,
           "games_played": 14,
@@ -13302,7 +13302,7 @@
           "games_played": 12,
           "preseason_proj_total": 161.3,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4431459,
@@ -15291,7 +15291,7 @@
           "pos": "TE",
           "pro": "CHI",
           "proj": 9.9,
-          "actual": 0.0,
+          "actual": 5.2,
           "season_ppg": 6.8,
           "season_total": 94.7,
           "games_played": 14,
@@ -15357,7 +15357,7 @@
           "games_played": 14,
           "preseason_proj_total": 189.4,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "player_id": 3916387,
@@ -16831,17 +16831,17 @@
       "winning_seasons": 1,
       "roster": [
         {
-          "player_id": 4429084,
-          "name": "Anthony Richardson Sr.",
+          "player_id": 4360310,
+          "name": "Trevor Lawrence",
           "slot": "QB",
           "pos": "QB",
-          "pro": "IND",
-          "proj": 17.6,
+          "pro": "JAX",
+          "proj": 19.4,
           "actual": 0.0,
-          "season_ppg": 16.4,
-          "season_total": 16.4,
-          "games_played": 1,
-          "preseason_proj_total": 70.4,
+          "season_ppg": 15.8,
+          "season_total": 220.9,
+          "games_played": 14,
+          "preseason_proj_total": 279.3,
           "starter": true,
           "injury": null
         },
@@ -16861,19 +16861,19 @@
           "injury": null
         },
         {
-          "player_id": 4430737,
-          "name": "Kyren Williams",
+          "player_id": 4711533,
+          "name": "Ollie Gordon II",
           "slot": "RB",
           "pos": "RB",
-          "pro": "LAR",
-          "proj": 9.4,
+          "pro": "MIA",
+          "proj": 13.3,
           "actual": 0.0,
-          "season_ppg": 14.3,
-          "season_total": 200.7,
-          "games_played": 14,
-          "preseason_proj_total": 284.0,
+          "season_ppg": 10.2,
+          "season_total": 112.5,
+          "games_played": 11,
+          "preseason_proj_total": 84.3,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4430878,
@@ -16897,7 +16897,7 @@
           "pos": "WR",
           "pro": "CHI",
           "proj": 12.5,
-          "actual": 0.0,
+          "actual": 9.6,
           "season_ppg": 12.8,
           "season_total": 179.4,
           "games_played": 14,
@@ -16921,17 +16921,17 @@
           "injury": null
         },
         {
-          "player_id": 4047650,
-          "name": "DK Metcalf",
+          "player_id": 3916433,
+          "name": "Jakobi Meyers",
           "slot": "FLEX",
           "pos": "WR",
-          "pro": "PIT",
-          "proj": 10.7,
+          "pro": "JAX",
+          "proj": 11.5,
           "actual": 0.0,
-          "season_ppg": 10.1,
-          "season_total": 141.8,
-          "games_played": 14,
-          "preseason_proj_total": 240.5,
+          "season_ppg": 10.9,
+          "season_total": 130.7,
+          "games_played": 12,
+          "preseason_proj_total": 219.6,
           "starter": true,
           "injury": null
         },
@@ -16957,7 +16957,7 @@
           "pos": "K",
           "pro": "GB",
           "proj": 8.0,
-          "actual": 0.0,
+          "actual": 8.0,
           "season_ppg": 4.0,
           "season_total": 4.0,
           "games_played": 1,
@@ -16966,17 +16966,17 @@
           "injury": null
         },
         {
-          "player_id": 4360310,
-          "name": "Trevor Lawrence",
+          "player_id": 4429084,
+          "name": "Anthony Richardson Sr.",
           "slot": "BE",
           "pos": "QB",
-          "pro": "JAX",
-          "proj": 19.4,
+          "pro": "IND",
+          "proj": 17.6,
           "actual": 0.0,
-          "season_ppg": 15.8,
-          "season_total": 220.9,
-          "games_played": 14,
-          "preseason_proj_total": 279.3,
+          "season_ppg": 16.4,
+          "season_total": 16.4,
+          "games_played": 1,
+          "preseason_proj_total": 70.4,
           "starter": false,
           "injury": null
         },
@@ -16996,21 +16996,6 @@
           "injury": null
         },
         {
-          "player_id": 4711533,
-          "name": "Ollie Gordon II",
-          "slot": "BE",
-          "pos": "RB",
-          "pro": "MIA",
-          "proj": 13.3,
-          "actual": 0.0,
-          "season_ppg": 10.2,
-          "season_total": 112.5,
-          "games_played": 11,
-          "preseason_proj_total": 84.3,
-          "starter": false,
-          "injury": "QUESTIONABLE"
-        },
-        {
           "player_id": 4373678,
           "name": "Khalil Shakir",
           "slot": "BE",
@@ -17026,17 +17011,17 @@
           "injury": null
         },
         {
-          "player_id": 3916433,
-          "name": "Jakobi Meyers",
+          "player_id": 4047650,
+          "name": "DK Metcalf",
           "slot": "BE",
           "pos": "WR",
-          "pro": "JAX",
-          "proj": 11.5,
+          "pro": "PIT",
+          "proj": 10.7,
           "actual": 0.0,
-          "season_ppg": 10.9,
-          "season_total": 130.7,
-          "games_played": 12,
-          "preseason_proj_total": 219.6,
+          "season_ppg": 10.1,
+          "season_total": 141.8,
+          "games_played": 14,
+          "preseason_proj_total": 240.5,
           "starter": false,
           "injury": null
         },
@@ -17052,6 +17037,21 @@
           "season_total": 67.5,
           "games_played": 13,
           "preseason_proj_total": 84.0,
+          "starter": false,
+          "injury": null
+        },
+        {
+          "player_id": 4430737,
+          "name": "Kyren Williams",
+          "slot": "BE",
+          "pos": "RB",
+          "pro": "LAR",
+          "proj": 9.4,
+          "actual": 0.0,
+          "season_ppg": 14.3,
+          "season_total": 200.7,
+          "games_played": 14,
+          "preseason_proj_total": 284.0,
           "starter": false,
           "injury": null
         },
