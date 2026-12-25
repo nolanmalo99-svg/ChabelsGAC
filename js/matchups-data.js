@@ -2502,8 +2502,8 @@ window.MATCHUPS_DATA = {
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
           "record": "7-7",
-          "actual": 6.0,
-          "projected": 127.2,
+          "actual": 3.0,
+          "projected": 124.9,
           "starters": [
             {
               "name": "James Cook III",
@@ -2583,7 +2583,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "PHI",
               "proj": 4.6,
-              "actual": 6.0,
+              "actual": 3.0,
               "injury": null
             }
           ],
@@ -2592,10 +2592,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 6.0,
+        "margin": 3.0,
         "winner": "Isaac Douglas",
         "phase": "recap",
-        "blurb": "Final: Isaac Douglas 6.0 - Austin Carter 0.0. Isaac Douglas won by 6.0. Top scorers for Isaac Douglas: Eagles D/ST (6.0), James Cook III (0.0)."
+        "blurb": "Final: Isaac Douglas 3.0 - Austin Carter 0.0. Isaac Douglas won by 3.0. Top scorers for Isaac Douglas: Eagles D/ST (3.0), James Cook III (0.0)."
       },
       {
         "home": {
@@ -2932,7 +2932,7 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Biewen",
           "record": "7-7",
           "actual": 4.3,
-          "projected": 115.5,
+          "projected": 108.9,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -3240,8 +3240,8 @@ window.MATCHUPS_DATA = {
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
           "record": "5-9",
-          "actual": 11.0,
-          "projected": 119.5,
+          "actual": 10.0,
+          "projected": 120.3,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3312,7 +3312,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "HOU",
               "proj": 7.3,
-              "actual": 11.0,
+              "actual": 10.0,
               "injury": null
             },
             {
@@ -3340,10 +3340,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 11.0,
+        "margin": 10.0,
         "winner": "logan rezac",
         "phase": "recap",
-        "blurb": "Final: logan rezac 11.0 - Brady Kienitz 0.0. logan rezac won by 11.0. Top scorers for logan rezac: Texans D/ST (11.0), Ja'Marr Chase (0.0)."
+        "blurb": "Final: logan rezac 10.0 - Brady Kienitz 0.0. logan rezac won by 10.0. Top scorers for logan rezac: Texans D/ST (10.0), Ja'Marr Chase (0.0)."
       },
       {
         "home": {
@@ -3352,8 +3352,8 @@ window.MATCHUPS_DATA = {
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
           "record": "6-8",
-          "actual": 5.9,
-          "projected": 114.2,
+          "actual": 11.4,
+          "projected": 107.5,
           "starters": [
             {
               "name": "Jonathan Taylor",
@@ -3379,7 +3379,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "PHI",
               "proj": 15.1,
-              "actual": 1.9,
+              "actual": 7.4,
               "injury": null
             },
             {
@@ -3556,10 +3556,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 5.9,
+        "margin": 11.4,
         "winner": "Peter Lundquist",
         "phase": "recap",
-        "blurb": "Final: Jordan Schommer 0.0 - Peter Lundquist 5.9. Peter Lundquist won by 5.9. Top scorers for Peter Lundquist: Ka'imi Fairbairn (4.0), DeVonta Smith (1.9)."
+        "blurb": "Final: Jordan Schommer 0.0 - Peter Lundquist 11.4. Peter Lundquist won by 11.4. Top scorers for Peter Lundquist: DeVonta Smith (7.4), Ka'imi Fairbairn (4.0)."
       }
     ]
   }
