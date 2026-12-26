@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-26T04:37:58+00:00",
+  "generated_at": "2026-12-26T14:40:25+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -577,7 +577,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 146.8,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 16737,
@@ -9500,6 +9500,21 @@ window.SITE_DATA = {
           "injury": null
         },
         {
+          "player_id": 4428718,
+          "name": "Tre Tucker",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "LV",
+          "proj": 10.2,
+          "actual": 0.0,
+          "season_ppg": 10.8,
+          "season_total": 150.8,
+          "games_played": 14,
+          "preseason_proj_total": 130.6,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4360248,
           "name": "Kyle Pitts Sr.",
           "slot": "BE",
@@ -9511,21 +9526,6 @@ window.SITE_DATA = {
           "season_total": 114.8,
           "games_played": 14,
           "preseason_proj_total": 143.1,
-          "starter": false,
-          "injury": null
-        },
-        {
-          "player_id": 4428718,
-          "name": "Tre Tucker",
-          "slot": "BE",
-          "pos": "WR",
-          "pro": "LV",
-          "proj": 9.0,
-          "actual": 0.0,
-          "season_ppg": 10.8,
-          "season_total": 150.8,
-          "games_played": 14,
-          "preseason_proj_total": 130.6,
           "starter": false,
           "injury": null
         },
@@ -11365,7 +11365,7 @@ window.SITE_DATA = {
           "slot": "QB",
           "pos": "QB",
           "pro": "KC",
-          "proj": 14.9,
+          "proj": 15.0,
           "actual": 0.0,
           "season_ppg": 17.4,
           "season_total": 243.2,
@@ -11380,7 +11380,7 @@ window.SITE_DATA = {
           "slot": "RB",
           "pos": "RB",
           "pro": "LAC",
-          "proj": 15.3,
+          "proj": 15.4,
           "actual": 0.0,
           "season_ppg": 10.2,
           "season_total": 142.3,
@@ -13190,7 +13190,7 @@ window.SITE_DATA = {
           "slot": "D/ST",
           "pos": "D/ST",
           "pro": "NO",
-          "proj": 7.8,
+          "proj": 7.7,
           "actual": 0.0,
           "season_ppg": 4.0,
           "season_total": 4.0,
@@ -16851,7 +16851,7 @@ window.SITE_DATA = {
           "slot": "RB",
           "pos": "RB",
           "pro": "LV",
-          "proj": 18.9,
+          "proj": 19.0,
           "actual": 0.0,
           "season_ppg": 16.2,
           "season_total": 226.4,
@@ -16911,7 +16911,7 @@ window.SITE_DATA = {
           "slot": "TE",
           "pos": "TE",
           "pro": "LV",
-          "proj": 16.7,
+          "proj": 17.4,
           "actual": 0.0,
           "season_ppg": 12.7,
           "season_total": 178.3,

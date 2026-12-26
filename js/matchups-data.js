@@ -2409,7 +2409,7 @@ window.MATCHUPS_DATA = {
           "owner": "Austin Carter",
           "record": "11-3",
           "actual": 36.2,
-          "projected": 143.4,
+          "projected": 143.3,
           "starters": [
             {
               "name": "CeeDee Lamb",
@@ -2488,7 +2488,7 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "NO",
-              "proj": 7.8,
+              "proj": 7.7,
               "actual": 0.0,
               "injury": null
             }
@@ -2587,7 +2587,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 67.5,
+          "bench_proj": 68.7,
           "injuries": []
         },
         "played": true,
@@ -2924,7 +2924,7 @@ window.MATCHUPS_DATA = {
           "owner": "Evan Wieker",
           "record": "6-8",
           "actual": 51.8,
-          "projected": 131.7,
+          "projected": 132.4,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2940,7 +2940,7 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "LV",
-              "proj": 18.9,
+              "proj": 19.0,
               "actual": 0.0,
               "injury": null
             },
@@ -2949,7 +2949,7 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "LV",
-              "proj": 16.7,
+              "proj": 17.4,
               "actual": 0.0,
               "injury": null
             },
@@ -3136,7 +3136,7 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "LAC",
-              "proj": 15.3,
+              "proj": 15.4,
               "actual": 0.0,
               "injury": null
             },
@@ -3181,7 +3181,7 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "KC",
-              "proj": 14.9,
+              "proj": 15.0,
               "actual": 0.0,
               "injury": null
             },
