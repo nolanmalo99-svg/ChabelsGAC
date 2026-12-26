@@ -2408,8 +2408,8 @@ window.MATCHUPS_DATA = {
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
           "record": "11-3",
-          "actual": 10.1,
-          "projected": 137.9,
+          "actual": 36.2,
+          "projected": 143.4,
           "starters": [
             {
               "name": "CeeDee Lamb",
@@ -2426,7 +2426,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "BUF",
               "proj": 20.8,
-              "actual": 0.0,
+              "actual": 26.1,
               "injury": null
             },
             {
@@ -2461,7 +2461,7 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "CAR",
-              "proj": 18.9,
+              "proj": 19.5,
               "actual": 0.0,
               "injury": null
             },
@@ -2488,12 +2488,12 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "NO",
-              "proj": 7.9,
+              "proj": 7.8,
               "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 85.7,
+          "bench_proj": 74.4,
           "injuries": []
         },
         "away": {
@@ -2502,8 +2502,8 @@ window.MATCHUPS_DATA = {
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
           "record": "7-7",
-          "actual": 32.6,
-          "projected": 119.7,
+          "actual": 46.0,
+          "projected": 116.4,
           "starters": [
             {
               "name": "James Cook III",
@@ -2511,7 +2511,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "BUF",
               "proj": 16.0,
-              "actual": 0.0,
+              "actual": 13.6,
               "injury": null
             },
             {
@@ -2565,7 +2565,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "CHI",
               "proj": 19.7,
-              "actual": 7.6,
+              "actual": 7.4,
               "injury": null
             },
             {
@@ -2582,20 +2582,20 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "PHI",
-              "proj": 4.6,
+              "proj": 4.5,
               "actual": 3.0,
               "injury": null
             }
           ],
-          "bench_proj": 65.9,
+          "bench_proj": 67.5,
           "injuries": []
         },
         "played": true,
         "playoff": true,
-        "margin": 22.5,
+        "margin": 9.8,
         "winner": "Isaac Douglas",
         "phase": "recap",
-        "blurb": "Final: Isaac Douglas 32.6 - Austin Carter 10.1. Isaac Douglas won by 22.5. Top scorers for Isaac Douglas: D'Andre Swift (22.0), Caleb Williams (7.6)."
+        "blurb": "Final: Isaac Douglas 46.0 - Austin Carter 36.2. Isaac Douglas won by 9.8. Top scorers for Isaac Douglas: D'Andre Swift (22.0), James Cook III (13.6)."
       },
       {
         "home": {
@@ -2605,7 +2605,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 15.2,
-          "projected": 129.8,
+          "projected": 129.3,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2689,7 +2689,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 82.8,
+          "bench_proj": 70.4,
           "injuries": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2708,15 +2708,15 @@ window.MATCHUPS_DATA = {
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
           "record": "6-8",
-          "actual": 0.0,
-          "projected": 124.4,
+          "actual": 14.0,
+          "projected": 126.0,
           "starters": [
             {
               "name": "Christian McCaffrey",
               "slot": "RB",
               "pos": "RB",
               "pro": "SF",
-              "proj": 19.2,
+              "proj": 19.6,
               "actual": 0.0,
               "injury": null
             },
@@ -2725,7 +2725,7 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "ARI",
-              "proj": 14.7,
+              "proj": 14.6,
               "actual": 0.0,
               "injury": null
             },
@@ -2744,15 +2744,15 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "BUF",
               "proj": 12.7,
-              "actual": 0.0,
-              "injury": null
+              "actual": 14.0,
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Rhamondre Stevenson",
               "slot": "FLEX",
               "pos": "RB",
               "pro": "NE",
-              "proj": 17.1,
+              "proj": 17.0,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             },
@@ -2793,14 +2793,23 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 44.9,
+          "bench_proj": 63.6,
           "injuries": [
+            {
+              "name": "DJ Moore",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "BUF",
+              "proj": 12.7,
+              "actual": 14.0,
+              "injury": "QUESTIONABLE"
+            },
             {
               "name": "Rhamondre Stevenson",
               "slot": "FLEX",
               "pos": "RB",
               "pro": "NE",
-              "proj": 17.1,
+              "proj": 17.0,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
@@ -2808,10 +2817,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 15.2,
+        "margin": 1.2,
         "winner": "Nolan Malo",
         "phase": "recap",
-        "blurb": "Final: Adam Schumacher 0.0 - Nolan Malo 15.2. Nolan Malo won by 15.2. Top scorers for Nolan Malo: Jordan Love (15.2), Amon-Ra St. Brown (0.0)."
+        "blurb": "Final: Adam Schumacher 14.0 - Nolan Malo 15.2. Nolan Malo won by 1.2. Top scorers for Nolan Malo: Jordan Love (15.2), Amon-Ra St. Brown (0.0)."
       },
       {
         "home": {
@@ -2820,8 +2829,8 @@ window.MATCHUPS_DATA = {
           "team": "Queen Henry",
           "owner": "Adam Biewen",
           "record": "7-7",
-          "actual": 4.3,
-          "projected": 108.9,
+          "actual": 41.8,
+          "projected": 114.3,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -2837,7 +2846,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "HOU",
-              "proj": 13.1,
+              "proj": 13.0,
               "actual": 4.3,
               "injury": null
             },
@@ -2865,7 +2874,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "SEA",
               "proj": 7.1,
-              "actual": 0.0,
+              "actual": 9.0,
               "injury": null
             },
             {
@@ -2883,7 +2892,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "LAR",
               "proj": 16.4,
-              "actual": 0.0,
+              "actual": 15.5,
               "injury": null
             },
             {
@@ -2901,11 +2910,11 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "DEN",
               "proj": 8.7,
-              "actual": 0.0,
+              "actual": 13.0,
               "injury": null
             }
           ],
-          "bench_proj": 47.8,
+          "bench_proj": 48.3,
           "injuries": []
         },
         "away": {
@@ -2914,8 +2923,8 @@ window.MATCHUPS_DATA = {
           "team": "Team Wieker",
           "owner": "Evan Wieker",
           "record": "6-8",
-          "actual": 17.6,
-          "projected": 121.9,
+          "actual": 51.8,
+          "projected": 131.7,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2923,7 +2932,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "SEA",
               "proj": 20.0,
-              "actual": 0.0,
+              "actual": 27.2,
               "injury": null
             },
             {
@@ -2969,7 +2978,7 @@ window.MATCHUPS_DATA = {
               "pro": "MIA",
               "proj": 13.3,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Broncos D/ST",
@@ -2977,7 +2986,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "DEN",
               "proj": 4.0,
-              "actual": 0.0,
+              "actual": 7.0,
               "injury": null
             },
             {
@@ -3000,24 +3009,14 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 83.2,
-          "injuries": [
-            {
-              "name": "Ollie Gordon II",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "MIA",
-              "proj": 13.3,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "played": true,
         "playoff": true,
-        "margin": 13.3,
+        "margin": 10.0,
         "winner": "Evan Wieker",
         "phase": "recap",
-        "blurb": "Final: Evan Wieker 17.6 - Adam Biewen 4.3. Evan Wieker won by 13.3. Top scorers for Evan Wieker: Rome Odunze (9.6), Trey Smack (8.0)."
+        "blurb": "Final: Evan Wieker 51.8 - Adam Biewen 41.8. Evan Wieker won by 10.0. Top scorers for Evan Wieker: Jaxon Smith-Njigba (27.2), Rome Odunze (9.6)."
       },
       {
         "home": {
@@ -3026,8 +3025,8 @@ window.MATCHUPS_DATA = {
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
           "record": "6-8",
-          "actual": 19.5,
-          "projected": 109.2,
+          "actual": 29.8,
+          "projected": 117.3,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -3079,7 +3078,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "SF",
-              "proj": 6.2,
+              "proj": 11.7,
               "actual": 0.0,
               "injury": null
             },
@@ -3107,11 +3106,11 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "SEA",
               "proj": 7.2,
-              "actual": 0.0,
+              "actual": 10.3,
               "injury": null
             }
           ],
-          "bench_proj": 32.9,
+          "bench_proj": 20.3,
           "injuries": []
         },
         "away": {
@@ -3121,7 +3120,7 @@ window.MATCHUPS_DATA = {
           "owner": "logan rezac",
           "record": "5-9",
           "actual": 10.0,
-          "projected": 105.6,
+          "projected": 105.7,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3146,7 +3145,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "ATL",
-              "proj": 14.7,
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "OUT"
             },
@@ -3164,7 +3163,7 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "CLE",
-              "proj": 11.6,
+              "proj": 11.7,
               "actual": 0.0,
               "injury": null
             },
@@ -3205,14 +3204,14 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 48.8,
+          "bench_proj": 48.6,
           "injuries": [
             {
               "name": "Drake London",
               "slot": "WR",
               "pos": "WR",
               "pro": "ATL",
-              "proj": 14.7,
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "OUT"
             }
@@ -3220,10 +3219,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 9.5,
+        "margin": 19.8,
         "winner": "Brady Kienitz",
         "phase": "recap",
-        "blurb": "Final: logan rezac 10.0 - Brady Kienitz 19.5. Brady Kienitz won by 9.5. Top scorers for Brady Kienitz: Matthew Golden (16.5), Cairo Santos (3.0)."
+        "blurb": "Final: logan rezac 10.0 - Brady Kienitz 29.8. Brady Kienitz won by 19.8. Top scorers for Brady Kienitz: Matthew Golden (16.5), AJ Barner (10.3)."
       },
       {
         "home": {
@@ -3233,7 +3232,7 @@ window.MATCHUPS_DATA = {
           "owner": "Peter Lundquist",
           "record": "6-8",
           "actual": 11.4,
-          "projected": 107.5,
+          "projected": 107.6,
           "starters": [
             {
               "name": "Jonathan Taylor",
@@ -3312,12 +3311,12 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "CAR",
-              "proj": 9.6,
+              "proj": 9.7,
               "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 50.6,
+          "bench_proj": 50.7,
           "injuries": [
             {
               "name": "Chase Brown",
@@ -3336,15 +3335,15 @@ window.MATCHUPS_DATA = {
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
           "record": "6-8",
-          "actual": 0.0,
-          "projected": 85.7,
+          "actual": 1.0,
+          "projected": 84.1,
           "starters": [
             {
               "name": "Bijan Robinson",
               "slot": "RB",
               "pos": "RB",
               "pro": "ATL",
-              "proj": 18.6,
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "OUT"
             },
@@ -3362,7 +3361,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "CAR",
-              "proj": 13.7,
+              "proj": 14.5,
               "actual": 0.0,
               "injury": null
             },
@@ -3380,7 +3379,7 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "SF",
-              "proj": 12.3,
+              "proj": 13.1,
               "actual": 0.0,
               "injury": null
             },
@@ -3399,7 +3398,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "BUF",
               "proj": 4.3,
-              "actual": 0.0,
+              "actual": 1.0,
               "injury": null
             },
             {
@@ -3421,14 +3420,14 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 65.9,
+          "bench_proj": 65.3,
           "injuries": [
             {
               "name": "Bijan Robinson",
               "slot": "RB",
               "pos": "RB",
               "pro": "ATL",
-              "proj": 18.6,
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "OUT"
             }
@@ -3436,10 +3435,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 11.4,
+        "margin": 10.4,
         "winner": "Peter Lundquist",
         "phase": "recap",
-        "blurb": "Final: Jordan Schommer 0.0 - Peter Lundquist 11.4. Peter Lundquist won by 11.4. Top scorers for Peter Lundquist: DeVonta Smith (7.4), Ka'imi Fairbairn (4.0)."
+        "blurb": "Final: Jordan Schommer 1.0 - Peter Lundquist 11.4. Peter Lundquist won by 10.4. Top scorers for Peter Lundquist: DeVonta Smith (7.4), Ka'imi Fairbairn (4.0)."
       }
     ]
   }
