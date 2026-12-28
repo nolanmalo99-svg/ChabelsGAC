@@ -2408,8 +2408,8 @@ window.MATCHUPS_DATA = {
           "team": "Osama Bin Madden",
           "owner": "Austin Carter",
           "record": "11-3",
-          "actual": 74.8,
-          "projected": 137.4,
+          "actual": 101.8,
+          "projected": 138.1,
           "starters": [
             {
               "name": "CeeDee Lamb",
@@ -2453,7 +2453,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "TEN",
               "proj": 22.1,
-              "actual": 0.0,
+              "actual": 20.5,
               "injury": null
             },
             {
@@ -2462,7 +2462,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "CAR",
               "proj": 18.9,
-              "actual": 14.2,
+              "actual": 17.7,
               "injury": null
             },
             {
@@ -2489,7 +2489,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "NO",
               "proj": 7.7,
-              "actual": 10.0,
+              "actual": 13.0,
               "injury": null
             }
           ],
@@ -2592,10 +2592,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 16.9,
+        "margin": 43.9,
         "winner": "Austin Carter",
         "phase": "recap",
-        "blurb": "Final: Isaac Douglas 57.9 - Austin Carter 74.8. Austin Carter won by 16.9. Top scorers for Austin Carter: Josh Allen (26.1), Chuba Hubbard (14.2)."
+        "blurb": "Final: Isaac Douglas 57.9 - Austin Carter 101.8. Austin Carter won by 43.9. Top scorers for Austin Carter: Josh Allen (26.1), Tony Pollard (20.5)."
       },
       {
         "home": {
@@ -2604,8 +2604,8 @@ window.MATCHUPS_DATA = {
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
           "record": "10-4",
-          "actual": 60.5,
-          "projected": 132.5,
+          "actual": 89.3,
+          "projected": 131.8,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2622,7 +2622,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "KC",
               "proj": 19.5,
-              "actual": 0.0,
+              "actual": 17.1,
               "injury": null
             },
             {
@@ -2649,7 +2649,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "NO",
               "proj": 15.4,
-              "actual": 9.5,
+              "actual": 16.9,
               "injury": null
             },
             {
@@ -2676,7 +2676,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "TB",
               "proj": 17.9,
-              "actual": 17.6,
+              "actual": 21.9,
               "injury": null
             },
             {
@@ -2708,8 +2708,8 @@ window.MATCHUPS_DATA = {
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
           "record": "6-8",
-          "actual": 44.0,
-          "projected": 100.2,
+          "actual": 63.3,
+          "projected": 65.6,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -2717,7 +2717,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "SF",
               "proj": 19.6,
-              "actual": 0.0,
+              "actual": 8.2,
               "injury": null
             },
             {
@@ -2762,7 +2762,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "SF",
               "proj": 19.2,
-              "actual": 0.0,
+              "actual": 4.2,
               "injury": null
             },
             {
@@ -2780,7 +2780,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "NYJ",
               "proj": 13.1,
-              "actual": 4.1,
+              "actual": 8.0,
               "injury": null
             },
             {
@@ -2789,7 +2789,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "SF",
               "proj": 5.2,
-              "actual": 0.0,
+              "actual": 3.0,
               "injury": null
             }
           ],
@@ -2808,10 +2808,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 16.5,
+        "margin": 26.0,
         "winner": "Nolan Malo",
         "phase": "recap",
-        "blurb": "Final: Adam Schumacher 44.0 - Nolan Malo 60.5. Nolan Malo won by 16.5. Top scorers for Nolan Malo: Sean Tucker (17.6), Jordan Love (15.2)."
+        "blurb": "Final: Adam Schumacher 63.3 - Nolan Malo 89.3. Nolan Malo won by 26.0. Top scorers for Nolan Malo: Sean Tucker (21.9), Kenneth Walker III (17.1)."
       },
       {
         "home": {
@@ -2820,8 +2820,8 @@ window.MATCHUPS_DATA = {
           "team": "Queen Henry",
           "owner": "Adam Biewen",
           "record": "7-7",
-          "actual": 56.3,
-          "projected": 95.6,
+          "actual": 62.2,
+          "projected": 90.5,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -2829,7 +2829,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "BAL",
               "proj": 15.4,
-              "actual": 1.8,
+              "actual": 0.4,
               "injury": null
             },
             {
@@ -2847,7 +2847,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "NO",
               "proj": 14.9,
-              "actual": 5.4,
+              "actual": 6.7,
               "injury": null
             },
             {
@@ -2874,7 +2874,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "CAR",
               "proj": 15.1,
-              "actual": 7.3,
+              "actual": 13.3,
               "injury": null
             },
             {
@@ -2914,8 +2914,8 @@ window.MATCHUPS_DATA = {
           "team": "Team Wieker",
           "owner": "Evan Wieker",
           "record": "6-8",
-          "actual": 66.4,
-          "projected": 137.0,
+          "actual": 112.3,
+          "projected": 143.3,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -2932,7 +2932,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "LV",
               "proj": 19.0,
-              "actual": 0.0,
+              "actual": 25.7,
               "injury": null
             },
             {
@@ -2941,7 +2941,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "LV",
               "proj": 17.4,
-              "actual": 0.0,
+              "actual": 19.0,
               "injury": null
             },
             {
@@ -2968,7 +2968,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "MIA",
               "proj": 13.3,
-              "actual": 14.6,
+              "actual": 15.8,
               "injury": null
             },
             {
@@ -3004,10 +3004,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 10.1,
+        "margin": 50.1,
         "winner": "Evan Wieker",
         "phase": "recap",
-        "blurb": "Final: Evan Wieker 66.4 - Adam Biewen 56.3. Evan Wieker won by 10.1. Top scorers for Evan Wieker: Jaxon Smith-Njigba (27.2), Ollie Gordon II (14.6)."
+        "blurb": "Final: Evan Wieker 112.3 - Adam Biewen 62.2. Evan Wieker won by 50.1. Top scorers for Evan Wieker: Jaxon Smith-Njigba (27.2), Ashton Jeanty (25.7)."
       },
       {
         "home": {
@@ -3016,8 +3016,8 @@ window.MATCHUPS_DATA = {
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
           "record": "6-8",
-          "actual": 68.2,
-          "projected": 115.9,
+          "actual": 83.7,
+          "projected": 117.9,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -3034,7 +3034,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "CLE",
               "proj": 12.2,
-              "actual": 4.4,
+              "actual": 5.0,
               "injury": null
             },
             {
@@ -3070,7 +3070,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "SF",
               "proj": 11.7,
-              "actual": 0.0,
+              "actual": 14.9,
               "injury": null
             },
             {
@@ -3110,8 +3110,8 @@ window.MATCHUPS_DATA = {
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
           "record": "5-9",
-          "actual": 83.0,
-          "projected": 128.1,
+          "actual": 116.6,
+          "projected": 127.5,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3128,7 +3128,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "LAC",
               "proj": 14.1,
-              "actual": 9.7,
+              "actual": 10.8,
               "injury": null
             },
             {
@@ -3137,7 +3137,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "NYJ",
               "proj": 12.5,
-              "actual": 21.4,
+              "actual": 25.6,
               "injury": null
             },
             {
@@ -3155,7 +3155,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "CLE",
               "proj": 11.7,
-              "actual": 6.7,
+              "actual": 10.9,
               "injury": null
             },
             {
@@ -3173,7 +3173,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "KC",
               "proj": 15.0,
-              "actual": 0.0,
+              "actual": 14.1,
               "injury": null
             },
             {
@@ -3191,7 +3191,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "LV",
               "proj": 10.8,
-              "actual": 0.0,
+              "actual": 10.0,
               "injury": null
             }
           ],
@@ -3200,10 +3200,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 14.8,
+        "margin": 32.9,
         "winner": "logan rezac",
         "phase": "recap",
-        "blurb": "Final: logan rezac 83.0 - Brady Kienitz 68.2. logan rezac won by 14.8. Top scorers for logan rezac: Garrett Wilson (21.4), Jacory Croskey-Merritt (21.2)."
+        "blurb": "Final: logan rezac 116.6 - Brady Kienitz 83.7. logan rezac won by 32.9. Top scorers for logan rezac: Garrett Wilson (25.6), Jacory Croskey-Merritt (21.2)."
       },
       {
         "home": {
@@ -3212,8 +3212,8 @@ window.MATCHUPS_DATA = {
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
           "record": "6-8",
-          "actual": 44.9,
-          "projected": 81.8,
+          "actual": 67.2,
+          "projected": 72.2,
           "starters": [
             {
               "name": "Jonathan Taylor",
@@ -3257,7 +3257,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "CLE",
               "proj": 11.6,
-              "actual": 7.0,
+              "actual": 18.9,
               "injury": null
             },
             {
@@ -3266,7 +3266,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "BAL",
               "proj": 14.0,
-              "actual": 9.0,
+              "actual": 10.9,
               "injury": null
             },
             {
@@ -3275,7 +3275,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "TEN",
               "proj": 20.8,
-              "actual": 0.0,
+              "actual": 8.5,
               "injury": null
             },
             {
@@ -3306,8 +3306,8 @@ window.MATCHUPS_DATA = {
           "team": "Lovin Hurts",
           "owner": "Jordan Schommer",
           "record": "6-8",
-          "actual": 50.0,
-          "projected": 82.3,
+          "actual": 84.0,
+          "projected": 85.3,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -3324,7 +3324,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "KC",
               "proj": 8.8,
-              "actual": 0.0,
+              "actual": 19.6,
               "injury": null
             },
             {
@@ -3333,7 +3333,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "CAR",
               "proj": 13.7,
-              "actual": 15.0,
+              "actual": 21.7,
               "injury": null
             },
             {
@@ -3351,7 +3351,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "SF",
               "proj": 13.1,
-              "actual": 0.0,
+              "actual": 4.7,
               "injury": null
             },
             {
@@ -3387,7 +3387,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "NYJ",
               "proj": 12.7,
-              "actual": 7.0,
+              "actual": 10.0,
               "injury": null
             }
           ],
@@ -3406,10 +3406,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 5.1,
+        "margin": 16.8,
         "winner": "Jordan Schommer",
         "phase": "recap",
-        "blurb": "Final: Jordan Schommer 50.0 - Peter Lundquist 44.9. Jordan Schommer won by 5.1. Top scorers for Jordan Schommer: Tetairoa McMillan (15.0), Kirk Cousins (13.3)."
+        "blurb": "Final: Jordan Schommer 84.0 - Peter Lundquist 67.2. Jordan Schommer won by 16.8. Top scorers for Jordan Schommer: Tetairoa McMillan (21.7), Rashee Rice (19.6)."
       }
     ]
   }
