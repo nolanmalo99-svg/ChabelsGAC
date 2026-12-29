@@ -1,6 +1,6 @@
 window.MATCHUPS_DATA = {
   "season": 2026,
-  "current_week": 16,
+  "current_week": 17,
   "weeks": {
     "1": [
       {
@@ -2409,102 +2409,10 @@ window.MATCHUPS_DATA = {
           "owner": "Austin Carter",
           "record": "11-3",
           "actual": 114.4,
-          "projected": 114.4,
-          "starters": [
-            {
-              "name": "CeeDee Lamb",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "DAL",
-              "proj": 19.6,
-              "actual": 11.2,
-              "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "Josh Allen",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "BUF",
-              "proj": 20.8,
-              "actual": 26.1,
-              "injury": null
-            },
-            {
-              "name": "Parker Washington",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "JAX",
-              "proj": 16.7,
-              "actual": 1.4,
-              "injury": null
-            },
-            {
-              "name": "Christian Watson",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "GB",
-              "proj": 16.3,
-              "actual": 10.1,
-              "injury": null
-            },
-            {
-              "name": "Tony Pollard",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "TEN",
-              "proj": 22.1,
-              "actual": 20.5,
-              "injury": null
-            },
-            {
-              "name": "Chuba Hubbard",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "CAR",
-              "proj": 18.9,
-              "actual": 17.7,
-              "injury": null
-            },
-            {
-              "name": "T.J. Hockenson",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "MIN",
-              "proj": 11.6,
-              "actual": 9.4,
-              "injury": null
-            },
-            {
-              "name": "Spencer Shrader",
-              "slot": "K",
-              "pos": "K",
-              "pro": "IND",
-              "proj": 9.9,
-              "actual": 5.0,
-              "injury": null
-            },
-            {
-              "name": "Saints D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "NO",
-              "proj": 7.7,
-              "actual": 13.0,
-              "injury": null
-            }
-          ],
-          "bench_proj": 85.5,
-          "injuries": [
-            {
-              "name": "CeeDee Lamb",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "DAL",
-              "proj": 19.6,
-              "actual": 11.2,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
+          "injuries": []
         },
         "away": {
           "teamId": 7,
@@ -2513,91 +2421,9 @@ window.MATCHUPS_DATA = {
           "owner": "Isaac Douglas",
           "record": "7-7",
           "actual": 119.3,
-          "projected": 119.3,
-          "starters": [
-            {
-              "name": "James Cook III",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "BUF",
-              "proj": 16.0,
-              "actual": 13.6,
-              "injury": null
-            },
-            {
-              "name": "Justin Jefferson",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "MIN",
-              "proj": 19.7,
-              "actual": 11.9,
-              "injury": null
-            },
-            {
-              "name": "George Pickens",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "DAL",
-              "proj": 14.5,
-              "actual": 31.3,
-              "injury": null
-            },
-            {
-              "name": "Malik Nabers",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "NYG",
-              "proj": 15.0,
-              "actual": 6.6,
-              "injury": null
-            },
-            {
-              "name": "D'Andre Swift",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "CHI",
-              "proj": 15.9,
-              "actual": 22.0,
-              "injury": null
-            },
-            {
-              "name": "Sam LaPorta",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "DET",
-              "proj": 9.8,
-              "actual": 5.5,
-              "injury": null
-            },
-            {
-              "name": "Caleb Williams",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "CHI",
-              "proj": 19.7,
-              "actual": 7.4,
-              "injury": null
-            },
-            {
-              "name": "Cam Little",
-              "slot": "K",
-              "pos": "K",
-              "pro": "JAX",
-              "proj": 11.4,
-              "actual": 18.0,
-              "injury": null
-            },
-            {
-              "name": "Eagles D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "PHI",
-              "proj": 4.5,
-              "actual": 3.0,
-              "injury": null
-            }
-          ],
-          "bench_proj": 68.7,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
           "injuries": []
         },
         "played": true,
@@ -2605,7 +2431,7 @@ window.MATCHUPS_DATA = {
         "margin": 4.9,
         "winner": "Isaac Douglas",
         "phase": "recap",
-        "blurb": "Final: Isaac Douglas 119.3 - Austin Carter 114.4. Isaac Douglas won by 4.9. Top scorers for Isaac Douglas: George Pickens (31.3), D'Andre Swift (22.0)."
+        "blurb": "Final: Isaac Douglas 119.3 - Austin Carter 114.4. Isaac Douglas won by 4.9. Top scorers for Isaac Douglas: ."
       },
       {
         "home": {
@@ -2615,91 +2441,9 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 114.6,
-          "projected": 114.6,
-          "starters": [
-            {
-              "name": "Amon-Ra St. Brown",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "DET",
-              "proj": 15.4,
-              "actual": 15.4,
-              "injury": null
-            },
-            {
-              "name": "Kenneth Walker III",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "KC",
-              "proj": 19.5,
-              "actual": 17.1,
-              "injury": null
-            },
-            {
-              "name": "Javonte Williams",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "DAL",
-              "proj": 16.4,
-              "actual": 5.9,
-              "injury": null
-            },
-            {
-              "name": "Vikings D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "MIN",
-              "proj": 7.1,
-              "actual": 7.0,
-              "injury": null
-            },
-            {
-              "name": "Chris Olave",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "NO",
-              "proj": 15.4,
-              "actual": 16.9,
-              "injury": null
-            },
-            {
-              "name": "Jordan Love",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "GB",
-              "proj": 17.8,
-              "actual": 15.2,
-              "injury": null
-            },
-            {
-              "name": "Jake Bates",
-              "slot": "K",
-              "pos": "K",
-              "pro": "DET",
-              "proj": 9.7,
-              "actual": 4.0,
-              "injury": null
-            },
-            {
-              "name": "Sean Tucker",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "TB",
-              "proj": 17.9,
-              "actual": 21.9,
-              "injury": null
-            },
-            {
-              "name": "Juwan Johnson",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "NO",
-              "proj": 9.5,
-              "actual": 11.2,
-              "injury": null
-            }
-          ],
-          "bench_proj": 66.9,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
           "injuries": []
         },
         "away": {
@@ -2709,109 +2453,17 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Schumacher",
           "record": "6-8",
           "actual": 65.2,
-          "projected": 65.2,
-          "starters": [
-            {
-              "name": "Christian McCaffrey",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "SF",
-              "proj": 19.6,
-              "actual": 9.7,
-              "injury": null
-            },
-            {
-              "name": "Trey McBride",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "ARI",
-              "proj": 14.6,
-              "actual": 4.2,
-              "injury": null
-            },
-            {
-              "name": "Tee Higgins",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "CIN",
-              "proj": 13.7,
-              "actual": 7.3,
-              "injury": null
-            },
-            {
-              "name": "DJ Moore",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "BUF",
-              "proj": 12.7,
-              "actual": 14.0,
-              "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "Rhamondre Stevenson",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "NE",
-              "proj": 17.0,
-              "actual": 8.4,
-              "injury": null
-            },
-            {
-              "name": "Brock Purdy",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "SF",
-              "proj": 19.2,
-              "actual": 2.6,
-              "injury": null
-            },
-            {
-              "name": "Will Reichard",
-              "slot": "K",
-              "pos": "K",
-              "pro": "MIN",
-              "proj": 9.3,
-              "actual": 6.0,
-              "injury": null
-            },
-            {
-              "name": "Breece Hall",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "NYJ",
-              "proj": 13.1,
-              "actual": 8.0,
-              "injury": null
-            },
-            {
-              "name": "49ers D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "SF",
-              "proj": 5.2,
-              "actual": 5.0,
-              "injury": null
-            }
-          ],
-          "bench_proj": 63.6,
-          "injuries": [
-            {
-              "name": "DJ Moore",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "BUF",
-              "proj": 12.7,
-              "actual": 14.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
+          "injuries": []
         },
         "played": true,
         "playoff": true,
         "margin": 49.4,
         "winner": "Nolan Malo",
         "phase": "recap",
-        "blurb": "Final: Adam Schumacher 65.2 - Nolan Malo 114.6. Nolan Malo won by 49.4. Top scorers for Nolan Malo: Sean Tucker (21.9), Kenneth Walker III (17.1)."
+        "blurb": "Final: Adam Schumacher 65.2 - Nolan Malo 114.6. Nolan Malo won by 49.4. Top scorers for Nolan Malo: ."
       },
       {
         "home": {
@@ -2821,91 +2473,9 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Biewen",
           "record": "7-7",
           "actual": 100.8,
-          "projected": 100.8,
-          "starters": [
-            {
-              "name": "Derrick Henry",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "BAL",
-              "proj": 15.4,
-              "actual": 0.4,
-              "injury": null
-            },
-            {
-              "name": "Nico Collins",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "HOU",
-              "proj": 13.0,
-              "actual": 4.3,
-              "injury": null
-            },
-            {
-              "name": "Travis Etienne Jr.",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "NO",
-              "proj": 14.9,
-              "actual": 6.7,
-              "injury": null
-            },
-            {
-              "name": "Isaiah Likely",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "NYG",
-              "proj": 13.9,
-              "actual": 22.6,
-              "injury": null
-            },
-            {
-              "name": "Seahawks D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "SEA",
-              "proj": 7.1,
-              "actual": 9.0,
-              "injury": null
-            },
-            {
-              "name": "Bryce Young",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "CAR",
-              "proj": 15.1,
-              "actual": 13.3,
-              "injury": null
-            },
-            {
-              "name": "Blake Corum",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "LAR",
-              "proj": 16.4,
-              "actual": 15.5,
-              "injury": null
-            },
-            {
-              "name": "Jameson Williams",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "DET",
-              "proj": 14.4,
-              "actual": 16.0,
-              "injury": null
-            },
-            {
-              "name": "Wil Lutz",
-              "slot": "K",
-              "pos": "K",
-              "pro": "DEN",
-              "proj": 8.7,
-              "actual": 13.0,
-              "injury": null
-            }
-          ],
-          "bench_proj": 48.3,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
           "injuries": []
         },
         "away": {
@@ -2915,91 +2485,9 @@ window.MATCHUPS_DATA = {
           "owner": "Evan Wieker",
           "record": "6-8",
           "actual": 141.5,
-          "projected": 141.5,
-          "starters": [
-            {
-              "name": "Jaxon Smith-Njigba",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "SEA",
-              "proj": 20.0,
-              "actual": 27.2,
-              "injury": null
-            },
-            {
-              "name": "Ashton Jeanty",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "LV",
-              "proj": 19.0,
-              "actual": 25.7,
-              "injury": null
-            },
-            {
-              "name": "Brock Bowers",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "LV",
-              "proj": 17.4,
-              "actual": 19.0,
-              "injury": null
-            },
-            {
-              "name": "Rome Odunze",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "CHI",
-              "proj": 12.5,
-              "actual": 9.6,
-              "injury": null
-            },
-            {
-              "name": "Trevor Lawrence",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "JAX",
-              "proj": 19.4,
-              "actual": 13.6,
-              "injury": null
-            },
-            {
-              "name": "Ollie Gordon II",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "MIA",
-              "proj": 13.3,
-              "actual": 15.8,
-              "injury": null
-            },
-            {
-              "name": "Broncos D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "DEN",
-              "proj": 4.0,
-              "actual": 7.0,
-              "injury": null
-            },
-            {
-              "name": "Jakobi Meyers",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "JAX",
-              "proj": 11.5,
-              "actual": 15.6,
-              "injury": null
-            },
-            {
-              "name": "Trey Smack",
-              "slot": "K",
-              "pos": "K",
-              "pro": "GB",
-              "proj": 8.0,
-              "actual": 8.0,
-              "injury": null
-            }
-          ],
-          "bench_proj": 83.5,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
           "injuries": []
         },
         "played": true,
@@ -3007,7 +2495,7 @@ window.MATCHUPS_DATA = {
         "margin": 40.7,
         "winner": "Evan Wieker",
         "phase": "recap",
-        "blurb": "Final: Evan Wieker 141.5 - Adam Biewen 100.8. Evan Wieker won by 40.7. Top scorers for Evan Wieker: Jaxon Smith-Njigba (27.2), Ashton Jeanty (25.7)."
+        "blurb": "Final: Evan Wieker 141.5 - Adam Biewen 100.8. Evan Wieker won by 40.7. Top scorers for Evan Wieker: ."
       },
       {
         "home": {
@@ -3017,102 +2505,10 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Kienitz",
           "record": "6-8",
           "actual": 115.1,
-          "projected": 115.1,
-          "starters": [
-            {
-              "name": "Jahmyr Gibbs",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "DET",
-              "proj": 26.5,
-              "actual": 24.4,
-              "injury": "QUESTIONABLE"
-            },
-            {
-              "name": "Quinshon Judkins",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "CLE",
-              "proj": 12.2,
-              "actual": 5.0,
-              "injury": null
-            },
-            {
-              "name": "Joe Burrow",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "CIN",
-              "proj": 19.2,
-              "actual": 21.5,
-              "injury": null
-            },
-            {
-              "name": "Aaron Jones Sr.",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "MIN",
-              "proj": 10.5,
-              "actual": 12.5,
-              "injury": null
-            },
-            {
-              "name": "Matthew Golden",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "GB",
-              "proj": 16.5,
-              "actual": 16.5,
-              "injury": null
-            },
-            {
-              "name": "Keenan Allen",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "SF",
-              "proj": 11.7,
-              "actual": 14.9,
-              "injury": null
-            },
-            {
-              "name": "Cairo Santos",
-              "slot": "K",
-              "pos": "K",
-              "pro": "CHI",
-              "proj": 9.7,
-              "actual": 3.0,
-              "injury": null
-            },
-            {
-              "name": "Lions D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "DET",
-              "proj": 7.0,
-              "actual": 7.0,
-              "injury": null
-            },
-            {
-              "name": "AJ Barner",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "SEA",
-              "proj": 7.2,
-              "actual": 10.3,
-              "injury": null
-            }
-          ],
-          "bench_proj": 20.3,
-          "injuries": [
-            {
-              "name": "Jahmyr Gibbs",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "DET",
-              "proj": 26.5,
-              "actual": 24.4,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
+          "injuries": []
         },
         "away": {
           "teamId": 9,
@@ -3121,91 +2517,9 @@ window.MATCHUPS_DATA = {
           "owner": "logan rezac",
           "record": "5-9",
           "actual": 120.6,
-          "projected": 120.6,
-          "starters": [
-            {
-              "name": "Ja'Marr Chase",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "CIN",
-              "proj": 20.2,
-              "actual": 14.0,
-              "injury": null
-            },
-            {
-              "name": "Omarion Hampton",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "LAC",
-              "proj": 14.1,
-              "actual": 10.8,
-              "injury": null
-            },
-            {
-              "name": "Garrett Wilson",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "NYJ",
-              "proj": 12.5,
-              "actual": 25.6,
-              "injury": null
-            },
-            {
-              "name": "Cam Skattebo",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "NYG",
-              "proj": 10.0,
-              "actual": 4.3,
-              "injury": null
-            },
-            {
-              "name": "Harold Fannin Jr.",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "CLE",
-              "proj": 11.7,
-              "actual": 10.9,
-              "injury": null
-            },
-            {
-              "name": "Jacory Croskey-Merritt",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "WSH",
-              "proj": 9.8,
-              "actual": 21.2,
-              "injury": null
-            },
-            {
-              "name": "Patrick Mahomes",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "KC",
-              "proj": 15.0,
-              "actual": 13.8,
-              "injury": null
-            },
-            {
-              "name": "Texans D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "HOU",
-              "proj": 7.3,
-              "actual": 10.0,
-              "injury": null
-            },
-            {
-              "name": "Matt Gay",
-              "slot": "K",
-              "pos": "K",
-              "pro": "LV",
-              "proj": 10.8,
-              "actual": 10.0,
-              "injury": null
-            }
-          ],
-          "bench_proj": 38.6,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
           "injuries": []
         },
         "played": true,
@@ -3213,7 +2527,7 @@ window.MATCHUPS_DATA = {
         "margin": 5.5,
         "winner": "logan rezac",
         "phase": "recap",
-        "blurb": "Final: logan rezac 120.6 - Brady Kienitz 115.1. logan rezac won by 5.5. Top scorers for logan rezac: Garrett Wilson (25.6), Jacory Croskey-Merritt (21.2)."
+        "blurb": "Final: logan rezac 120.6 - Brady Kienitz 115.1. logan rezac won by 5.5. Top scorers for logan rezac: ."
       },
       {
         "home": {
@@ -3223,91 +2537,9 @@ window.MATCHUPS_DATA = {
           "owner": "Peter Lundquist",
           "record": "6-8",
           "actual": 72.2,
-          "projected": 72.2,
-          "starters": [
-            {
-              "name": "Jonathan Taylor",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "IND",
-              "proj": 17.6,
-              "actual": 13.5,
-              "injury": null
-            },
-            {
-              "name": "DeVonta Smith",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "PHI",
-              "proj": 15.1,
-              "actual": 7.4,
-              "injury": null
-            },
-            {
-              "name": "Jaylen Warren",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "PIT",
-              "proj": 14.1,
-              "actual": 4.1,
-              "injury": null
-            },
-            {
-              "name": "Ka'imi Fairbairn",
-              "slot": "K",
-              "pos": "K",
-              "pro": "HOU",
-              "proj": 9.4,
-              "actual": 4.0,
-              "injury": null
-            },
-            {
-              "name": "Denzel Boston",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "CLE",
-              "proj": 11.6,
-              "actual": 18.9,
-              "injury": null
-            },
-            {
-              "name": "Zay Flowers",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "BAL",
-              "proj": 14.0,
-              "actual": 10.9,
-              "injury": null
-            },
-            {
-              "name": "Cam Ward",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "TEN",
-              "proj": 20.8,
-              "actual": 8.5,
-              "injury": null
-            },
-            {
-              "name": "Jaguars D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "JAX",
-              "proj": 5.0,
-              "actual": 5.0,
-              "injury": null
-            },
-            {
-              "name": "Tommy Tremble",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "CAR",
-              "proj": 9.6,
-              "actual": -0.1,
-              "injury": null
-            }
-          ],
-          "bench_proj": 39.1,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
           "injuries": []
         },
         "away": {
@@ -3317,14 +2549,978 @@ window.MATCHUPS_DATA = {
           "owner": "Jordan Schommer",
           "record": "6-8",
           "actual": 84.0,
-          "projected": 84.0,
+          "projected": 0,
+          "starters": [],
+          "bench_proj": 0.0,
+          "injuries": []
+        },
+        "played": true,
+        "playoff": true,
+        "margin": 11.8,
+        "winner": "Jordan Schommer",
+        "phase": "recap",
+        "blurb": "Final: Jordan Schommer 84.0 - Peter Lundquist 72.2. Jordan Schommer won by 11.8. Top scorers for Jordan Schommer: ."
+      }
+    ],
+    "17": [
+      {
+        "home": {
+          "teamId": 1,
+          "guid": "{1E802642-486D-481B-AFCD-15A8361DC042}",
+          "team": "The K9 Unit",
+          "owner": "Nolan Malo",
+          "record": "10-4",
+          "actual": 0.0,
+          "projected": 128.9,
+          "starters": [
+            {
+              "name": "Amon-Ra St. Brown",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "DET",
+              "proj": 18.3,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Kenneth Walker III",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "KC",
+              "proj": 21.2,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Javonte Williams",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "DAL",
+              "proj": 17.1,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Vikings D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "MIN",
+              "proj": 6.5,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Chris Olave",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "NO",
+              "proj": 14.7,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Jordan Love",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "GB",
+              "proj": 16.8,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Jake Bates",
+              "slot": "K",
+              "pos": "K",
+              "pro": "DET",
+              "proj": 9.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Sean Tucker",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "TB",
+              "proj": 17.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Juwan Johnson",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "NO",
+              "proj": 8.3,
+              "actual": 0.0,
+              "injury": null
+            }
+          ],
+          "bench_proj": 74.3,
+          "injuries": []
+        },
+        "away": {
+          "teamId": 7,
+          "guid": "{214CEE7E-F6A4-48A0-A7C9-01B1F7ED4A51}",
+          "team": "Team Douglas",
+          "owner": "Isaac Douglas",
+          "record": "7-7",
+          "actual": 0.0,
+          "projected": 129.7,
+          "starters": [
+            {
+              "name": "James Cook III",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "BUF",
+              "proj": 17.1,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Justin Jefferson",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "MIN",
+              "proj": 18.7,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "George Pickens",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "DAL",
+              "proj": 16.3,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Malik Nabers",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "NYG",
+              "proj": 16.3,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "D'Andre Swift",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "CHI",
+              "proj": 19.5,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Sam LaPorta",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "DET",
+              "proj": 9.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Caleb Williams",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "CHI",
+              "proj": 18.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Cam Little",
+              "slot": "K",
+              "pos": "K",
+              "pro": "JAX",
+              "proj": 11.1,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Eagles D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "PHI",
+              "proj": 2.5,
+              "actual": 0.0,
+              "injury": null
+            }
+          ],
+          "bench_proj": 55.1,
+          "injuries": []
+        },
+        "played": false,
+        "playoff": true,
+        "margin": null,
+        "winner": null,
+        "phase": "preview",
+        "blurb": "Isaac Douglas (7-7) at Nolan Malo (10-4). Projected: Isaac Douglas 129.7 - Nolan Malo 128.9. Isaac Douglas favored by 0.8.",
+        "home_form": {
+          "record_last_n": "2-1",
+          "games_considered": 3,
+          "season_avg": 126.9,
+          "recent_avg": 115.5,
+          "streak": 2,
+          "streak_type": "W",
+          "trend": "down"
+        },
+        "away_form": {
+          "record_last_n": "3-0",
+          "games_considered": 3,
+          "season_avg": 116.7,
+          "recent_avg": 122.5,
+          "streak": 3,
+          "streak_type": "W",
+          "trend": "up"
+        },
+        "players_to_watch": [
+          {
+            "name": "Kenneth Walker III",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "KC",
+            "proj": 21.2,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Nolan Malo"
+          },
+          {
+            "name": "D'Andre Swift",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "CHI",
+            "proj": 19.5,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Isaac Douglas"
+          },
+          {
+            "name": "Justin Jefferson",
+            "slot": "WR",
+            "pos": "WR",
+            "pro": "MIN",
+            "proj": 18.7,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Isaac Douglas"
+          },
+          {
+            "name": "Caleb Williams",
+            "slot": "QB",
+            "pos": "QB",
+            "pro": "CHI",
+            "proj": 18.6,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Isaac Douglas"
+          }
+        ],
+        "positional_edges": [
+          {
+            "pos": "D/ST",
+            "home_proj": 6.5,
+            "away_proj": 2.5,
+            "edge": "home"
+          },
+          {
+            "pos": "K",
+            "home_proj": 9.0,
+            "away_proj": 11.1,
+            "edge": "away"
+          },
+          {
+            "pos": "QB",
+            "home_proj": 16.8,
+            "away_proj": 18.6,
+            "edge": "away"
+          },
+          {
+            "pos": "RB",
+            "home_proj": 55.3,
+            "away_proj": 36.6,
+            "edge": "home"
+          },
+          {
+            "pos": "TE",
+            "home_proj": 8.3,
+            "away_proj": 9.6,
+            "edge": "away"
+          },
+          {
+            "pos": "WR",
+            "home_proj": 33.0,
+            "away_proj": 51.3,
+            "edge": "away"
+          }
+        ],
+        "revenge": {
+          "week": 3,
+          "home_won": true,
+          "home_pts": 129.8,
+          "away_pts": 109.5
+        },
+        "fun_facts": [
+          "This is their 3rd meeting this season.",
+          "Isaac Douglas owns the league's longest active winning streak at 3 games."
+        ],
+        "head_to_head": {
+          "home_w": 6,
+          "home_l": 3
+        }
+      },
+      {
+        "home": {
+          "teamId": 10,
+          "guid": "{BC6481E5-1168-4B47-B4A1-C2FC40AC0CC8}",
+          "team": "Osama Bin Madden",
+          "owner": "Austin Carter",
+          "record": "11-3",
+          "actual": 0.0,
+          "projected": 135.2,
+          "starters": [
+            {
+              "name": "CeeDee Lamb",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "DAL",
+              "proj": 19.6,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Josh Allen",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "BUF",
+              "proj": 23.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Parker Washington",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "JAX",
+              "proj": 15.1,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Christian Watson",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "GB",
+              "proj": 14.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Tony Pollard",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "TEN",
+              "proj": 16.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Chuba Hubbard",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "CAR",
+              "proj": 19.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "T.J. Hockenson",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "MIN",
+              "proj": 12.1,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Spencer Shrader",
+              "slot": "K",
+              "pos": "K",
+              "pro": "IND",
+              "proj": 8.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Saints D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "NO",
+              "proj": 6.8,
+              "actual": 0.0,
+              "injury": null
+            }
+          ],
+          "bench_proj": 84.0,
+          "injuries": [
+            {
+              "name": "CeeDee Lamb",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "DAL",
+              "proj": 19.6,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
+        },
+        "away": {
+          "teamId": 4,
+          "guid": "{07B9A42C-8236-44B7-AB55-CD71EA6A7EFF}",
+          "team": "I Wanna Go Fast",
+          "owner": "Adam Schumacher",
+          "record": "6-8",
+          "actual": 0.0,
+          "projected": 132.1,
+          "starters": [
+            {
+              "name": "Christian McCaffrey",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "SF",
+              "proj": 22.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Trey McBride",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "ARI",
+              "proj": 14.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Tee Higgins",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "CIN",
+              "proj": 14.3,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "DJ Moore",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "BUF",
+              "proj": 14.4,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Rhamondre Stevenson",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "NE",
+              "proj": 15.7,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Brock Purdy",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "SF",
+              "proj": 21.9,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Will Reichard",
+              "slot": "K",
+              "pos": "K",
+              "pro": "MIN",
+              "proj": 8.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Breece Hall",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "NYJ",
+              "proj": 12.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "49ers D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "SF",
+              "proj": 7.8,
+              "actual": 0.0,
+              "injury": null
+            }
+          ],
+          "bench_proj": 54.3,
+          "injuries": [
+            {
+              "name": "DJ Moore",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "BUF",
+              "proj": 14.4,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
+        },
+        "played": false,
+        "playoff": true,
+        "margin": null,
+        "winner": null,
+        "phase": "preview",
+        "blurb": "Adam Schumacher (6-8) at Austin Carter (11-3). Projected: Adam Schumacher 132.1 - Austin Carter 135.2. Austin Carter favored by 3.1.",
+        "home_form": {
+          "record_last_n": "2-1",
+          "games_considered": 3,
+          "season_avg": 132.0,
+          "recent_avg": 138.0,
+          "streak": 1,
+          "streak_type": "L",
+          "trend": "up"
+        },
+        "away_form": {
+          "record_last_n": "1-2",
+          "games_considered": 3,
+          "season_avg": 119.3,
+          "recent_avg": 104.7,
+          "streak": 1,
+          "streak_type": "L",
+          "trend": "down"
+        },
+        "players_to_watch": [
+          {
+            "name": "Josh Allen",
+            "slot": "QB",
+            "pos": "QB",
+            "pro": "BUF",
+            "proj": 23.4,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Austin Carter"
+          },
+          {
+            "name": "Christian McCaffrey",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "SF",
+            "proj": 22.4,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Adam Schumacher"
+          },
+          {
+            "name": "Brock Purdy",
+            "slot": "QB",
+            "pos": "QB",
+            "pro": "SF",
+            "proj": 21.9,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Adam Schumacher"
+          },
+          {
+            "name": "CeeDee Lamb",
+            "slot": "WR",
+            "pos": "WR",
+            "pro": "DAL",
+            "proj": 19.6,
+            "actual": 0.0,
+            "injury": "QUESTIONABLE",
+            "owner": "Austin Carter"
+          }
+        ],
+        "positional_edges": [
+          {
+            "pos": "D/ST",
+            "home_proj": 6.8,
+            "away_proj": 7.8,
+            "edge": "even"
+          },
+          {
+            "pos": "K",
+            "home_proj": 8.6,
+            "away_proj": 8.4,
+            "edge": "even"
+          },
+          {
+            "pos": "QB",
+            "home_proj": 23.4,
+            "away_proj": 21.9,
+            "edge": "home"
+          },
+          {
+            "pos": "RB",
+            "home_proj": 35.0,
+            "away_proj": 50.7,
+            "edge": "away"
+          },
+          {
+            "pos": "TE",
+            "home_proj": 12.1,
+            "away_proj": 14.6,
+            "edge": "away"
+          },
+          {
+            "pos": "WR",
+            "home_proj": 49.3,
+            "away_proj": 28.7,
+            "edge": "home"
+          }
+        ],
+        "revenge": {
+          "week": 1,
+          "home_won": true,
+          "home_pts": 112.2,
+          "away_pts": 106.1
+        },
+        "fun_facts": [
+          "This is their 3rd meeting this season."
+        ],
+        "head_to_head": {
+          "home_w": 7,
+          "home_l": 3
+        }
+      },
+      {
+        "home": {
+          "teamId": 6,
+          "guid": "{DFC23B6A-5640-4C16-823B-6A56401C1672}",
+          "team": "Queen Henry",
+          "owner": "Adam Biewen",
+          "record": "7-7",
+          "actual": 0.0,
+          "projected": 115.2,
+          "starters": [
+            {
+              "name": "Derrick Henry",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "BAL",
+              "proj": 12.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Nico Collins",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "HOU",
+              "proj": 12.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Travis Etienne Jr.",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "NO",
+              "proj": 13.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Isaiah Likely",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "NYG",
+              "proj": 15.2,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Seahawks D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "SEA",
+              "proj": 6.1,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Bryce Young",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "CAR",
+              "proj": 15.8,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Blake Corum",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "LAR",
+              "proj": 18.1,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Jameson Williams",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "DET",
+              "proj": 12.7,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Wil Lutz",
+              "slot": "K",
+              "pos": "K",
+              "pro": "DEN",
+              "proj": 9.2,
+              "actual": 0.0,
+              "injury": null
+            }
+          ],
+          "bench_proj": 46.3,
+          "injuries": []
+        },
+        "away": {
+          "teamId": 13,
+          "guid": "{A21C0C37-188D-4AA4-9390-86DD9FC19C07}",
+          "team": "Team Wieker",
+          "owner": "Evan Wieker",
+          "record": "6-8",
+          "actual": 0.0,
+          "projected": 122.8,
+          "starters": [
+            {
+              "name": "Jaxon Smith-Njigba",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "SEA",
+              "proj": 21.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Ashton Jeanty",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "LV",
+              "proj": 19.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Brock Bowers",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "LV",
+              "proj": 16.7,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Rome Odunze",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "CHI",
+              "proj": 11.8,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Trevor Lawrence",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "JAX",
+              "proj": 16.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Ollie Gordon II",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "MIA",
+              "proj": 11.9,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Broncos D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "DEN",
+              "proj": 7.2,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Jakobi Meyers",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "JAX",
+              "proj": 10.3,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Trey Smack",
+              "slot": "K",
+              "pos": "K",
+              "pro": "GB",
+              "proj": 8.1,
+              "actual": 0.0,
+              "injury": null
+            }
+          ],
+          "bench_proj": 84.0,
+          "injuries": []
+        },
+        "played": false,
+        "playoff": true,
+        "margin": null,
+        "winner": null,
+        "phase": "preview",
+        "blurb": "Evan Wieker (6-8) at Adam Biewen (7-7). Projected: Evan Wieker 122.8 - Adam Biewen 115.2. Evan Wieker favored by 7.6.",
+        "home_form": {
+          "record_last_n": "1-2",
+          "games_considered": 3,
+          "season_avg": 120.2,
+          "recent_avg": 123.6,
+          "streak": 2,
+          "streak_type": "L",
+          "trend": "up"
+        },
+        "away_form": {
+          "record_last_n": "1-2",
+          "games_considered": 3,
+          "season_avg": 124.2,
+          "recent_avg": 122.3,
+          "streak": 1,
+          "streak_type": "W",
+          "trend": "steady"
+        },
+        "players_to_watch": [
+          {
+            "name": "Jaxon Smith-Njigba",
+            "slot": "WR",
+            "pos": "WR",
+            "pro": "SEA",
+            "proj": 21.4,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Evan Wieker"
+          },
+          {
+            "name": "Ashton Jeanty",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "LV",
+            "proj": 19.4,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Evan Wieker"
+          },
+          {
+            "name": "Blake Corum",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "LAR",
+            "proj": 18.1,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Adam Biewen"
+          },
+          {
+            "name": "Brock Bowers",
+            "slot": "TE",
+            "pos": "TE",
+            "pro": "LV",
+            "proj": 16.7,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Evan Wieker"
+          }
+        ],
+        "positional_edges": [
+          {
+            "pos": "D/ST",
+            "home_proj": 6.1,
+            "away_proj": 7.2,
+            "edge": "away"
+          },
+          {
+            "pos": "K",
+            "home_proj": 9.2,
+            "away_proj": 8.1,
+            "edge": "home"
+          },
+          {
+            "pos": "QB",
+            "home_proj": 15.8,
+            "away_proj": 16.0,
+            "edge": "even"
+          },
+          {
+            "pos": "RB",
+            "home_proj": 43.7,
+            "away_proj": 31.3,
+            "edge": "home"
+          },
+          {
+            "pos": "TE",
+            "home_proj": 15.2,
+            "away_proj": 16.7,
+            "edge": "away"
+          },
+          {
+            "pos": "WR",
+            "home_proj": 25.1,
+            "away_proj": 43.5,
+            "edge": "away"
+          }
+        ],
+        "revenge": {
+          "week": 1,
+          "home_won": true,
+          "home_pts": 165.6,
+          "away_pts": 146.9
+        },
+        "fun_facts": [
+          "This is their 4th meeting this season."
+        ],
+        "head_to_head": {
+          "home_w": 5,
+          "home_l": 4
+        }
+      },
+      {
+        "home": {
+          "teamId": 5,
+          "guid": "{7BD3788C-9335-48CB-9DFF-0A5BB903C94F}",
+          "team": "Lovin Hurts",
+          "owner": "Jordan Schommer",
+          "record": "6-8",
+          "actual": 0.0,
+          "projected": 86.9,
           "starters": [
             {
               "name": "Bijan Robinson",
               "slot": "RB",
               "pos": "RB",
               "pro": "ATL",
-              "proj": 0.0,
+              "proj": 18.2,
               "actual": 0.0,
               "injury": "OUT"
             },
@@ -3333,8 +3529,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "KC",
-              "proj": 8.8,
-              "actual": 19.6,
+              "proj": 10.6,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3342,8 +3538,8 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "CAR",
-              "proj": 13.7,
-              "actual": 21.7,
+              "proj": 15.0,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3351,8 +3547,8 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "WR",
               "pro": "LAC",
-              "proj": 13.4,
-              "actual": 10.2,
+              "proj": 10.8,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3360,8 +3556,8 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "SF",
-              "proj": 13.1,
-              "actual": 4.7,
+              "proj": 12.3,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3369,8 +3565,8 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "MIN",
-              "proj": 14.5,
-              "actual": 13.3,
+              "proj": 13.2,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3378,8 +3574,8 @@ window.MATCHUPS_DATA = {
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "BUF",
-              "proj": 4.3,
-              "actual": 1.0,
+              "proj": 7.7,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3387,8 +3583,8 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "WSH",
-              "proj": 6.2,
-              "actual": 3.5,
+              "proj": 5.6,
+              "actual": 0.0,
               "injury": null
             },
             {
@@ -3396,30 +3592,552 @@ window.MATCHUPS_DATA = {
               "slot": "K",
               "pos": "K",
               "pro": "NYJ",
-              "proj": 12.7,
-              "actual": 10.0,
+              "proj": 11.8,
+              "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 65.3,
+          "bench_proj": 77.0,
           "injuries": [
             {
               "name": "Bijan Robinson",
               "slot": "RB",
               "pos": "RB",
               "pro": "ATL",
-              "proj": 0.0,
+              "proj": 18.2,
               "actual": 0.0,
               "injury": "OUT"
             }
           ]
         },
-        "played": true,
+        "away": {
+          "teamId": 9,
+          "guid": "{79B586DB-84C7-4119-B586-DB84C7411970}",
+          "team": "The Hamptons (suck)",
+          "owner": "logan rezac",
+          "record": "5-9",
+          "actual": 0.0,
+          "projected": 111.7,
+          "starters": [
+            {
+              "name": "Ja'Marr Chase",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "CIN",
+              "proj": 20.9,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Omarion Hampton",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "LAC",
+              "proj": 11.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Garrett Wilson",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "NYJ",
+              "proj": 12.8,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Cam Skattebo",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "NYG",
+              "proj": 12.3,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Harold Fannin Jr.",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "CLE",
+              "proj": 12.2,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Jacory Croskey-Merritt",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "WSH",
+              "proj": 9.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Patrick Mahomes",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "KC",
+              "proj": 16.8,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Texans D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "HOU",
+              "proj": 4.9,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Matt Gay",
+              "slot": "K",
+              "pos": "K",
+              "pro": "LV",
+              "proj": 10.8,
+              "actual": 0.0,
+              "injury": null
+            }
+          ],
+          "bench_proj": 51.5,
+          "injuries": []
+        },
+        "played": false,
         "playoff": true,
-        "margin": 11.8,
-        "winner": "Jordan Schommer",
-        "phase": "recap",
-        "blurb": "Final: Jordan Schommer 84.0 - Peter Lundquist 72.2. Jordan Schommer won by 11.8. Top scorers for Jordan Schommer: Tetairoa McMillan (21.7), Rashee Rice (19.6)."
+        "margin": null,
+        "winner": null,
+        "phase": "preview",
+        "blurb": "logan rezac (5-9) at Jordan Schommer (6-8). Projected: logan rezac 111.7 - Jordan Schommer 86.9. logan rezac favored by 24.8.",
+        "home_form": {
+          "record_last_n": "1-2",
+          "games_considered": 3,
+          "season_avg": 107.3,
+          "recent_avg": 91.0,
+          "streak": 1,
+          "streak_type": "W",
+          "trend": "down"
+        },
+        "away_form": {
+          "record_last_n": "2-1",
+          "games_considered": 3,
+          "season_avg": 118.4,
+          "recent_avg": 113.5,
+          "streak": 2,
+          "streak_type": "W",
+          "trend": "down"
+        },
+        "players_to_watch": [
+          {
+            "name": "Ja'Marr Chase",
+            "slot": "WR",
+            "pos": "WR",
+            "pro": "CIN",
+            "proj": 20.9,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "logan rezac"
+          },
+          {
+            "name": "Bijan Robinson",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "ATL",
+            "proj": 18.2,
+            "actual": 0.0,
+            "injury": "OUT",
+            "owner": "Jordan Schommer"
+          },
+          {
+            "name": "Patrick Mahomes",
+            "slot": "QB",
+            "pos": "QB",
+            "pro": "KC",
+            "proj": 16.8,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "logan rezac"
+          },
+          {
+            "name": "Tetairoa McMillan",
+            "slot": "WR",
+            "pos": "WR",
+            "pro": "CAR",
+            "proj": 15.0,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Jordan Schommer"
+          }
+        ],
+        "positional_edges": [
+          {
+            "pos": "D/ST",
+            "home_proj": 7.7,
+            "away_proj": 4.9,
+            "edge": "home"
+          },
+          {
+            "pos": "K",
+            "home_proj": 11.8,
+            "away_proj": 10.8,
+            "edge": "even"
+          },
+          {
+            "pos": "QB",
+            "home_proj": 13.2,
+            "away_proj": 16.8,
+            "edge": "away"
+          },
+          {
+            "pos": "RB",
+            "home_proj": 23.8,
+            "away_proj": 33.3,
+            "edge": "away"
+          },
+          {
+            "pos": "TE",
+            "home_proj": 12.3,
+            "away_proj": 12.2,
+            "edge": "even"
+          },
+          {
+            "pos": "WR",
+            "home_proj": 36.4,
+            "away_proj": 33.7,
+            "edge": "home"
+          }
+        ],
+        "revenge": {
+          "week": 3,
+          "home_won": false,
+          "home_pts": 140.1,
+          "away_pts": 141.3
+        },
+        "fun_facts": [
+          "This is their 4th meeting this season."
+        ],
+        "head_to_head": {
+          "home_w": 6,
+          "home_l": 4
+        }
+      },
+      {
+        "home": {
+          "teamId": 3,
+          "guid": "{A06B4F36-DC61-41F2-9C64-8272C7491F00}",
+          "team": "Tyreek's Condom",
+          "owner": "Brady Kienitz",
+          "record": "6-8",
+          "actual": 0.0,
+          "projected": 110.4,
+          "starters": [
+            {
+              "name": "Jahmyr Gibbs",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "DET",
+              "proj": 24.6,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Quinshon Judkins",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "CLE",
+              "proj": 12.2,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Joe Burrow",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "CIN",
+              "proj": 20.5,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Aaron Jones Sr.",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "MIN",
+              "proj": 10.7,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Matthew Golden",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "GB",
+              "proj": 14.9,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Keenan Allen",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "SF",
+              "proj": 6.7,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Cairo Santos",
+              "slot": "K",
+              "pos": "K",
+              "pro": "CHI",
+              "proj": 8.7,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Lions D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "DET",
+              "proj": 4.4,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "AJ Barner",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "SEA",
+              "proj": 7.7,
+              "actual": 0.0,
+              "injury": null
+            }
+          ],
+          "bench_proj": 49.0,
+          "injuries": [
+            {
+              "name": "Jahmyr Gibbs",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "DET",
+              "proj": 24.6,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
+        },
+        "away": {
+          "teamId": 12,
+          "guid": "{F4B41835-8B16-4D28-A4C3-6AA3429150F0}",
+          "team": "Rebound, Execute, Defend",
+          "owner": "Peter Lundquist",
+          "record": "6-8",
+          "actual": 0.0,
+          "projected": 107.6,
+          "starters": [
+            {
+              "name": "Jonathan Taylor",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "IND",
+              "proj": 14.7,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "DeVonta Smith",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "PHI",
+              "proj": 15.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Jaylen Warren",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "PIT",
+              "proj": 13.7,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Ka'imi Fairbairn",
+              "slot": "K",
+              "pos": "K",
+              "pro": "HOU",
+              "proj": 10.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Denzel Boston",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "CLE",
+              "proj": 12.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Zay Flowers",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "BAL",
+              "proj": 15.0,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Cam Ward",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "TEN",
+              "proj": 13.5,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Jaguars D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "JAX",
+              "proj": 7.5,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Tommy Tremble",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "CAR",
+              "proj": 6.2,
+              "actual": 0.0,
+              "injury": null
+            }
+          ],
+          "bench_proj": 76.1,
+          "injuries": []
+        },
+        "played": false,
+        "playoff": true,
+        "margin": null,
+        "winner": null,
+        "phase": "preview",
+        "blurb": "Peter Lundquist (6-8) at Brady Kienitz (6-8). Projected: Peter Lundquist 107.6 - Brady Kienitz 110.4. Brady Kienitz favored by 2.8.",
+        "home_form": {
+          "record_last_n": "1-2",
+          "games_considered": 3,
+          "season_avg": 118.9,
+          "recent_avg": 105.9,
+          "streak": 1,
+          "streak_type": "L",
+          "trend": "down"
+        },
+        "away_form": {
+          "record_last_n": "1-2",
+          "games_considered": 3,
+          "season_avg": 110.8,
+          "recent_avg": 97.1,
+          "streak": 2,
+          "streak_type": "L",
+          "trend": "down"
+        },
+        "players_to_watch": [
+          {
+            "name": "Jahmyr Gibbs",
+            "slot": "FLEX",
+            "pos": "RB",
+            "pro": "DET",
+            "proj": 24.6,
+            "actual": 0.0,
+            "injury": "QUESTIONABLE",
+            "owner": "Brady Kienitz"
+          },
+          {
+            "name": "Joe Burrow",
+            "slot": "QB",
+            "pos": "QB",
+            "pro": "CIN",
+            "proj": 20.5,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Brady Kienitz"
+          },
+          {
+            "name": "DeVonta Smith",
+            "slot": "WR",
+            "pos": "WR",
+            "pro": "PHI",
+            "proj": 15.0,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Peter Lundquist"
+          },
+          {
+            "name": "Zay Flowers",
+            "slot": "WR",
+            "pos": "WR",
+            "pro": "BAL",
+            "proj": 15.0,
+            "actual": 0.0,
+            "injury": null,
+            "owner": "Peter Lundquist"
+          }
+        ],
+        "positional_edges": [
+          {
+            "pos": "D/ST",
+            "home_proj": 4.4,
+            "away_proj": 7.5,
+            "edge": "away"
+          },
+          {
+            "pos": "K",
+            "home_proj": 8.7,
+            "away_proj": 10.0,
+            "edge": "away"
+          },
+          {
+            "pos": "QB",
+            "home_proj": 20.5,
+            "away_proj": 13.5,
+            "edge": "home"
+          },
+          {
+            "pos": "RB",
+            "home_proj": 47.5,
+            "away_proj": 28.4,
+            "edge": "home"
+          },
+          {
+            "pos": "TE",
+            "home_proj": 7.7,
+            "away_proj": 6.2,
+            "edge": "home"
+          },
+          {
+            "pos": "WR",
+            "home_proj": 21.6,
+            "away_proj": 42.0,
+            "edge": "away"
+          }
+        ],
+        "revenge": {
+          "week": 7,
+          "home_won": false,
+          "home_pts": 105.5,
+          "away_pts": 123.0
+        },
+        "fun_facts": [
+          "This is their 3rd meeting this season."
+        ],
+        "head_to_head": {
+          "home_w": 3,
+          "home_l": 6
+        }
       }
     ]
   }
