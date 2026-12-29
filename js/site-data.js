@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-29T04:35:31+00:00",
+  "generated_at": "2026-12-29T06:53:18+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -2512,7 +2512,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 317.3,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": -16008,

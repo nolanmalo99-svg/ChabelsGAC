@@ -3026,7 +3026,7 @@ window.MATCHUPS_DATA = {
               "pro": "DET",
               "proj": 26.5,
               "actual": 24.4,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Quinshon Judkins",
@@ -3102,7 +3102,17 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 20.3,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Jahmyr Gibbs",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "DET",
+              "proj": 26.5,
+              "actual": 24.4,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "away": {
           "teamId": 9,
