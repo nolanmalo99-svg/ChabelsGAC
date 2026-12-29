@@ -2512,8 +2512,8 @@ window.MATCHUPS_DATA = {
           "team": "Team Douglas",
           "owner": "Isaac Douglas",
           "record": "7-7",
-          "actual": 116.2,
-          "projected": 128.6,
+          "actual": 119.3,
+          "projected": 119.3,
           "starters": [
             {
               "name": "James Cook III",
@@ -2548,7 +2548,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "NYG",
               "proj": 15.0,
-              "actual": 5.5,
+              "actual": 6.6,
               "injury": null
             },
             {
@@ -2566,7 +2566,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "DET",
               "proj": 9.8,
-              "actual": 3.5,
+              "actual": 5.5,
               "injury": null
             },
             {
@@ -2602,10 +2602,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 1.8,
+        "margin": 4.9,
         "winner": "Isaac Douglas",
         "phase": "recap",
-        "blurb": "Final: Isaac Douglas 116.2 - Austin Carter 114.4. Isaac Douglas won by 1.8. Top scorers for Isaac Douglas: George Pickens (31.3), D'Andre Swift (22.0)."
+        "blurb": "Final: Isaac Douglas 119.3 - Austin Carter 114.4. Isaac Douglas won by 4.9. Top scorers for Isaac Douglas: George Pickens (31.3), D'Andre Swift (22.0)."
       },
       {
         "home": {
@@ -2614,8 +2614,8 @@ window.MATCHUPS_DATA = {
           "team": "The K9 Unit",
           "owner": "Nolan Malo",
           "record": "10-4",
-          "actual": 106.2,
-          "projected": 118.7,
+          "actual": 114.6,
+          "projected": 114.6,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2623,7 +2623,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "DET",
               "proj": 15.4,
-              "actual": 10.0,
+              "actual": 15.4,
               "injury": null
             },
             {
@@ -2677,7 +2677,7 @@ window.MATCHUPS_DATA = {
               "pos": "K",
               "pro": "DET",
               "proj": 9.7,
-              "actual": 1.0,
+              "actual": 4.0,
               "injury": null
             },
             {
@@ -2808,10 +2808,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 41.0,
+        "margin": 49.4,
         "winner": "Nolan Malo",
         "phase": "recap",
-        "blurb": "Final: Adam Schumacher 65.2 - Nolan Malo 106.2. Nolan Malo won by 41.0. Top scorers for Nolan Malo: Sean Tucker (21.9), Kenneth Walker III (17.1)."
+        "blurb": "Final: Adam Schumacher 65.2 - Nolan Malo 114.6. Nolan Malo won by 49.4. Top scorers for Nolan Malo: Sean Tucker (21.9), Kenneth Walker III (17.1)."
       },
       {
         "home": {
@@ -2820,8 +2820,8 @@ window.MATCHUPS_DATA = {
           "team": "Queen Henry",
           "owner": "Adam Biewen",
           "record": "7-7",
-          "actual": 78.3,
-          "projected": 92.4,
+          "actual": 100.8,
+          "projected": 100.8,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -2856,7 +2856,7 @@ window.MATCHUPS_DATA = {
               "pos": "TE",
               "pro": "NYG",
               "proj": 13.9,
-              "actual": 5.2,
+              "actual": 22.6,
               "injury": null
             },
             {
@@ -2892,7 +2892,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "DET",
               "proj": 14.4,
-              "actual": 10.9,
+              "actual": 16.0,
               "injury": null
             },
             {
@@ -3004,10 +3004,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 63.2,
+        "margin": 40.7,
         "winner": "Evan Wieker",
         "phase": "recap",
-        "blurb": "Final: Evan Wieker 141.5 - Adam Biewen 78.3. Evan Wieker won by 63.2. Top scorers for Evan Wieker: Jaxon Smith-Njigba (27.2), Ashton Jeanty (25.7)."
+        "blurb": "Final: Evan Wieker 141.5 - Adam Biewen 100.8. Evan Wieker won by 40.7. Top scorers for Evan Wieker: Jaxon Smith-Njigba (27.2), Ashton Jeanty (25.7)."
       },
       {
         "home": {
@@ -3016,8 +3016,8 @@ window.MATCHUPS_DATA = {
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
           "record": "6-8",
-          "actual": 112.4,
-          "projected": 125.2,
+          "actual": 115.1,
+          "projected": 115.1,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -3025,7 +3025,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "DET",
               "proj": 26.5,
-              "actual": 20.7,
+              "actual": 24.4,
               "injury": null
             },
             {
@@ -3088,7 +3088,7 @@ window.MATCHUPS_DATA = {
               "pos": "D/ST",
               "pro": "DET",
               "proj": 7.0,
-              "actual": 8.0,
+              "actual": 7.0,
               "injury": null
             },
             {
@@ -3110,8 +3110,8 @@ window.MATCHUPS_DATA = {
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
           "record": "5-9",
-          "actual": 118.8,
-          "projected": 123.9,
+          "actual": 120.6,
+          "projected": 120.6,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3146,7 +3146,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "NYG",
               "proj": 10.0,
-              "actual": 2.5,
+              "actual": 4.3,
               "injury": null
             },
             {
@@ -3200,10 +3200,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 6.4,
+        "margin": 5.5,
         "winner": "logan rezac",
         "phase": "recap",
-        "blurb": "Final: logan rezac 118.8 - Brady Kienitz 112.4. logan rezac won by 6.4. Top scorers for logan rezac: Garrett Wilson (25.6), Jacory Croskey-Merritt (21.2)."
+        "blurb": "Final: logan rezac 120.6 - Brady Kienitz 115.1. logan rezac won by 5.5. Top scorers for logan rezac: Garrett Wilson (25.6), Jacory Croskey-Merritt (21.2)."
       },
       {
         "home": {
