@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-28T18:32:34+00:00",
+  "generated_at": "2026-12-29T02:45:24+00:00",
   "current_week": 16,
   "standings": [
     {
@@ -406,13 +406,13 @@ window.SITE_DATA = {
           "pos": "WR",
           "pro": "DET",
           "proj": 15.4,
-          "actual": 0.0,
+          "actual": 10.0,
           "season_ppg": 18.8,
           "season_total": 263.4,
           "games_played": 14,
           "preseason_proj_total": 290.6,
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 4361370,
@@ -481,7 +481,7 @@ window.SITE_DATA = {
           "pos": "K",
           "pro": "DET",
           "proj": 9.7,
-          "actual": 0.0,
+          "actual": 1.0,
           "season_ppg": 9.3,
           "season_total": 65.0,
           "games_played": 7,
@@ -496,7 +496,7 @@ window.SITE_DATA = {
           "pos": "QB",
           "pro": "DET",
           "proj": 17.5,
-          "actual": 0.0,
+          "actual": 10.4,
           "season_ppg": 17.1,
           "season_total": 205.4,
           "games_played": 12,
@@ -577,7 +577,7 @@ window.SITE_DATA = {
           "games_played": 1,
           "preseason_proj_total": 56.4,
           "starter": false,
-          "injury": null
+          "injury": "OUT"
         },
         {
           "player_id": 16737,
@@ -2506,7 +2506,7 @@ window.SITE_DATA = {
           "pos": "RB",
           "pro": "DET",
           "proj": 26.5,
-          "actual": 0.0,
+          "actual": 20.7,
           "season_ppg": 27.4,
           "season_total": 383.1,
           "games_played": 14,
@@ -2521,7 +2521,7 @@ window.SITE_DATA = {
           "pos": "D/ST",
           "pro": "DET",
           "proj": 7.0,
-          "actual": 0.0,
+          "actual": 8.0,
           "season_ppg": 5.3,
           "season_total": 53.0,
           "games_played": 10,
@@ -7636,7 +7636,7 @@ window.SITE_DATA = {
           "pos": "WR",
           "pro": "DET",
           "proj": 14.4,
-          "actual": 0.0,
+          "actual": 10.9,
           "season_ppg": 14.0,
           "season_total": 196.7,
           "games_played": 14,
@@ -7666,7 +7666,7 @@ window.SITE_DATA = {
           "pos": "TE",
           "pro": "NYG",
           "proj": 13.9,
-          "actual": 0.0,
+          "actual": 5.2,
           "season_ppg": 14.8,
           "season_total": 207.3,
           "games_played": 14,
@@ -9386,7 +9386,7 @@ window.SITE_DATA = {
           "pos": "WR",
           "pro": "NYG",
           "proj": 15.0,
-          "actual": 0.0,
+          "actual": 5.5,
           "season_ppg": 14.8,
           "season_total": 207.1,
           "games_played": 14,
@@ -9401,7 +9401,7 @@ window.SITE_DATA = {
           "pos": "TE",
           "pro": "DET",
           "proj": 9.8,
-          "actual": 0.0,
+          "actual": 3.5,
           "season_ppg": 9.8,
           "season_total": 136.7,
           "games_played": 14,
@@ -11456,7 +11456,7 @@ window.SITE_DATA = {
           "pos": "RB",
           "pro": "NYG",
           "proj": 10.0,
-          "actual": 0.0,
+          "actual": 2.5,
           "season_ppg": 9.7,
           "season_total": 136.1,
           "games_played": 14,
@@ -15342,7 +15342,7 @@ window.SITE_DATA = {
           "games_played": 14,
           "preseason_proj_total": 281.2,
           "starter": false,
-          "injury": "OUT"
+          "injury": null
         },
         {
           "player_id": 4871023,
