@@ -3627,7 +3627,7 @@ window.MATCHUPS_DATA = {
           "owner": "logan rezac",
           "record": "5-9",
           "actual": 0.0,
-          "projected": 110.6,
+          "projected": 112.2,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3684,11 +3684,11 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Texans D/ST",
+              "name": "Steelers D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
-              "pro": "HOU",
-              "proj": 4.9,
+              "pro": "PIT",
+              "proj": 6.8,
               "actual": 0.0,
               "injury": null
             },
@@ -3702,16 +3702,16 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Dylan Sampson",
+              "name": "Antonio Williams",
               "slot": "FLEX",
-              "pos": "RB",
-              "pro": "CLE",
-              "proj": 11.1,
+              "pos": "WR",
+              "pro": "WSH",
+              "proj": 10.8,
               "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 50.3,
+          "bench_proj": 55.7,
           "injuries": []
         },
         "played": false,
@@ -3719,7 +3719,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "logan rezac (5-9) at Jordan Schommer (6-8). Projected: logan rezac 110.6 - Jordan Schommer 104.9. logan rezac favored by 5.7.",
+        "blurb": "logan rezac (5-9) at Jordan Schommer (6-8). Projected: logan rezac 112.2 - Jordan Schommer 104.9. logan rezac favored by 7.3.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -3784,8 +3784,8 @@ window.MATCHUPS_DATA = {
           {
             "pos": "D/ST",
             "home_proj": 7.5,
-            "away_proj": 4.9,
-            "edge": "home"
+            "away_proj": 6.8,
+            "edge": "even"
           },
           {
             "pos": "K",
@@ -3802,8 +3802,8 @@ window.MATCHUPS_DATA = {
           {
             "pos": "RB",
             "home_proj": 23.8,
-            "away_proj": 32.1,
-            "edge": "away"
+            "away_proj": 21.0,
+            "edge": "home"
           },
           {
             "pos": "TE",
@@ -3814,8 +3814,8 @@ window.MATCHUPS_DATA = {
           {
             "pos": "WR",
             "home_proj": 36.3,
-            "away_proj": 33.7,
-            "edge": "home"
+            "away_proj": 44.5,
+            "edge": "away"
           }
         ],
         "revenge": {
@@ -3944,7 +3944,7 @@ window.MATCHUPS_DATA = {
           "owner": "Peter Lundquist",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 107.0,
+          "projected": 111.2,
           "starters": [
             {
               "name": "Jonathan Taylor",
@@ -3957,10 +3957,19 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "DeVonta Smith",
-              "slot": "WR",
+              "slot": "FLEX",
               "pos": "WR",
               "pro": "PHI",
               "proj": 14.5,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Colston Loveland",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "CHI",
+              "proj": 10.7,
               "actual": 0.0,
               "injury": null
             },
@@ -3983,11 +3992,11 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Denzel Boston",
-              "slot": "FLEX",
+              "name": "Jordyn Tyson",
+              "slot": "WR",
               "pos": "WR",
-              "pro": "CLE",
-              "proj": 12.0,
+              "pro": "NO",
+              "proj": 9.8,
               "actual": 0.0,
               "injury": null
             },
@@ -4001,34 +4010,25 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Cam Ward",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "TEN",
-              "proj": 13.6,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Jaguars D/ST",
+              "name": "Chiefs D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
-              "pro": "JAX",
-              "proj": 7.4,
+              "pro": "KC",
+              "proj": 8.4,
               "actual": 0.0,
               "injury": null
             },
             {
-              "name": "Tommy Tremble",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "CAR",
-              "proj": 6.2,
+              "name": "Sam Darnold",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "SEA",
+              "proj": 14.5,
               "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 75.6,
+          "bench_proj": 71.4,
           "injuries": []
         },
         "played": false,
@@ -4036,7 +4036,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Peter Lundquist (6-8) at Brady Kienitz (6-8). Projected: Peter Lundquist 107.0 - Brady Kienitz 110.4. Brady Kienitz favored by 3.4.",
+        "blurb": "Peter Lundquist (6-8) at Brady Kienitz (6-8). Projected: Peter Lundquist 111.2 - Brady Kienitz 110.4. Peter Lundquist favored by 0.8.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -4101,7 +4101,7 @@ window.MATCHUPS_DATA = {
           {
             "pos": "D/ST",
             "home_proj": 4.5,
-            "away_proj": 7.4,
+            "away_proj": 8.4,
             "edge": "away"
           },
           {
@@ -4113,7 +4113,7 @@ window.MATCHUPS_DATA = {
           {
             "pos": "QB",
             "home_proj": 20.5,
-            "away_proj": 13.6,
+            "away_proj": 14.5,
             "edge": "home"
           },
           {
@@ -4125,13 +4125,13 @@ window.MATCHUPS_DATA = {
           {
             "pos": "TE",
             "home_proj": 7.7,
-            "away_proj": 6.2,
-            "edge": "home"
+            "away_proj": 10.7,
+            "edge": "away"
           },
           {
             "pos": "WR",
             "home_proj": 21.6,
-            "away_proj": 41.5,
+            "away_proj": 39.3,
             "edge": "away"
           }
         ],
