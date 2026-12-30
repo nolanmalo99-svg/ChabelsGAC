@@ -2,7 +2,7 @@
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-30T01:12:06+00:00",
+  "generated_at": "2026-12-30T11:33:04+00:00",
   "current_week": 17,
   "standings": [
     {
@@ -13,7 +13,7 @@
       "record": "11-3",
       "pf": 1865.1,
       "pa": 1605.8,
-      "waiver_rank": 10
+      "waiver_rank": 8
     },
     {
       "team_id": 1,
@@ -23,7 +23,7 @@
       "record": "10-4",
       "pf": 1789.1,
       "pa": 1612.0,
-      "waiver_rank": 9
+      "waiver_rank": 10
     },
     {
       "team_id": 6,
@@ -33,7 +33,7 @@
       "record": "7-7",
       "pf": 1710.2,
       "pa": 1715.6,
-      "waiver_rank": 8
+      "waiver_rank": 7
     },
     {
       "team_id": 7,
@@ -43,7 +43,7 @@
       "record": "7-7",
       "pf": 1611.5,
       "pa": 1675.8,
-      "waiver_rank": 7
+      "waiver_rank": 6
     },
     {
       "team_id": 13,
@@ -53,7 +53,7 @@
       "record": "6-8",
       "pf": 1719.3,
       "pa": 1720.8,
-      "waiver_rank": 6
+      "waiver_rank": 5
     },
     {
       "team_id": 4,
@@ -63,7 +63,7 @@
       "record": "6-8",
       "pf": 1691.1,
       "pa": 1700.0,
-      "waiver_rank": 5
+      "waiver_rank": 9
     },
     {
       "team_id": 3,
@@ -128,33 +128,33 @@
       "waiver_rank": 4
     },
     {
-      "owner": "Adam Schumacher",
-      "team": "I Wanna Go Fast",
-      "waiver_rank": 5
-    },
-    {
       "owner": "Evan Wieker",
       "team": "Team Wieker",
-      "waiver_rank": 6
+      "waiver_rank": 5
     },
     {
       "owner": "Isaac Douglas",
       "team": "Team Douglas",
-      "waiver_rank": 7
+      "waiver_rank": 6
     },
     {
       "owner": "Adam Biewen",
       "team": "Queen Henry",
-      "waiver_rank": 8
-    },
-    {
-      "owner": "Nolan Malo",
-      "team": "The K9 Unit",
-      "waiver_rank": 9
+      "waiver_rank": 7
     },
     {
       "owner": "Austin Carter",
       "team": "Osama Bin Madden",
+      "waiver_rank": 8
+    },
+    {
+      "owner": "Adam Schumacher",
+      "team": "I Wanna Go Fast",
+      "waiver_rank": 9
+    },
+    {
+      "owner": "Nolan Malo",
+      "team": "The K9 Unit",
       "waiver_rank": 10
     }
   ],
@@ -475,17 +475,17 @@
           "injury": null
         },
         {
-          "player_id": 4689936,
-          "name": "Jake Bates",
+          "player_id": 3917232,
+          "name": "Tyler Bass",
           "slot": "K",
           "pos": "K",
-          "pro": "DET",
-          "proj": 8.7,
+          "pro": "BUF",
+          "proj": 9.6,
           "actual": 0.0,
-          "season_ppg": 8.6,
-          "season_total": 69.0,
-          "games_played": 8,
-          "preseason_proj_total": 146.4,
+          "season_ppg": 10.7,
+          "season_total": 64.0,
+          "games_played": 6,
+          "preseason_proj_total": 108.2,
           "starter": true,
           "injury": null
         },
@@ -4295,6 +4295,21 @@
           "injury": null
         },
         {
+          "player_id": 4431487,
+          "name": "Savion Williams",
+          "slot": "BE",
+          "pos": "WR",
+          "pro": "GB",
+          "proj": 10.3,
+          "actual": 0.0,
+          "season_ppg": 22.5,
+          "season_total": 22.5,
+          "games_played": 1,
+          "preseason_proj_total": 20.6,
+          "starter": false,
+          "injury": null
+        },
+        {
           "player_id": 4427095,
           "name": "DeMario Douglas",
           "slot": "BE",
@@ -4323,21 +4338,6 @@
           "preseason_proj_total": 88.8,
           "starter": false,
           "injury": null
-        },
-        {
-          "player_id": 2576925,
-          "name": "Darren Waller",
-          "slot": "BE",
-          "pos": "TE",
-          "pro": "CAR",
-          "proj": 6.2,
-          "actual": 0.0,
-          "season_ppg": 0.0,
-          "season_total": 0.0,
-          "games_played": 3,
-          "preseason_proj_total": 131.6,
-          "starter": false,
-          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4597500,
@@ -7725,7 +7725,7 @@
           "slot": "BE",
           "pos": "QB",
           "pro": "WSH",
-          "proj": 13.1,
+          "proj": 13.2,
           "actual": 0.0,
           "season_ppg": 13.5,
           "season_total": 202.6,
@@ -9485,27 +9485,12 @@
           "injury": null
         },
         {
-          "player_id": 4360248,
-          "name": "Kyle Pitts Sr.",
-          "slot": "BE",
-          "pos": "TE",
-          "pro": "ATL",
-          "proj": 8.0,
-          "actual": 0.0,
-          "season_ppg": 8.1,
-          "season_total": 121.4,
-          "games_played": 15,
-          "preseason_proj_total": 143.1,
-          "starter": false,
-          "injury": null
-        },
-        {
           "player_id": 4428718,
           "name": "Tre Tucker",
           "slot": "BE",
           "pos": "WR",
           "pro": "LV",
-          "proj": 7.9,
+          "proj": 8.5,
           "actual": 0.0,
           "season_ppg": 10.2,
           "season_total": 152.6,
@@ -9520,12 +9505,27 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "PHI",
-          "proj": 7.7,
+          "proj": 8.2,
           "actual": 0.0,
           "season_ppg": 8.5,
           "season_total": 111.1,
           "games_played": 13,
           "preseason_proj_total": 144.5,
+          "starter": false,
+          "injury": null
+        },
+        {
+          "player_id": 4360248,
+          "name": "Kyle Pitts Sr.",
+          "slot": "BE",
+          "pos": "TE",
+          "pro": "ATL",
+          "proj": 8.0,
+          "actual": 0.0,
+          "season_ppg": 8.1,
+          "season_total": 121.4,
+          "games_played": 15,
+          "preseason_proj_total": 143.1,
           "starter": false,
           "injury": null
         },
@@ -11410,7 +11410,7 @@
           "slot": "WR",
           "pos": "WR",
           "pro": "CIN",
-          "proj": 21.0,
+          "proj": 20.9,
           "actual": 0.0,
           "season_ppg": 19.3,
           "season_total": 289.7,
@@ -13115,7 +13115,7 @@
           "slot": "RB",
           "pos": "RB",
           "pro": "TEN",
-          "proj": 16.0,
+          "proj": 16.1,
           "actual": 0.0,
           "season_ppg": 16.0,
           "season_total": 240.4,
@@ -13145,7 +13145,7 @@
           "slot": "WR",
           "pos": "WR",
           "pro": "GB",
-          "proj": 14.7,
+          "proj": 14.6,
           "actual": 0.0,
           "season_ppg": 17.7,
           "season_total": 264.9,
@@ -15165,21 +15165,6 @@
           "injury": null
         },
         {
-          "player_id": 4241478,
-          "name": "DeVonta Smith",
-          "slot": "WR",
-          "pos": "WR",
-          "pro": "PHI",
-          "proj": 15.0,
-          "actual": 0.0,
-          "season_ppg": 11.0,
-          "season_total": 164.4,
-          "games_played": 15,
-          "preseason_proj_total": 223.0,
-          "starter": true,
-          "injury": null
-        },
-        {
           "player_id": 4429615,
           "name": "Zay Flowers",
           "slot": "WR",
@@ -15191,6 +15176,21 @@
           "season_total": 217.4,
           "games_played": 15,
           "preseason_proj_total": 232.5,
+          "starter": true,
+          "injury": null
+        },
+        {
+          "player_id": 4241478,
+          "name": "DeVonta Smith",
+          "slot": "WR",
+          "pos": "WR",
+          "pro": "PHI",
+          "proj": 14.5,
+          "actual": 0.0,
+          "season_ppg": 11.0,
+          "season_total": 164.4,
+          "games_played": 15,
+          "preseason_proj_total": 223.0,
           "starter": true,
           "injury": null
         },
@@ -15260,7 +15260,7 @@
           "slot": "BE",
           "pos": "WR",
           "pro": "TEN",
-          "proj": 15.3,
+          "proj": 14.7,
           "actual": 0.0,
           "season_ppg": 11.5,
           "season_total": 172.2,
@@ -16911,7 +16911,7 @@
           "slot": "TE",
           "pos": "TE",
           "pro": "LV",
-          "proj": 16.8,
+          "proj": 17.5,
           "actual": 0.0,
           "season_ppg": 13.2,
           "season_total": 197.3,
