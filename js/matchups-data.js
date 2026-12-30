@@ -2571,7 +2571,7 @@ window.MATCHUPS_DATA = {
           "owner": "Nolan Malo",
           "record": "10-4",
           "actual": 0.0,
-          "projected": 128.8,
+          "projected": 129.5,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -2599,6 +2599,15 @@ window.MATCHUPS_DATA = {
               "proj": 17.2,
               "actual": 0.0,
               "injury": null
+            },
+            {
+              "name": "Dalton Kincaid",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "BUF",
+              "proj": 9.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Vikings D/ST",
@@ -2644,19 +2653,20 @@ window.MATCHUPS_DATA = {
               "proj": 17.0,
               "actual": 0.0,
               "injury": null
-            },
-            {
-              "name": "Juwan Johnson",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "NO",
-              "proj": 8.3,
-              "actual": 0.0,
-              "injury": null
             }
           ],
-          "bench_proj": 74.0,
-          "injuries": []
+          "bench_proj": 73.3,
+          "injuries": [
+            {
+              "name": "Dalton Kincaid",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "BUF",
+              "proj": 9.0,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "away": {
           "teamId": 7,
@@ -2757,7 +2767,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Isaac Douglas (7-7) at Nolan Malo (10-4). Projected: Isaac Douglas 128.6 - Nolan Malo 128.8. Nolan Malo favored by 0.2.",
+        "blurb": "Isaac Douglas (7-7) at Nolan Malo (10-4). Projected: Isaac Douglas 128.6 - Nolan Malo 129.5. Nolan Malo favored by 0.9.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -2845,9 +2855,9 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "TE",
-            "home_proj": 8.3,
+            "home_proj": 9.0,
             "away_proj": 9.6,
-            "edge": "away"
+            "edge": "even"
           },
           {
             "pos": "WR",
@@ -3617,7 +3627,7 @@ window.MATCHUPS_DATA = {
           "owner": "logan rezac",
           "record": "5-9",
           "actual": 0.0,
-          "projected": 109.3,
+          "projected": 110.5,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3643,15 +3653,6 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "NYJ",
               "proj": 12.8,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Cam Skattebo",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "NYG",
-              "proj": 9.9,
               "actual": 0.0,
               "injury": null
             },
@@ -3699,9 +3700,18 @@ window.MATCHUPS_DATA = {
               "proj": 10.8,
               "actual": 0.0,
               "injury": null
+            },
+            {
+              "name": "Dylan Sampson",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "CLE",
+              "proj": 11.1,
+              "actual": 0.0,
+              "injury": null
             }
           ],
-          "bench_proj": 51.5,
+          "bench_proj": 50.3,
           "injuries": []
         },
         "played": false,
@@ -3709,7 +3719,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "logan rezac (5-9) at Jordan Schommer (6-8). Projected: logan rezac 109.3 - Jordan Schommer 104.8. logan rezac favored by 4.5.",
+        "blurb": "logan rezac (5-9) at Jordan Schommer (6-8). Projected: logan rezac 110.5 - Jordan Schommer 104.8. logan rezac favored by 5.7.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -3792,7 +3802,7 @@ window.MATCHUPS_DATA = {
           {
             "pos": "RB",
             "home_proj": 23.8,
-            "away_proj": 30.9,
+            "away_proj": 32.1,
             "edge": "away"
           },
           {

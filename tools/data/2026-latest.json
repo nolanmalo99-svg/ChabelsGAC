@@ -2,7 +2,7 @@
   "league_name": "Chabels",
   "first_season": 2022,
   "current_season": 2026,
-  "generated_at": "2026-12-29T19:51:02+00:00",
+  "generated_at": "2026-12-30T01:12:06+00:00",
   "current_week": 17,
   "standings": [
     {
@@ -430,19 +430,19 @@
           "injury": null
         },
         {
-          "player_id": 3929645,
-          "name": "Juwan Johnson",
+          "player_id": 4385690,
+          "name": "Dalton Kincaid",
           "slot": "TE",
           "pos": "TE",
-          "pro": "NO",
-          "proj": 8.3,
+          "pro": "BUF",
+          "proj": 9.0,
           "actual": 0.0,
-          "season_ppg": 9.0,
-          "season_total": 53.7,
-          "games_played": 6,
-          "preseason_proj_total": 117.3,
+          "season_ppg": 9.2,
+          "season_total": 137.6,
+          "games_played": 15,
+          "preseason_proj_total": 146.8,
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "player_id": 4430871,
@@ -562,22 +562,22 @@
           "games_played": 15,
           "preseason_proj_total": 160.8,
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
-          "player_id": 4385690,
-          "name": "Dalton Kincaid",
+          "player_id": 3929645,
+          "name": "Juwan Johnson",
           "slot": "BE",
           "pos": "TE",
-          "pro": "BUF",
-          "proj": 9.0,
+          "pro": "NO",
+          "proj": 8.3,
           "actual": 0.0,
-          "season_ppg": 9.2,
-          "season_total": 137.6,
-          "games_played": 15,
-          "preseason_proj_total": 146.8,
+          "season_ppg": 9.0,
+          "season_total": 53.7,
+          "games_played": 6,
+          "preseason_proj_total": 117.3,
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "player_id": 5123663,
@@ -9557,7 +9557,7 @@
           "games_played": 14,
           "preseason_proj_total": 51.6,
           "starter": false,
-          "injury": "DOUBTFUL"
+          "injury": "OUT"
         }
       ],
       "draft": {
@@ -11450,17 +11450,17 @@
           "injury": null
         },
         {
-          "player_id": 4696981,
-          "name": "Cam Skattebo",
+          "player_id": 5081397,
+          "name": "Dylan Sampson",
           "slot": "FLEX",
           "pos": "RB",
-          "pro": "NYG",
-          "proj": 9.9,
+          "pro": "CLE",
+          "proj": 11.1,
           "actual": 0.0,
-          "season_ppg": 9.4,
-          "season_total": 140.4,
-          "games_played": 15,
-          "preseason_proj_total": 139.3,
+          "season_ppg": 7.6,
+          "season_total": 22.9,
+          "games_played": 3,
+          "preseason_proj_total": 199.2,
           "starter": true,
           "injury": null
         },
@@ -11510,17 +11510,17 @@
           "injury": "QUESTIONABLE"
         },
         {
-          "player_id": 5081397,
-          "name": "Dylan Sampson",
+          "player_id": 4696981,
+          "name": "Cam Skattebo",
           "slot": "BE",
           "pos": "RB",
-          "pro": "CLE",
-          "proj": 11.1,
+          "pro": "NYG",
+          "proj": 9.9,
           "actual": 0.0,
-          "season_ppg": 7.6,
-          "season_total": 22.9,
-          "games_played": 3,
-          "preseason_proj_total": 199.2,
+          "season_ppg": 9.4,
+          "season_total": 140.4,
+          "games_played": 15,
+          "preseason_proj_total": 139.3,
           "starter": false,
           "injury": null
         },
