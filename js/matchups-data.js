@@ -3011,7 +3011,7 @@ window.MATCHUPS_DATA = {
               "pro": "ARI",
               "proj": 14.7,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Tee Higgins",
@@ -3038,7 +3038,7 @@ window.MATCHUPS_DATA = {
               "pro": "NE",
               "proj": 15.7,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Brock Purdy",
@@ -3080,11 +3080,29 @@ window.MATCHUPS_DATA = {
           "bench_proj": 58.4,
           "injuries": [
             {
+              "name": "Trey McBride",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "ARI",
+              "proj": 14.7,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
               "name": "DJ Moore",
               "slot": "WR",
               "pos": "WR",
               "pro": "BUF",
               "proj": 14.4,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            },
+            {
+              "name": "Rhamondre Stevenson",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "NE",
+              "proj": 15.7,
               "actual": 0.0,
               "injury": "QUESTIONABLE"
             }
@@ -3364,7 +3382,7 @@ window.MATCHUPS_DATA = {
               "pro": "MIA",
               "proj": 13.1,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Broncos D/ST",
@@ -3395,7 +3413,17 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 84.1,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "Ollie Gordon II",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "MIA",
+              "proj": 13.1,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": false,
         "playoff": true,
@@ -3532,7 +3560,7 @@ window.MATCHUPS_DATA = {
               "pro": "ATL",
               "proj": 18.2,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Rashee Rice",
@@ -3608,17 +3636,7 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 76.9,
-          "injuries": [
-            {
-              "name": "Bijan Robinson",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "ATL",
-              "proj": 18.2,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "away": {
           "teamId": 9,
@@ -3756,7 +3774,7 @@ window.MATCHUPS_DATA = {
             "pro": "ATL",
             "proj": 18.2,
             "actual": 0.0,
-            "injury": "QUESTIONABLE",
+            "injury": null,
             "owner": "Jordan Schommer"
           },
           {
@@ -3849,7 +3867,7 @@ window.MATCHUPS_DATA = {
               "pro": "DET",
               "proj": 24.5,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Quinshon Judkins",
@@ -3925,17 +3943,7 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 49.1,
-          "injuries": [
-            {
-              "name": "Jahmyr Gibbs",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "DET",
-              "proj": 24.5,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "away": {
           "teamId": 12,
@@ -3962,7 +3970,7 @@ window.MATCHUPS_DATA = {
               "pro": "PHI",
               "proj": 14.5,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Colston Loveland",
@@ -4029,7 +4037,17 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 71.4,
-          "injuries": []
+          "injuries": [
+            {
+              "name": "DeVonta Smith",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "PHI",
+              "proj": 14.5,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "played": false,
         "playoff": true,
@@ -4063,7 +4081,7 @@ window.MATCHUPS_DATA = {
             "pro": "DET",
             "proj": 24.5,
             "actual": 0.0,
-            "injury": "QUESTIONABLE",
+            "injury": null,
             "owner": "Brady Kienitz"
           },
           {
