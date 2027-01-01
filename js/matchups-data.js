@@ -2993,7 +2993,7 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Schumacher",
           "record": "6-8",
           "actual": 17.6,
-          "projected": 117.5,
+          "projected": 113.5,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3131,8 +3131,8 @@ window.MATCHUPS_DATA = {
           "team": "Queen Henry",
           "owner": "Adam Biewen",
           "record": "7-7",
-          "actual": 20.6,
-          "projected": 127.4,
+          "actual": 24.7,
+          "projected": 127.9,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -3140,7 +3140,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "BAL",
               "proj": 12.6,
-              "actual": 20.6,
+              "actual": 24.7,
               "injury": null
             },
             {
@@ -3315,10 +3315,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 20.6,
+        "margin": 24.7,
         "winner": "Adam Biewen",
         "phase": "recap",
-        "blurb": "Final: Evan Wieker 0.0 - Adam Biewen 20.6. Adam Biewen won by 20.6. Top scorers for Adam Biewen: Derrick Henry (20.6), Nico Collins (0.0)."
+        "blurb": "Final: Evan Wieker 0.0 - Adam Biewen 24.7. Adam Biewen won by 24.7. Top scorers for Adam Biewen: Derrick Henry (24.7), Nico Collins (0.0)."
       },
       {
         "home": {
@@ -3421,8 +3421,8 @@ window.MATCHUPS_DATA = {
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
           "record": "5-9",
-          "actual": 23.9,
-          "projected": 121.3,
+          "actual": 48.5,
+          "projected": 140.0,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3430,7 +3430,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "CIN",
               "proj": 21.0,
-              "actual": 23.9,
+              "actual": 48.5,
               "injury": null
             },
             {
@@ -3511,10 +3511,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 23.9,
+        "margin": 48.5,
         "winner": "logan rezac",
         "phase": "recap",
-        "blurb": "Final: logan rezac 23.9 - Jordan Schommer 0.0. logan rezac won by 23.9. Top scorers for logan rezac: Ja'Marr Chase (23.9), Omarion Hampton (0.0)."
+        "blurb": "Final: logan rezac 48.5 - Jordan Schommer 0.0. logan rezac won by 48.5. Top scorers for logan rezac: Ja'Marr Chase (48.5), Omarion Hampton (0.0)."
       },
       {
         "home": {
@@ -3523,8 +3523,8 @@ window.MATCHUPS_DATA = {
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
           "record": "6-8",
-          "actual": 17.9,
-          "projected": 115.6,
+          "actual": 32.6,
+          "projected": 124.5,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -3550,7 +3550,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "CIN",
               "proj": 20.5,
-              "actual": 17.9,
+              "actual": 32.6,
               "injury": null
             },
             {
@@ -3627,8 +3627,8 @@ window.MATCHUPS_DATA = {
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
           "record": "6-8",
-          "actual": 25.1,
-          "projected": 119.6,
+          "actual": 32.1,
+          "projected": 118.6,
           "starters": [
             {
               "name": "Jonathan Taylor",
@@ -3645,7 +3645,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "CIN",
               "proj": 13.0,
-              "actual": 7.2,
+              "actual": 9.2,
               "injury": null
             },
             {
@@ -3690,7 +3690,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "BAL",
               "proj": 15.0,
-              "actual": 17.9,
+              "actual": 22.9,
               "injury": null
             },
             {
@@ -3727,10 +3727,10 @@ window.MATCHUPS_DATA = {
         },
         "played": true,
         "playoff": true,
-        "margin": 7.2,
-        "winner": "Peter Lundquist",
+        "margin": 0.5,
+        "winner": "Brady Kienitz",
         "phase": "recap",
-        "blurb": "Final: Peter Lundquist 25.1 - Brady Kienitz 17.9. Peter Lundquist won by 7.2. Top scorers for Peter Lundquist: Zay Flowers (17.9), Chase Brown (7.2)."
+        "blurb": "Final: Peter Lundquist 32.1 - Brady Kienitz 32.6. Brady Kienitz won by 0.5. Top scorers for Brady Kienitz: Joe Burrow (32.6), Jahmyr Gibbs (0.0)."
       }
     ]
   }
