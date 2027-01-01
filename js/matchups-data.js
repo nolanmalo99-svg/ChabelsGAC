@@ -2889,7 +2889,7 @@ window.MATCHUPS_DATA = {
           "owner": "Austin Carter",
           "record": "11-3",
           "actual": 0.0,
-          "projected": 135.1,
+          "projected": 136.2,
           "starters": [
             {
               "name": "CeeDee Lamb",
@@ -2906,15 +2906,6 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "BUF",
               "proj": 23.4,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
-              "name": "Parker Washington",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "JAX",
-              "proj": 15.1,
               "actual": 0.0,
               "injury": null
             },
@@ -2971,9 +2962,18 @@ window.MATCHUPS_DATA = {
               "proj": 6.7,
               "actual": 0.0,
               "injury": null
+            },
+            {
+              "name": "Kaelon Black",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "SF",
+              "proj": 16.2,
+              "actual": 0.0,
+              "injury": null
             }
           ],
-          "bench_proj": 83.8,
+          "bench_proj": 88.6,
           "injuries": [
             {
               "name": "CeeDee Lamb",
@@ -2992,8 +2992,8 @@ window.MATCHUPS_DATA = {
           "team": "I Wanna Go Fast",
           "owner": "Adam Schumacher",
           "record": "6-8",
-          "actual": 0.0,
-          "projected": 110.1,
+          "actual": 17.6,
+          "projected": 117.5,
           "starters": [
             {
               "name": "Christian McCaffrey",
@@ -3019,7 +3019,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "CIN",
               "proj": 14.3,
-              "actual": 0.0,
+              "actual": 17.6,
               "injury": null
             },
             {
@@ -3117,123 +3117,12 @@ window.MATCHUPS_DATA = {
             }
           ]
         },
-        "played": false,
+        "played": true,
         "playoff": true,
-        "margin": null,
-        "winner": null,
-        "phase": "preview",
-        "blurb": "Adam Schumacher (6-8) at Austin Carter (11-3). Projected: Adam Schumacher 110.1 - Austin Carter 135.1. Austin Carter favored by 25.0.",
-        "home_form": {
-          "record_last_n": "2-1",
-          "games_considered": 3,
-          "season_avg": 132.0,
-          "recent_avg": 138.0,
-          "streak": 1,
-          "streak_type": "L",
-          "trend": "up"
-        },
-        "away_form": {
-          "record_last_n": "1-2",
-          "games_considered": 3,
-          "season_avg": 119.3,
-          "recent_avg": 104.7,
-          "streak": 1,
-          "streak_type": "L",
-          "trend": "down"
-        },
-        "players_to_watch": [
-          {
-            "name": "Josh Allen",
-            "slot": "QB",
-            "pos": "QB",
-            "pro": "BUF",
-            "proj": 23.4,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Austin Carter"
-          },
-          {
-            "name": "Brock Purdy",
-            "slot": "QB",
-            "pos": "QB",
-            "pro": "SF",
-            "proj": 22.2,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Adam Schumacher"
-          },
-          {
-            "name": "CeeDee Lamb",
-            "slot": "WR",
-            "pos": "WR",
-            "pro": "DAL",
-            "proj": 19.5,
-            "actual": 0.0,
-            "injury": "QUESTIONABLE",
-            "owner": "Austin Carter"
-          },
-          {
-            "name": "Chuba Hubbard",
-            "slot": "RB",
-            "pos": "RB",
-            "pro": "CAR",
-            "proj": 19.0,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Austin Carter"
-          }
-        ],
-        "positional_edges": [
-          {
-            "pos": "D/ST",
-            "home_proj": 6.7,
-            "away_proj": 7.8,
-            "edge": "away"
-          },
-          {
-            "pos": "K",
-            "home_proj": 8.6,
-            "away_proj": 8.4,
-            "edge": "even"
-          },
-          {
-            "pos": "QB",
-            "home_proj": 23.4,
-            "away_proj": 22.2,
-            "edge": "home"
-          },
-          {
-            "pos": "RB",
-            "home_proj": 35.1,
-            "away_proj": 28.3,
-            "edge": "home"
-          },
-          {
-            "pos": "TE",
-            "home_proj": 12.1,
-            "away_proj": 14.7,
-            "edge": "away"
-          },
-          {
-            "pos": "WR",
-            "home_proj": 49.2,
-            "away_proj": 28.7,
-            "edge": "home"
-          }
-        ],
-        "revenge": {
-          "week": 1,
-          "home_won": true,
-          "home_pts": 112.2,
-          "away_pts": 106.1
-        },
-        "fun_facts": [
-          "This is their 3rd meeting this season."
-        ],
-        "head_to_head": {
-          "home_w": 7,
-          "home_l": 3
-        }
+        "margin": 17.6,
+        "winner": "Adam Schumacher",
+        "phase": "recap",
+        "blurb": "Final: Adam Schumacher 17.6 - Austin Carter 0.0. Adam Schumacher won by 17.6. Top scorers for Adam Schumacher: Tee Higgins (17.6), Christian McCaffrey (0.0)."
       },
       {
         "home": {
@@ -3242,8 +3131,8 @@ window.MATCHUPS_DATA = {
           "team": "Queen Henry",
           "owner": "Adam Biewen",
           "record": "7-7",
-          "actual": 0.0,
-          "projected": 115.8,
+          "actual": 20.6,
+          "projected": 127.4,
           "starters": [
             {
               "name": "Derrick Henry",
@@ -3251,7 +3140,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "BAL",
               "proj": 12.6,
-              "actual": 0.0,
+              "actual": 20.6,
               "injury": null
             },
             {
@@ -3337,7 +3226,7 @@ window.MATCHUPS_DATA = {
           "owner": "Evan Wieker",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 124.7,
+          "projected": 127.9,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
@@ -3385,6 +3274,15 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
+              "name": "Khalil Shakir",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "BUF",
+              "proj": 13.5,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
               "name": "Ollie Gordon II",
               "slot": "RB",
               "pos": "RB",
@@ -3403,15 +3301,6 @@ window.MATCHUPS_DATA = {
               "injury": null
             },
             {
-              "name": "Jakobi Meyers",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "JAX",
-              "proj": 10.3,
-              "actual": 0.0,
-              "injury": null
-            },
-            {
               "name": "Trey Smack",
               "slot": "K",
               "pos": "K",
@@ -3421,126 +3310,15 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 84.1,
+          "bench_proj": 80.9,
           "injuries": []
         },
-        "played": false,
+        "played": true,
         "playoff": true,
-        "margin": null,
-        "winner": null,
-        "phase": "preview",
-        "blurb": "Evan Wieker (6-8) at Adam Biewen (7-7). Projected: Evan Wieker 124.7 - Adam Biewen 115.8. Evan Wieker favored by 8.9.",
-        "home_form": {
-          "record_last_n": "1-2",
-          "games_considered": 3,
-          "season_avg": 120.2,
-          "recent_avg": 123.6,
-          "streak": 2,
-          "streak_type": "L",
-          "trend": "up"
-        },
-        "away_form": {
-          "record_last_n": "1-2",
-          "games_considered": 3,
-          "season_avg": 124.2,
-          "recent_avg": 122.3,
-          "streak": 1,
-          "streak_type": "W",
-          "trend": "steady"
-        },
-        "players_to_watch": [
-          {
-            "name": "Jaxon Smith-Njigba",
-            "slot": "WR",
-            "pos": "WR",
-            "pro": "SEA",
-            "proj": 21.4,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Evan Wieker"
-          },
-          {
-            "name": "Ashton Jeanty",
-            "slot": "RB",
-            "pos": "RB",
-            "pro": "LV",
-            "proj": 19.4,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Evan Wieker"
-          },
-          {
-            "name": "Blake Corum",
-            "slot": "RB",
-            "pos": "RB",
-            "pro": "LAR",
-            "proj": 18.1,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Adam Biewen"
-          },
-          {
-            "name": "Brock Bowers",
-            "slot": "TE",
-            "pos": "TE",
-            "pro": "LV",
-            "proj": 17.5,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Evan Wieker"
-          }
-        ],
-        "positional_edges": [
-          {
-            "pos": "D/ST",
-            "home_proj": 6.1,
-            "away_proj": 7.2,
-            "edge": "away"
-          },
-          {
-            "pos": "K",
-            "home_proj": 9.3,
-            "away_proj": 8.1,
-            "edge": "home"
-          },
-          {
-            "pos": "QB",
-            "home_proj": 15.7,
-            "away_proj": 16.0,
-            "edge": "even"
-          },
-          {
-            "pos": "RB",
-            "home_proj": 43.8,
-            "away_proj": 32.5,
-            "edge": "home"
-          },
-          {
-            "pos": "TE",
-            "home_proj": 15.8,
-            "away_proj": 17.5,
-            "edge": "away"
-          },
-          {
-            "pos": "WR",
-            "home_proj": 25.1,
-            "away_proj": 43.4,
-            "edge": "away"
-          }
-        ],
-        "revenge": {
-          "week": 1,
-          "home_won": true,
-          "home_pts": 165.6,
-          "away_pts": 146.9
-        },
-        "fun_facts": [
-          "This is their 4th meeting this season."
-        ],
-        "head_to_head": {
-          "home_w": 5,
-          "home_l": 4
-        }
+        "margin": 20.6,
+        "winner": "Adam Biewen",
+        "phase": "recap",
+        "blurb": "Final: Evan Wieker 0.0 - Adam Biewen 20.6. Adam Biewen won by 20.6. Top scorers for Adam Biewen: Derrick Henry (20.6), Nico Collins (0.0)."
       },
       {
         "home": {
@@ -3643,8 +3421,8 @@ window.MATCHUPS_DATA = {
           "team": "The Hamptons (suck)",
           "owner": "logan rezac",
           "record": "5-9",
-          "actual": 0.0,
-          "projected": 112.4,
+          "actual": 23.9,
+          "projected": 121.3,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3652,7 +3430,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "CIN",
               "proj": 21.0,
-              "actual": 0.0,
+              "actual": 23.9,
               "injury": null
             },
             {
@@ -3731,123 +3509,12 @@ window.MATCHUPS_DATA = {
           "bench_proj": 55.8,
           "injuries": []
         },
-        "played": false,
+        "played": true,
         "playoff": true,
-        "margin": null,
-        "winner": null,
-        "phase": "preview",
-        "blurb": "logan rezac (5-9) at Jordan Schommer (6-8). Projected: logan rezac 112.4 - Jordan Schommer 105.8. logan rezac favored by 6.6.",
-        "home_form": {
-          "record_last_n": "1-2",
-          "games_considered": 3,
-          "season_avg": 107.3,
-          "recent_avg": 91.0,
-          "streak": 1,
-          "streak_type": "W",
-          "trend": "down"
-        },
-        "away_form": {
-          "record_last_n": "2-1",
-          "games_considered": 3,
-          "season_avg": 118.4,
-          "recent_avg": 113.5,
-          "streak": 2,
-          "streak_type": "W",
-          "trend": "down"
-        },
-        "players_to_watch": [
-          {
-            "name": "Ja'Marr Chase",
-            "slot": "WR",
-            "pos": "WR",
-            "pro": "CIN",
-            "proj": 21.0,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "logan rezac"
-          },
-          {
-            "name": "Bijan Robinson",
-            "slot": "RB",
-            "pos": "RB",
-            "pro": "ATL",
-            "proj": 18.2,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Jordan Schommer"
-          },
-          {
-            "name": "Patrick Mahomes",
-            "slot": "QB",
-            "pos": "QB",
-            "pro": "KC",
-            "proj": 16.8,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "logan rezac"
-          },
-          {
-            "name": "Tetairoa McMillan",
-            "slot": "WR",
-            "pos": "WR",
-            "pro": "CAR",
-            "proj": 14.9,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Jordan Schommer"
-          }
-        ],
-        "positional_edges": [
-          {
-            "pos": "D/ST",
-            "home_proj": 7.5,
-            "away_proj": 6.8,
-            "edge": "even"
-          },
-          {
-            "pos": "K",
-            "home_proj": 11.8,
-            "away_proj": 10.8,
-            "edge": "even"
-          },
-          {
-            "pos": "QB",
-            "home_proj": 13.2,
-            "away_proj": 16.8,
-            "edge": "away"
-          },
-          {
-            "pos": "RB",
-            "home_proj": 23.9,
-            "away_proj": 21.0,
-            "edge": "home"
-          },
-          {
-            "pos": "TE",
-            "home_proj": 13.1,
-            "away_proj": 12.2,
-            "edge": "even"
-          },
-          {
-            "pos": "WR",
-            "home_proj": 36.3,
-            "away_proj": 44.8,
-            "edge": "away"
-          }
-        ],
-        "revenge": {
-          "week": 3,
-          "home_won": false,
-          "home_pts": 140.1,
-          "away_pts": 141.3
-        },
-        "fun_facts": [
-          "This is their 4th meeting this season."
-        ],
-        "head_to_head": {
-          "home_w": 6,
-          "home_l": 4
-        }
+        "margin": 23.9,
+        "winner": "logan rezac",
+        "phase": "recap",
+        "blurb": "Final: logan rezac 23.9 - Jordan Schommer 0.0. logan rezac won by 23.9. Top scorers for logan rezac: Ja'Marr Chase (23.9), Omarion Hampton (0.0)."
       },
       {
         "home": {
@@ -3856,8 +3523,8 @@ window.MATCHUPS_DATA = {
           "team": "Tyreek's Condom",
           "owner": "Brady Kienitz",
           "record": "6-8",
-          "actual": 0.0,
-          "projected": 112.4,
+          "actual": 17.9,
+          "projected": 115.6,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -3883,7 +3550,7 @@ window.MATCHUPS_DATA = {
               "pos": "QB",
               "pro": "CIN",
               "proj": 20.5,
-              "actual": 0.0,
+              "actual": 17.9,
               "injury": null
             },
             {
@@ -3960,8 +3627,8 @@ window.MATCHUPS_DATA = {
           "team": "Rebound, Execute, Defend",
           "owner": "Peter Lundquist",
           "record": "6-8",
-          "actual": 0.0,
-          "projected": 114.5,
+          "actual": 25.1,
+          "projected": 119.6,
           "starters": [
             {
               "name": "Jonathan Taylor",
@@ -3978,7 +3645,7 @@ window.MATCHUPS_DATA = {
               "pos": "RB",
               "pro": "CIN",
               "proj": 13.0,
-              "actual": 0.0,
+              "actual": 7.2,
               "injury": null
             },
             {
@@ -4023,7 +3690,7 @@ window.MATCHUPS_DATA = {
               "pos": "WR",
               "pro": "BAL",
               "proj": 15.0,
-              "actual": 0.0,
+              "actual": 17.9,
               "injury": null
             },
             {
@@ -4058,123 +3725,12 @@ window.MATCHUPS_DATA = {
             }
           ]
         },
-        "played": false,
+        "played": true,
         "playoff": true,
-        "margin": null,
-        "winner": null,
-        "phase": "preview",
-        "blurb": "Peter Lundquist (6-8) at Brady Kienitz (6-8). Projected: Peter Lundquist 114.5 - Brady Kienitz 112.4. Peter Lundquist favored by 2.1.",
-        "home_form": {
-          "record_last_n": "1-2",
-          "games_considered": 3,
-          "season_avg": 118.9,
-          "recent_avg": 105.9,
-          "streak": 1,
-          "streak_type": "L",
-          "trend": "down"
-        },
-        "away_form": {
-          "record_last_n": "1-2",
-          "games_considered": 3,
-          "season_avg": 110.8,
-          "recent_avg": 97.1,
-          "streak": 2,
-          "streak_type": "L",
-          "trend": "down"
-        },
-        "players_to_watch": [
-          {
-            "name": "Jahmyr Gibbs",
-            "slot": "FLEX",
-            "pos": "RB",
-            "pro": "DET",
-            "proj": 24.6,
-            "actual": 0.0,
-            "injury": "QUESTIONABLE",
-            "owner": "Brady Kienitz"
-          },
-          {
-            "name": "Joe Burrow",
-            "slot": "QB",
-            "pos": "QB",
-            "pro": "CIN",
-            "proj": 20.5,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Brady Kienitz"
-          },
-          {
-            "name": "Zay Flowers",
-            "slot": "WR",
-            "pos": "WR",
-            "pro": "BAL",
-            "proj": 15.0,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Peter Lundquist"
-          },
-          {
-            "name": "Matthew Golden",
-            "slot": "WR",
-            "pos": "WR",
-            "pro": "GB",
-            "proj": 14.9,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Brady Kienitz"
-          }
-        ],
-        "positional_edges": [
-          {
-            "pos": "D/ST",
-            "home_proj": 4.5,
-            "away_proj": 8.4,
-            "edge": "away"
-          },
-          {
-            "pos": "K",
-            "home_proj": 8.6,
-            "away_proj": 10.0,
-            "edge": "away"
-          },
-          {
-            "pos": "QB",
-            "home_proj": 20.5,
-            "away_proj": 14.5,
-            "edge": "home"
-          },
-          {
-            "pos": "RB",
-            "home_proj": 47.5,
-            "away_proj": 41.4,
-            "edge": "home"
-          },
-          {
-            "pos": "TE",
-            "home_proj": 7.7,
-            "away_proj": 10.7,
-            "edge": "away"
-          },
-          {
-            "pos": "WR",
-            "home_proj": 23.5,
-            "away_proj": 29.5,
-            "edge": "away"
-          }
-        ],
-        "revenge": {
-          "week": 7,
-          "home_won": false,
-          "home_pts": 105.5,
-          "away_pts": 123.0
-        },
-        "fun_facts": [
-          "This is their 3rd meeting this season."
-        ],
-        "head_to_head": {
-          "home_w": 3,
-          "home_l": 6
-        }
+        "margin": 7.2,
+        "winner": "Peter Lundquist",
+        "phase": "recap",
+        "blurb": "Final: Peter Lundquist 25.1 - Brady Kienitz 17.9. Peter Lundquist won by 7.2. Top scorers for Peter Lundquist: Zay Flowers (17.9), Chase Brown (7.2)."
       }
     ]
   }
