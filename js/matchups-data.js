@@ -2993,17 +2993,8 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Schumacher",
           "record": "6-8",
           "actual": 17.6,
-          "projected": 113.5,
+          "projected": 125.7,
           "starters": [
-            {
-              "name": "Christian McCaffrey",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "SF",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "DOUBTFUL"
-            },
             {
               "name": "Trey McBride",
               "slot": "TE",
@@ -3060,10 +3051,19 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Breece Hall",
-              "slot": "FLEX",
+              "slot": "RB",
               "pos": "RB",
               "pro": "NYJ",
               "proj": 12.6,
+              "actual": 0.0,
+              "injury": null
+            },
+            {
+              "name": "Caleb Douglas",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "MIA",
+              "proj": 12.2,
               "actual": 0.0,
               "injury": null
             },
@@ -3077,17 +3077,8 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 58.4,
+          "bench_proj": 46.2,
           "injuries": [
-            {
-              "name": "Christian McCaffrey",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "SF",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "DOUBTFUL"
-            },
             {
               "name": "Trey McBride",
               "slot": "TE",
@@ -3122,7 +3113,7 @@ window.MATCHUPS_DATA = {
         "margin": 17.6,
         "winner": "Adam Schumacher",
         "phase": "recap",
-        "blurb": "Final: Adam Schumacher 17.6 - Austin Carter 0.0. Adam Schumacher won by 17.6. Top scorers for Adam Schumacher: Tee Higgins (17.6), Christian McCaffrey (0.0)."
+        "blurb": "Final: Adam Schumacher 17.6 - Austin Carter 0.0. Adam Schumacher won by 17.6. Top scorers for Adam Schumacher: Tee Higgins (17.6), Trey McBride (0.0)."
       },
       {
         "home": {
