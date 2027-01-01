@@ -2655,7 +2655,7 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 73.3,
+          "bench_proj": 73.6,
           "injuries": [
             {
               "name": "Dalton Kincaid",
@@ -2993,16 +2993,16 @@ window.MATCHUPS_DATA = {
           "owner": "Adam Schumacher",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 131.7,
+          "projected": 110.1,
           "starters": [
             {
               "name": "Christian McCaffrey",
               "slot": "RB",
               "pos": "RB",
               "pro": "SF",
-              "proj": 21.8,
+              "proj": 0.0,
               "actual": 0.0,
-              "injury": null
+              "injury": "DOUBTFUL"
             },
             {
               "name": "Trey McBride",
@@ -3033,7 +3033,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Rhamondre Stevenson",
-              "slot": "FLEX",
+              "slot": "RB",
               "pos": "RB",
               "pro": "NE",
               "proj": 15.7,
@@ -3045,7 +3045,7 @@ window.MATCHUPS_DATA = {
               "slot": "QB",
               "pos": "QB",
               "pro": "SF",
-              "proj": 21.9,
+              "proj": 22.2,
               "actual": 0.0,
               "injury": null
             },
@@ -3060,7 +3060,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Breece Hall",
-              "slot": "RB",
+              "slot": "FLEX",
               "pos": "RB",
               "pro": "NYJ",
               "proj": 12.6,
@@ -3079,6 +3079,15 @@ window.MATCHUPS_DATA = {
           ],
           "bench_proj": 58.4,
           "injuries": [
+            {
+              "name": "Christian McCaffrey",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "SF",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "DOUBTFUL"
+            },
             {
               "name": "Trey McBride",
               "slot": "TE",
@@ -3099,7 +3108,7 @@ window.MATCHUPS_DATA = {
             },
             {
               "name": "Rhamondre Stevenson",
-              "slot": "FLEX",
+              "slot": "RB",
               "pos": "RB",
               "pro": "NE",
               "proj": 15.7,
@@ -3113,7 +3122,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Adam Schumacher (6-8) at Austin Carter (11-3). Projected: Adam Schumacher 131.7 - Austin Carter 135.1. Austin Carter favored by 3.4.",
+        "blurb": "Adam Schumacher (6-8) at Austin Carter (11-3). Projected: Adam Schumacher 110.1 - Austin Carter 135.1. Austin Carter favored by 25.0.",
         "home_form": {
           "record_last_n": "2-1",
           "games_considered": 3,
@@ -3148,17 +3157,7 @@ window.MATCHUPS_DATA = {
             "slot": "QB",
             "pos": "QB",
             "pro": "SF",
-            "proj": 21.9,
-            "actual": 0.0,
-            "injury": null,
-            "owner": "Adam Schumacher"
-          },
-          {
-            "name": "Christian McCaffrey",
-            "slot": "RB",
-            "pos": "RB",
-            "pro": "SF",
-            "proj": 21.8,
+            "proj": 22.2,
             "actual": 0.0,
             "injury": null,
             "owner": "Adam Schumacher"
@@ -3171,6 +3170,16 @@ window.MATCHUPS_DATA = {
             "proj": 19.5,
             "actual": 0.0,
             "injury": "QUESTIONABLE",
+            "owner": "Austin Carter"
+          },
+          {
+            "name": "Chuba Hubbard",
+            "slot": "RB",
+            "pos": "RB",
+            "pro": "CAR",
+            "proj": 19.0,
+            "actual": 0.0,
+            "injury": null,
             "owner": "Austin Carter"
           }
         ],
@@ -3190,14 +3199,14 @@ window.MATCHUPS_DATA = {
           {
             "pos": "QB",
             "home_proj": 23.4,
-            "away_proj": 21.9,
+            "away_proj": 22.2,
             "edge": "home"
           },
           {
             "pos": "RB",
             "home_proj": 35.1,
-            "away_proj": 50.1,
-            "edge": "away"
+            "away_proj": 28.3,
+            "edge": "home"
           },
           {
             "pos": "TE",
@@ -3382,7 +3391,7 @@ window.MATCHUPS_DATA = {
               "pro": "MIA",
               "proj": 13.1,
               "actual": 0.0,
-              "injury": "QUESTIONABLE"
+              "injury": null
             },
             {
               "name": "Broncos D/ST",
@@ -3413,17 +3422,7 @@ window.MATCHUPS_DATA = {
             }
           ],
           "bench_proj": 84.1,
-          "injuries": [
-            {
-              "name": "Ollie Gordon II",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "MIA",
-              "proj": 13.1,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE"
-            }
-          ]
+          "injuries": []
         },
         "played": false,
         "playoff": true,
@@ -3551,7 +3550,7 @@ window.MATCHUPS_DATA = {
           "owner": "Jordan Schommer",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 104.9,
+          "projected": 105.8,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -3594,7 +3593,7 @@ window.MATCHUPS_DATA = {
               "slot": "TE",
               "pos": "TE",
               "pro": "SF",
-              "proj": 12.3,
+              "proj": 13.1,
               "actual": 0.0,
               "injury": null
             },
@@ -3621,7 +3620,7 @@ window.MATCHUPS_DATA = {
               "slot": "RB",
               "pos": "RB",
               "pro": "WSH",
-              "proj": 5.6,
+              "proj": 5.7,
               "actual": 0.0,
               "injury": null
             },
@@ -3645,7 +3644,7 @@ window.MATCHUPS_DATA = {
           "owner": "logan rezac",
           "record": "5-9",
           "actual": 0.0,
-          "projected": 112.2,
+          "projected": 112.4,
           "starters": [
             {
               "name": "Ja'Marr Chase",
@@ -3724,12 +3723,12 @@ window.MATCHUPS_DATA = {
               "slot": "FLEX",
               "pos": "WR",
               "pro": "WSH",
-              "proj": 10.8,
+              "proj": 11.0,
               "actual": 0.0,
               "injury": null
             }
           ],
-          "bench_proj": 55.7,
+          "bench_proj": 55.8,
           "injuries": []
         },
         "played": false,
@@ -3737,7 +3736,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "logan rezac (5-9) at Jordan Schommer (6-8). Projected: logan rezac 112.2 - Jordan Schommer 104.9. logan rezac favored by 7.3.",
+        "blurb": "logan rezac (5-9) at Jordan Schommer (6-8). Projected: logan rezac 112.4 - Jordan Schommer 105.8. logan rezac favored by 6.6.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -3819,20 +3818,20 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "RB",
-            "home_proj": 23.8,
+            "home_proj": 23.9,
             "away_proj": 21.0,
             "edge": "home"
           },
           {
             "pos": "TE",
-            "home_proj": 12.3,
+            "home_proj": 13.1,
             "away_proj": 12.2,
             "edge": "even"
           },
           {
             "pos": "WR",
             "home_proj": 36.3,
-            "away_proj": 44.6,
+            "away_proj": 44.8,
             "edge": "away"
           }
         ],
@@ -3858,7 +3857,7 @@ window.MATCHUPS_DATA = {
           "owner": "Brady Kienitz",
           "record": "6-8",
           "actual": 0.0,
-          "projected": 110.4,
+          "projected": 112.4,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
@@ -3867,7 +3866,7 @@ window.MATCHUPS_DATA = {
               "pro": "DET",
               "proj": 24.6,
               "actual": 0.0,
-              "injury": null
+              "injury": "QUESTIONABLE"
             },
             {
               "name": "Quinshon Judkins",
@@ -3910,7 +3909,7 @@ window.MATCHUPS_DATA = {
               "slot": "WR",
               "pos": "WR",
               "pro": "SF",
-              "proj": 6.7,
+              "proj": 8.6,
               "actual": 0.0,
               "injury": null
             },
@@ -3942,8 +3941,18 @@ window.MATCHUPS_DATA = {
               "injury": null
             }
           ],
-          "bench_proj": 49.2,
-          "injuries": []
+          "bench_proj": 49.5,
+          "injuries": [
+            {
+              "name": "Jahmyr Gibbs",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "DET",
+              "proj": 24.6,
+              "actual": 0.0,
+              "injury": "QUESTIONABLE"
+            }
+          ]
         },
         "away": {
           "teamId": 12,
@@ -4054,7 +4063,7 @@ window.MATCHUPS_DATA = {
         "margin": null,
         "winner": null,
         "phase": "preview",
-        "blurb": "Peter Lundquist (6-8) at Brady Kienitz (6-8). Projected: Peter Lundquist 114.5 - Brady Kienitz 110.4. Peter Lundquist favored by 4.1.",
+        "blurb": "Peter Lundquist (6-8) at Brady Kienitz (6-8). Projected: Peter Lundquist 114.5 - Brady Kienitz 112.4. Peter Lundquist favored by 2.1.",
         "home_form": {
           "record_last_n": "1-2",
           "games_considered": 3,
@@ -4081,7 +4090,7 @@ window.MATCHUPS_DATA = {
             "pro": "DET",
             "proj": 24.6,
             "actual": 0.0,
-            "injury": null,
+            "injury": "QUESTIONABLE",
             "owner": "Brady Kienitz"
           },
           {
@@ -4148,7 +4157,7 @@ window.MATCHUPS_DATA = {
           },
           {
             "pos": "WR",
-            "home_proj": 21.6,
+            "home_proj": 23.5,
             "away_proj": 29.5,
             "edge": "away"
           }
